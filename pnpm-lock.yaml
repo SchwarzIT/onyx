@@ -978,33 +978,9 @@ importers:
       comark:
         specifier: ^0.6.2
         version: 0.6.2(shiki@4.6.0)
-      debug:
-        specifier: ^4.4.3
-        version: 4.4.3(supports-color@10.2.2)
-      extend:
-        specifier: ^3.0.2
-        version: 3.0.2
       nuxt:
         specifier: 4.7.1
         version: 4.7.1(4ca323725c76730981c82daa1af41f1b)
-      parse5:
-        specifier: ^8.0.1
-        version: 8.1.1
-      rehype-raw:
-        specifier: ^7.0.0
-        version: 7.0.0
-      remark-emoji:
-        specifier: ^5.0.2
-        version: 5.0.2
-      remark-gfm:
-        specifier: ^4.0.1
-        version: 4.0.1(supports-color@10.2.2)
-      remark-mdc:
-        specifier: ^3.11.1
-        version: 3.11.1(supports-color@10.2.2)
-      remark-rehype:
-        specifier: ^11.1.2
-        version: 11.1.2
       sass-embedded:
         specifier: 1.108.2
         version: 1.108.2
@@ -1014,12 +990,6 @@ importers:
       typescript:
         specifier: 6.0.3
         version: 6.0.3
-      unified:
-        specifier: ^11.0.5
-        version: 11.0.5
-      unist-util-visit:
-        specifier: ^5.1.0
-        version: 5.2.0
       vue:
         specifier: 3.5.47
         version: 3.5.47(typescript@6.0.3)
