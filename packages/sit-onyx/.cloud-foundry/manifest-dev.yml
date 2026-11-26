@@ -4,4 +4,4 @@ applications:
   - name: onyx-storybook-dev
     memory: 64M
     buildpacks:
-      - https://github.com/cloudfoundry/staticfile-buildpack
+      - staticfile_buildpack

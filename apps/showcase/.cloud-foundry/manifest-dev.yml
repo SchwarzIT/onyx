@@ -4,5 +4,5 @@ applications:
   - name: onyx-showcase-dev
     memory: 1G
     buildpacks:
-      - https://github.com/cloudfoundry/nodejs-buildpack
+      - nodejs_buildpack
     command: node dist/server/index.mjs

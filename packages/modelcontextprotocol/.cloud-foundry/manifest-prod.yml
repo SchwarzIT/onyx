@@ -5,7 +5,7 @@ applications:
     memory: 256M
     instances: 2
     buildpacks:
-      - https://github.com/cloudfoundry/nodejs-buildpack
+      - nodejs_buildpack
     routes:
       - route: onyx-mcp.apps.01.cf.eu01.stackit.cloud
       - route: mcp.onyx.schwarz

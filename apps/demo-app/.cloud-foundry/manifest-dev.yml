@@ -4,5 +4,5 @@ applications:
   - name: onyx-demo-dev
     memory: 96M
     buildpacks:
-      - https://github.com/cloudfoundry/nodejs-buildpack
+      - nodejs_buildpack
     command: node dist/server/index.mjs

@@ -5,7 +5,7 @@ applications:
     memory: 96M
     instances: 2
     buildpacks:
-      - https://github.com/cloudfoundry/nodejs-buildpack
+      - nodejs_buildpack
     command: node dist/server/index.mjs
     routes:
       - route: demo.onyx.schwarz

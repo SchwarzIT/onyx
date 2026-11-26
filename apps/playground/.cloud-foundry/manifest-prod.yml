@@ -5,6 +5,6 @@ applications:
     memory: 64M
     instances: 2
     buildpacks:
-      - https://github.com/cloudfoundry/staticfile-buildpack
+      - staticfile_buildpack
     routes:
       - route: playground.onyx.schwarz
