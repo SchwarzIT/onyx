@@ -105,22 +105,24 @@ useAutofocus(input, props);
     full-width-bottom
   >
     <template #default="inputProps">
-      <OnyxLoadingIndicator v-if="props.loading" class="onyx-checkbox__loading" type="circle" />
-      <input
-        v-else
-        v-bind="mergeVueProps(inputProps, restAttrs)"
-        :id="elementId"
-        ref="input"
-        v-model="isChecked"
-        v-custom-validity
-        class="onyx-checkbox__input"
-        type="checkbox"
-        :indeterminate="props.indeterminate"
-        :disabled="disabled || props.loading"
-        :required="props.required"
-        :value="props.value"
-        :autofocus="props.autofocus"
-      />
+      <div class="onyx-checkbox__container">
+        <OnyxLoadingIndicator v-if="props.loading" class="onyx-checkbox__loading" type="circle" />
+        <input
+          v-else
+          v-bind="mergeVueProps(inputProps, restAttrs)"
+          :id="elementId"
+          ref="input"
+          v-model="isChecked"
+          v-custom-validity
+          class="onyx-checkbox__input"
+          type="checkbox"
+          :indeterminate="props.indeterminate"
+          :disabled="disabled || props.loading"
+          :required="props.required"
+          :value="props.value"
+          :autofocus="props.autofocus"
+        />
+      </div>
     </template>
   </OnyxFormElementV2>
 </template>
@@ -132,6 +134,12 @@ useAutofocus(input, props);
 @mixin define-hover-border($state, $color) {
   .onyx-checkbox__input#{$state} {
     border-color: var(--onyx-color-component-border-#{$color});
+  }
+}
+
+@mixin define-focus-ring($state, $color) {
+  .onyx-checkbox__container:has(.onyx-checkbox__input#{$state}) {
+    background-color: var(--onyx-color-base-#{$color}-200);
   }
 }
 
@@ -166,9 +174,6 @@ useAutofocus(input, props);
         border: none;
         outline: none;
         background-color: transparent;
-        padding: var(--onyx-checkbox-input-padding);
-        border-radius: var(--onyx-radius-full);
-        transition: background-color var(--onyx-duration-sm);
 
         &:hover,
         &:focus-within {
@@ -211,6 +216,14 @@ useAutofocus(input, props);
       }
     }
 
+    &__container {
+      display: inline-flex;
+      align-items: flex-start;
+      padding: var(--onyx-checkbox-input-padding);
+      border-radius: var(--onyx-radius-full);
+      transition: background-color var(--onyx-duration-sm);
+    }
+
     &__input,
     &__input.onyx-form-element-v2__input {
       @include checkbox.styles();
@@ -239,17 +252,10 @@ useAutofocus(input, props);
     }
 
     &:has(&__input:focus-visible) {
-      .onyx-form-element-v2__input-container:has(.onyx-checkbox__input:enabled) {
-        background-color: var(--onyx-color-base-primary-200);
-      }
+      @include define-focus-ring($state: ":enabled", $color: primary);
       @include define-hover-border($state: ":enabled", $color: secondary);
 
-      .onyx-form-element-v2__input-container:has(
-        .onyx-checkbox__input:user-invalid,
-        .onyx-checkbox__input[aria-invalid="true"]
-      ) {
-        background-color: var(--onyx-color-base-danger-200);
-      }
+      @include define-focus-ring($state: ":user-invalid", $color: danger);
       @include define-hover-border($state: ":user-invalid", $color: danger);
     }
 
