@@ -2,7 +2,7 @@
 ---
 applications:
   - name: onyx-mcp-prod
-    memory: 64M
+    memory: 256M
     instances: 2
     buildpacks:
       - https://github.com/cloudfoundry/nodejs-buildpack
