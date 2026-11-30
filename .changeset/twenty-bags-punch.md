@@ -2,4 +2,4 @@
 "sit-onyx": patch
 ---
 
-update Figma variables
+update CSS variables
