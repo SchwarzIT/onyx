@@ -1,7 +1,7 @@
 /**
  * Do not edit directly.
  * This file contains the specific variables for the "onyx" theme.
- * Imported from Figma API on Mon, 30 Nov 2026 09:55:35 GMT
+ * Imported from Figma API on Mon, 30 Nov 2026 14:57:54 GMT
  */
 :where(:root),
 .onyx-theme-default {
@@ -530,6 +530,10 @@
   --onyx-font-line-height-md: var(--onyx-font-values-400);
   --onyx-font-line-height-sm: var(--onyx-font-values-300);
   --onyx-font-line-height-xl: var(--onyx-font-values-600);
+  --onyx-font-size-2xl: var(--onyx-font-values-550);
+  --onyx-font-size-3xl: var(--onyx-font-values-700);
+  --onyx-font-size-4xl: var(--onyx-font-values-800);
+  --onyx-font-size-5xl: var(--onyx-font-values-900);
   --onyx-font-size-lg: var(--onyx-font-values-300);
   --onyx-font-size-md: var(--onyx-font-values-200);
   --onyx-font-size-sm: var(--onyx-font-values-100);
