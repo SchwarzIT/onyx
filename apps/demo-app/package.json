@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@nuxtjs/color-mode": "^4.1.0",
-    "@nuxtjs/i18n": "^10.6.0",
+    "@nuxtjs/i18n": "^10.7.0",
     "@pinia/nuxt": "^1.0.3",
     "@sit-onyx/assets": "workspace:^",
     "@sit-onyx/chartjs-plugin": "workspace:^",
@@ -34,7 +34,7 @@
     "sit-onyx": "workspace:^",
     "vue": "catalog:",
     "vue-chartjs": "^5.3.7",
-    "vue-router": "^5.5.1"
+    "vue-router": "^5.5.3"
   },
   "engines": {
     "node": ">=22"
