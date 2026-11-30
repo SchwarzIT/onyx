@@ -42,6 +42,7 @@ import OnyxBadge from "../OnyxBadge/OnyxBadge.vue";
 import OnyxEmpty from "../OnyxEmpty/OnyxEmpty.vue";
 import { FORM_INJECTED_SYMBOL, useFormContext } from "../OnyxForm/OnyxForm.core.js";
 import OnyxFormElementAction from "../OnyxFormElementAction/OnyxFormElementAction.vue";
+import type { OnyxFormElementActionProps } from "../OnyxFormElementAction/types.js";
 import OnyxFormElementV2 from "../OnyxFormElementV2/OnyxFormElementV2.vue";
 import type { OnyxFormElementV2Slots } from "../OnyxFormElementV2/types.js";
 import { useLegacyFormElementProps } from "../OnyxFormElementV2/useLegacyFormElementProps.js";
@@ -121,7 +122,7 @@ const slots = defineSlots<
      * Optional slot to override the icon of the toggle button inside the input.
      * Recommended to use the `OnyxFormElementAction` component here.
      */
-    toggleIcon?(): unknown;
+    toggleIcon?(props: OnyxFormElementActionProps): unknown;
   }
 >();
 
@@ -513,6 +514,14 @@ const selectedOptionIcon = computed(() => {
   return props.options.find((option) => option.value === modelValue.value)?.icon;
 });
 
+const toggleIconProps = computed<OnyxFormElementActionProps>(() => ({
+  label: t.value("select.toggleDropDown"),
+  icon: iconChevronDownUp,
+  disabled: disabled.value || props.readonly || props.loading,
+  highlighted: "auto",
+  onClick: onToggle,
+}));
+
 defineExpose({ input: inputRef });
 </script>
 
@@ -605,14 +614,8 @@ defineExpose({ input: inputRef });
         </template>
       </OnyxTooltip>
 
-      <slot name="toggleIcon">
-        <OnyxFormElementAction
-          :label="t('select.toggleDropDown')"
-          :icon="iconChevronDownUp"
-          :disabled="disabled || props.readonly || props.loading"
-          highlighted="auto"
-          @click="onToggle"
-        />
+      <slot name="toggleIcon" v-bind="toggleIconProps">
+        <OnyxFormElementAction v-bind="toggleIconProps" />
       </slot>
     </template>
 
