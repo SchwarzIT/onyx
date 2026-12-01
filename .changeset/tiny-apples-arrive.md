@@ -2,4 +2,4 @@
 "sit-onyx": patch
 ---
 
-fix(core): set global font weight to regular
+fix(global.css): Set global font weight to `var(--onyx-font-weight-regular)`
