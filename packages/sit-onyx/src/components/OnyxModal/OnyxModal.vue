@@ -134,7 +134,7 @@ const hasDescription = computed(() => !!slots.description);
     }
 
     &__description {
-      color: var(--onyx-color-text-icons-neutral-soft);
+      color: var(--onyx-color-text-icons-neutral-medium);
       white-space: pre-line;
     }
   }

@@ -170,7 +170,7 @@ const { restAttrs, rootAttrs } = useRootAttrs();
 
     &__alt {
       overflow: auto;
-      color: var(--onyx-color-text-icons-neutral-soft);
+      color: var(--onyx-color-text-icons-neutral-medium);
     }
   }
 }

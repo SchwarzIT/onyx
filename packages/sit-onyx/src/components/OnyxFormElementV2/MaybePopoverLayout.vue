@@ -135,7 +135,7 @@ const inputProps = computed<HTMLAttributes>(() => {
       text-align: right;
       align-items: center;
       gap: var(--onyx-spacing-md);
-      color: var(--onyx-color-text-icons-neutral-soft);
+      color: var(--onyx-color-text-icons-neutral-medium);
       font-size: var(--onyx-font-size-sm);
       line-height: var(--onyx-font-line-height-sm);
     }
