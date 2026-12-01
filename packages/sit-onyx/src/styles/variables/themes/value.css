@@ -1,7 +1,7 @@
 /**
  * Do not edit directly.
  * This file contains the specific variables for the "value" theme.
- * Imported from Figma API on Mon, 30 Nov 2026 09:55:35 GMT
+ * Imported from Figma API on Tue, 01 Dec 2026 07:44:30 GMT
  */
 :where(:root),
 .onyx-theme-default {
@@ -499,7 +499,11 @@
   --onyx-font-values-300: 1.25rem;
   --onyx-font-values-400: 1.5rem;
   --onyx-font-values-500: 1.75rem;
+  --onyx-font-values-550: 2.25rem;
   --onyx-font-values-600: 2.5rem;
+  --onyx-font-values-700: 2.75rem;
+  --onyx-font-values-800: 3.25rem;
+  --onyx-font-values-900: 4rem;
   --onyx-font-weight-100: 100;
   --onyx-font-weight-200: 200;
   --onyx-font-weight-300: 300;
@@ -531,8 +535,12 @@
   --onyx-number-spacing-400: 1rem;
   --onyx-number-spacing-500: 1.5rem;
   --onyx-number-spacing-600: 2rem;
+  --onyx-number-spacing-650: 2.75rem;
   --onyx-number-spacing-700: 3rem;
+  --onyx-number-spacing-725: 3.25rem;
+  --onyx-number-spacing-750: 3.75rem;
   --onyx-number-spacing-800: 4rem;
+  --onyx-number-spacing-850: 4.5rem;
   --onyx-number-spacing-900: 6rem;
   --onyx-number-spacing-950: 8rem;
 }
