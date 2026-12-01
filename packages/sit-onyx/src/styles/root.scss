@@ -57,6 +57,5 @@
 @layer onyx.reset {
   .onyx-component {
     @include normalize.apply;
-    font-weight: var(--onyx-font-weight-regular);
   }
 }
