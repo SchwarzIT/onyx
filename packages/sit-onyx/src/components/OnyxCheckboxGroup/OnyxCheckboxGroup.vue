@@ -54,7 +54,7 @@ const enabledOptionValues = computed(() =>
   props.options.filter((i) => !i.disabled && !i.skeleton).map(({ value }) => value),
 );
 
-const { disabled, requiredMarker } = useFormContext(props);
+const { disabled } = useFormContext(props);
 const skeleton = useSkeletonContext(props);
 
 const childErrors = ref(new Map<string, string | FormElementV2Tooltip>());
