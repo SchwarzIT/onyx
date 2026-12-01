@@ -58,7 +58,7 @@ export type OnyxCheckboxGroupProps<TValue extends SelectOptionValue = SelectOpti
 
 export type CheckboxGroupOption<TValue extends SelectOptionValue = SelectOptionValue> = Omit<
   BaseSelectOption<TValue>,
-  "hideLabel" | "label"
+  "hideLabel" | "label" | "reserve-message-space"
 > &
   Pick<OnyxFormElementV2Props, "label"> &
   RequiredProp &

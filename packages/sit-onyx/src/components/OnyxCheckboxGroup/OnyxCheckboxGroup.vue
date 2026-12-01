@@ -142,6 +142,7 @@ defineExpose({
           <OnyxCheckbox
             v-if="props.withCheckAll"
             :required-marker
+            :reserve-message-space="false"
             v-bind="checkAll.state.value"
             :label="checkAllLabel"
             value="all"
@@ -155,6 +156,7 @@ defineExpose({
             v-bind="option"
             ref="checkboxes"
             :error="option.error || props.error"
+            :reserve-message-space="false"
             :required-marker
             :disabled="disabled || option.disabled"
             :truncation="option.truncation ?? props.truncation"
