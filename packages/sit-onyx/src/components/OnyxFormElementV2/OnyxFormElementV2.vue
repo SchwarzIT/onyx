@@ -313,7 +313,7 @@ const popoverLayoutProps = useForwardProps(props, MaybePopoverLayout);
       > .onyx-form-element-v2__bottom {
         width: 100%;
 
-        &:empty {
+        &:not(.onyx-form-element-v2__bottom--reserve-empty):empty {
           display: none;
         }
       }
