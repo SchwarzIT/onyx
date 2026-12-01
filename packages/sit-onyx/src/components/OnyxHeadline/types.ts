@@ -7,11 +7,17 @@ export type OnyxHeadlineProps = {
    */
   is: HeadlineType;
   /**
-   * Visual size of the headline (h1-h6). Will default to but can be different from the semantical
-   * `is` property. Please note that only h1-h4 are intended to be used from UX perspective, h5 and
+   * Visual size of the headline (`h1`-`h4` or display styles `d1`-`d4`). Defaults to the
+   * semantic `is` property, but can differ visually.
+   *
+   * Please note that only h1-h4 are intended to be used from UX perspective, h5 and
    * h6 will have the same styles as h4.
+   *
+   * Display styles (`d1`-`d4`) are intended for high-impact, single-line moments such as
+   * hero statements, landing page banners, or primary KPI/dashboard metrics, and should be
+   * used sparingly.
    */
-  showAs?: Exclude<HeadlineType, "h5" | "h6">;
+  showAs?: Exclude<HeadlineType, "h5" | "h6"> | DisplayType;
   /**
    * Unique headline hash/ID (without "#") that is used to show a "#" icon on hover. Makes the
    * headline clickable and a URL that points to this headline is copied to the users clipboard.
@@ -29,3 +35,5 @@ export type OnyxHeadlineProps = {
 
 export const HEADLINE_TYPES = ["h1", "h2", "h3", "h4", "h5", "h6"] as const;
 export type HeadlineType = (typeof HEADLINE_TYPES)[number];
+export const DISPLAY_TYPES = ["d1", "d2", "d3", "d4"] as const;
+export type DisplayType = (typeof DISPLAY_TYPES)[number];

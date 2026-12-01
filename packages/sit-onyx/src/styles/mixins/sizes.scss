@@ -45,4 +45,25 @@
     line-height: var(--onyx-font-line-height-sm);
     font-family: var(--onyx-font-family-h4);
   }
+
+  &--d1 {
+    font-size: var(--onyx-font-size-5xl);
+    line-height: var(--onyx-font-values-900);
+    font-family: var(--onyx-font-family-h1);
+  }
+  &--d2 {
+    font-size: var(--onyx-font-size-4xl);
+    line-height: var(--onyx-font-values-800);
+    font-family: var(--onyx-font-family-h1);
+  }
+  &--d3 {
+    font-size: var(--onyx-font-size-3xl);
+    line-height: var(--onyx-font-values-700);
+    font-family: var(--onyx-font-family-h1);
+  }
+  &--d4 {
+    font-size: var(--onyx-font-size-2xl);
+    line-height: var(--onyx-font-values-550);
+    font-family: var(--onyx-font-family-h1);
+  }
 }

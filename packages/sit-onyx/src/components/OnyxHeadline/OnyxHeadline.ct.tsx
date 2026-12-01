@@ -1,7 +1,7 @@
 import { expect, test } from "../../playwright/a11y.js";
 import { executeMatrixScreenshotTest } from "../../playwright/screenshots.js";
 import OnyxHeadline from "./OnyxHeadline.vue";
-import { HEADLINE_TYPES } from "./types.js";
+import { DISPLAY_TYPES, HEADLINE_TYPES } from "./types.js";
 
 test.describe("Screenshot tests", () => {
   executeMatrixScreenshotTest({
@@ -11,6 +11,20 @@ test.describe("Screenshot tests", () => {
     fastNoIsolation: true,
     component: (column, row) => (
       <OnyxHeadline is={row} skeleton={column === "skeleton"}>
+        Hello World
+      </OnyxHeadline>
+    ),
+  });
+});
+
+test.describe("Screenshot tests (display fonts)", () => {
+  executeMatrixScreenshotTest({
+    name: "Display Fonts",
+    columns: ["default", "skeleton"],
+    rows: DISPLAY_TYPES,
+    fastNoIsolation: true,
+    component: (column, row) => (
+      <OnyxHeadline is={"h1"} skeleton={column === "skeleton"} showAs={row}>
         Hello World
       </OnyxHeadline>
     ),
