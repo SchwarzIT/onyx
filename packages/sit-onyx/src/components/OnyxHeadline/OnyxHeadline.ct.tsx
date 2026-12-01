@@ -17,24 +17,10 @@ test.describe("Screenshot tests", () => {
   });
 });
 
-test.describe("Screenshot tests (display fonts)", () => {
-  executeMatrixScreenshotTest({
-    name: "Display Fonts",
-    columns: ["default", "skeleton"],
-    rows: DISPLAY_TYPES,
-    fastNoIsolation: true,
-    component: (column, row) => (
-      <OnyxHeadline is={"h1"} skeleton={column === "skeleton"} showAs={row}>
-        Hello World
-      </OnyxHeadline>
-    ),
-  });
-});
-
 test.describe("Screenshot tests (visual size)", () => {
   executeMatrixScreenshotTest({
     name: "Headline (visual sizes)",
-    columns: ["h1", "h2", "h3", "h4"],
+    columns: ["h1", "h2", "h3", "h4", ...DISPLAY_TYPES],
     rows: HEADLINE_TYPES,
     fastNoIsolation: true,
     component: (column, row) => (

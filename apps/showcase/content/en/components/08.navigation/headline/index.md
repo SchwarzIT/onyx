@@ -18,6 +18,22 @@ The headline supports six semantical types (h1 to h6) which should match the pag
 
 <<< ./examples/Types.example.vue preview=true  orientation="vertical" 
 
+### Display Types
+
+Display styles are used for large-format headlines, hero text, and high-impact moments in the UI. They can be applied via the `showAs` property.
+
+<div class="onyx-text--small" style="color: var(--onyx-color-text-icons-info-intense)">
+
+Use display styles sparingly. They work best as single-line statements, not paragraph text.
+</div>
+
+- **D1:** The largest tier, designed for maximum impact, is reserved exclusively for standalone statistics, counters, or landing page banners. Due to its massive footprint, D1 should be used sparingly and almost strictly as a single line.
+- **D2:** Apply D2 for large-scale hero statements on product surfaces and key metric highlights. Its prominent scale instantly draws user focus to core focal points.
+- **D3:** D3 is the default size for primary dashboard metrics and prominent in-app announcements. It provides single values and short phrases with necessary visual weight inside widgets.
+- **D4:** Use D4 for secondary KPI values or compact feature headers within cards and modals. This style serves as the entry-level tier for visual highlights placed directly above H1.
+
+<<< ./examples/Display.example.vue preview=true orientation="vertical"
+
 ### Hash
 
 Mostly known from documentations, the headline can optionally define a "hash". This way, the headline can be clicked to automatically copy the headline link to the users clipboard. The page will also automatically scroll to the headline when clicked. The "hash" is the part at the end of the link after the `#` (e.g. `about-us` for `https://example.com#about-us`) and must be unique on the current page. You can also pass a regular text as hash, it will then be formatter automatically.
