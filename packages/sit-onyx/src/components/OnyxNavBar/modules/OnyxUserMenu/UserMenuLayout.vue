@@ -113,7 +113,7 @@ const { t } = injectI18n();
   @include layers.component() {
     &__footer,
     &__mobile-footer {
-      color: var(--onyx-color-text-icons-neutral-soft);
+      color: var(--onyx-color-text-icons-neutral-medium);
       display: flex;
       align-items: center;
       justify-content: space-between;

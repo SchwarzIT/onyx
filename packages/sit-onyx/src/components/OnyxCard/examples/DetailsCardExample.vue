@@ -113,7 +113,7 @@ import OnyxSeparator from "../../OnyxSeparator/OnyxSeparator.vue";
   gap: var(--onyx-density-xs);
 
   &__label {
-    color: var(--onyx-color-text-icons-neutral-soft);
+    color: var(--onyx-color-text-icons-neutral-medium);
     font-size: var(--onyx-font-size-sm);
     line-height: var(--onyx-font-line-height-sm);
   }
