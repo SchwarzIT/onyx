@@ -1,7 +1,8 @@
 import type { Collections } from "@nuxt/content";
 import { mockNuxtImport } from "@nuxt/test-utils/runtime";
 import { beforeEach, describe, expect, test, vi } from "vitest";
-import { useCollection } from "../../../app/composables/useCollection.js";
+import { ref, reactive } from "vue";
+import { useCollection } from "./useCollection.js";
 
 const TEST_COLLECTION = "docs" as keyof Collections;
 
