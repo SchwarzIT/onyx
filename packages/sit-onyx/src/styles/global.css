@@ -23,6 +23,7 @@
     * Apply font styles so elements like <p> align nicely. Same as .onyx-text class.
     */
     font-size: var(--onyx-font-size-md);
+    font-weight: var(--onyx-font-weight-regular);
     line-height: var(--onyx-font-line-height-md);
     font-variant-ligatures: none;
   }
