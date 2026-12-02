@@ -1,0 +1,378 @@
+{
+  "yes": "Так",
+  "no": "Ні",
+  "optional": "(необов'язково)",
+  "cancel": "Скасувати",
+  "apply": "Застосувати",
+  "back": "Назад",
+  "close": "Закрити",
+  "now": "Зараз",
+  "save": "Зберегти",
+  "breadcrumb": {
+    "label": "Навігаційний ланцюжок",
+    "home": "Головна"
+  },
+  "dataGrid": {
+    "head": {
+      "selection": {
+        "selectAll": "Вибрати всі рядки",
+        "deselectAll": "Скасувати вибір усіх рядків",
+        "select": "Додати рядок з ID '{id}' до вибраних.",
+        "deselect": "Вилучити рядок з ID '{id}' з вибраних."
+      },
+      "sorting": {
+        "action": {
+          "asc": "Сортувати таблицю за зростанням за стовпцем {field}.",
+          "desc": "Сортувати таблицю за спаданням за стовпцем {field}.",
+          "none": "Скинути сортування."
+        },
+        "menu": {
+          "asc": "Сортувати за зростанням",
+          "desc": "Сортувати за спаданням",
+          "none": "Без сортування"
+        }
+      },
+      "filtering": {
+        "removeLabel": "Видалити пошуковий запит для стовпця {column}",
+        "menu": {
+          "label": "Пошук у стовпці {column}",
+          "placeholder": "Пошук у стовпці"
+        }
+      },
+      "hideColumns": {
+        "revealFlyout": "Список прихованих стовпців",
+        "revealTrigger": "Показати приховані стовпці",
+        "menu": {
+          "hideButton": "Приховати стовпець",
+          "lastColumnTooltip": "Останній стовпець не можна приховати."
+        }
+      }
+    },
+    "editing": {
+      "label": "{column} з ID {id}"
+    },
+    "loadMore": "Завантажити ще",
+    "rowRearrange": {
+      "rearrange": "Змінити порядок рядків",
+      "reset": "Скасувати зміни",
+      "dragToMove": "Перетягніть, щоб перемістити рядок"
+    },
+    "columnRearrange": {
+      "rearrange": "Змінити порядок стовпців",
+      "dragToMove": "Перетягніть, щоб перемістити стовпець"
+    }
+  },
+  "validations": {
+    "tooShort": {
+      "preview": "Занадто коротко, потрібно щонайменше {minLength} символів",
+      "fullError": "Збільште довжину введення щонайменше до {minLength} символів. Зараз введено символів: {n}. Спеціальні символи можуть займати більше одного символу."
+    },
+    "tooLong": {
+      "preview": "Занадто довго, дозволено не більше {maxLength} символів",
+      "fullError": "Скоротіть введення до {maxLength} символів або менше. Зараз введено символів: {n}. Спеціальні символи можуть займати більше одного символу."
+    },
+    "rangeUnderflow": {
+      "preview": "Занадто мало",
+      "fullError": "Введене значення має бути більшим або рівним {min}."
+    },
+    "rangeOverflow": {
+      "preview": "Занадто багато",
+      "fullError": "Введене значення має бути меншим або рівним {max}."
+    },
+    "patternMismatch": {
+      "preview": "Неправильний формат",
+      "fullError": "Введіть дані у потрібному форматі."
+    },
+    "valueMissing": {
+      "preview": "Обов'язкове поле",
+      "fullError": "Поле порожнє. Воно обов'язкове для заповнення.",
+      "whitespaceError": "Введіть коректний текст (текст лише з пробілів не допускається)."
+    },
+    "stepMismatch": {
+      "preview": "Недійсне число",
+      "fullError": "Введіть коректне число, кратне {step}."
+    },
+    "badInput": {
+      "preview": "Недійсне введення",
+      "fullError": "\"{value}\" не відповідає очікуваному типу."
+    },
+    "typeMismatch": {
+      "generic": {
+        "preview": "Недійсний тип введення",
+        "fullError": "\"{value}\" не відповідає очікуваному типу."
+      },
+      "email": {
+        "preview": "Недійсна адреса ел. пошти",
+        "fullError": "\"{value}\" не є коректною адресою електронної пошти. Адреса має бути схожою на \"ivan.petrenko{'@'}example.com\" (має містити один символ {'@'} і крапку)."
+      },
+      "number": {
+        "preview": "Недійсне число",
+        "fullError": "\"{value}\" не є коректним числом. Переконайтеся, що значення містить лише цифри і, за потреби, один десятковий роздільник."
+      },
+      "tel": {
+        "preview": "Недійсний номер телефону",
+        "fullError": "\"{value}\" не є коректним номером телефону."
+      },
+      "url": {
+        "preview": "Недійсна URL-адреса",
+        "fullError": "\"{value}\" не є коректною URL-адресою. URL-адреса зазвичай вказує на вебсайт і має бути схожою на \"https://www.example.com\"."
+      }
+    }
+  },
+  "select": {
+    "toggleDropDown": "Відкрити/закрити список вибору",
+    "empty": "Немає даних",
+    "noMatch": "Немає елементів, що відповідають запиту",
+    "searchInputLabel": "Фільтрувати елементи списку",
+    "clearSearch": "Очистити фільтр пошуку",
+    "searchPlaceholder": "Пошук"
+  },
+  "selections": {
+    "selectAll": "Вибрати всі",
+    "selectFiltered": "Вибрати відфільтровані",
+    "selectGroup": "Вибрані",
+    "currentSelection": "Вибрано: {n}"
+  },
+  "stepper": {
+    "decrement": "Зменшити на {stepSize}",
+    "increment": "Збільшити на {stepSize}"
+  },
+  "table": {
+    "empty": "Ця таблиця порожня."
+  },
+  "link": {
+    "opensExternally": "(відкриється в новій вкладці)"
+  },
+  "navItemOptionsLabel": "Підсторінки розділу {label}",
+  "navigation": {
+    "appLogo": "Логотип застосунку {appName}",
+    "goToHome": "Перейти на головну сторінку",
+    "goBack": "Назад",
+    "moreNavItems": "+{n} ще",
+    "moreNavItemsLabel": "Інші елементи",
+    "showMoreNavItemsLabel": "Показати інші елементи",
+    "userMenuLabel": "Параметри користувача",
+    "toggleBurgerMenu": "Відкрити/закрити меню",
+    "toggleContextMenu": "Відкрити/закрити контекстне меню",
+    "navigationHeadline": "Навігація",
+    "moreActionsFlyout": "Виберіть дію для стовпця \"{column}\"",
+    "moreActionsTrigger": "Відкрити/закрити дії стовпця",
+    "collapse": "Згорнути",
+    "expand": "Розгорнути"
+  },
+  "tooltip": {
+    "neutral": "Показати/приховати інформаційну підказку",
+    "danger": "Показати/приховати підказку про помилку",
+    "success": "Показати/приховати підказку про успіх"
+  },
+  "colorScheme": {
+    "headline": "Змінити оформлення",
+    "subtitle": "Виберіть оформлення застосунку:",
+    "appearance": "Оформлення",
+    "auto": {
+      "label": "Авто",
+      "description": "Застосунок автоматично підлаштовує оформлення під налаштування вашої системи."
+    },
+    "light": {
+      "label": "Світле",
+      "description": "Світлий режим забезпечує оптимальний контраст за яскравого освітлення."
+    },
+    "dark": {
+      "label": "Темне",
+      "description": "Цей колірний режим оптимізовано для темного оточення."
+    }
+  },
+  "pagination": {
+    "label": "Посторінкова навігація",
+    "ofPages": "з {pages} сторінки | з {pages} сторінок",
+    "previous": "попередня сторінка",
+    "next": "наступна сторінка",
+    "buttonLabel": "Сторінка {page}",
+    "morePages": "Інші сторінки",
+    "select": {
+      "label": "Вибір сторінки",
+      "listLabel": "Доступні сторінки"
+    },
+    "currentOfTotalPages": "1/1 сторінка | {current}/{total} сторінок"
+  },
+  "input": {
+    "clear": "Очистити поле",
+    "showPassword": "Показати пароль",
+    "hidePassword": "Приховати пароль"
+  },
+  "dialog": {
+    "close": "Закрити діалогове вікно"
+  },
+  "headline": {
+    "copyLink": "Копіювати посилання на цей заголовок",
+    "copyLinkTo": "Копіювати посилання на заголовок:"
+  },
+  "avatar": {
+    "ariaLabel": "Аватар користувача {fullName}"
+  },
+  "filterTag": {
+    "clickToAdd": "Додати фільтр \"{label}\"",
+    "clickToRemove": "Видалити фільтр \"{label}\""
+  },
+  "languageSelect": {
+    "label": "Мова",
+    "headline": "Змінити мову",
+    "subtitle": "Виберіть мову застосунку:"
+  },
+  "resizeHandle": {
+    "label": "Перетягніть, щоб змінити ширину"
+  },
+  "fileUpload": {
+    "select": "Вибрати",
+    "clickToUpload": "Натисніть, щоб вибрати",
+    "orDragAndDrop": "або перетягніть файл сюди",
+    "maxFileSize": "Максимальний розмір файлу",
+    "inTotal": "загалом",
+    "maxFileCount": "Можна вибрати не більше {n} файлів",
+    "allowedFileTypes": "Дозволені типи файлів: {types}",
+    "hideFilesButton": "Приховати всі файли",
+    "revealFilesButton": "Показати всі файли",
+    "removeFile": "Видалити файл",
+    "requiredError": "Потрібно завантажити щонайменше один файл",
+    "status": {
+      "fileTypeError": "Файли з розширенням '.{extension}' не допускаються",
+      "fileSizeError": "Файл перевищує максимально допустимий розмір {size}",
+      "maxFileSizeError": "Загальний розмір усіх файлів перевищує максимально допустимий розмір {size}",
+      "maxCountError": "Кількість файлів перевищує максимально допустиму ({count})"
+    }
+  },
+  "globalFAB": {
+    "label": "Глобальні дії"
+  },
+  "calendar": {
+    "todayButton": {
+      "label": "Сьогодні",
+      "tooltip": "Перейти до сьогоднішнього дня"
+    },
+    "calendarWeek": "Тиж.",
+    "calendarWeekButtonLabel": "Вибрати календарний тиждень {weekNumber}",
+    "previousMonthButton": "Попередній місяць",
+    "nextMonthButton": "Наступний місяць",
+    "monthYearPicker": "Вибір місяця та року"
+  },
+  "flyoutMenu": {
+    "moreActions": "Інші дії",
+    "toggleActions": {
+      "click": "Натисніть, щоб показати або приховати дії",
+      "hover": "Наведіть вказівник або встановіть фокус, щоб показати або приховати дії"
+    }
+  },
+  "slider": {
+    "decreaseValueBy": "Зменшити значення на {n}",
+    "increaseValueBy": "Збільшити значення на {n}",
+    "changeValue": "Змінити значення",
+    "changeStartValue": "Змінити початкове значення",
+    "changeEndValue": "Змінити кінцеве значення"
+  },
+  "codeTabs": {
+    "label": "Фрагменти коду",
+    "copySnippet": "Копіювати код",
+    "copied": "Скопійовано!",
+    "failed": "Помилка!",
+    "tabLabel": "Код"
+  },
+  "search": {
+    "label": "Пошук",
+    "filterLabel": "Показати/приховати фільтри",
+    "selectFilter": "Вибрати фільтри",
+    "leadingShortcutPlaceholder": "Натисніть",
+    "trailingShortcutPlaceholder": "для пошуку"
+  },
+  "globalSearch": {
+    "label": "Глобальний пошук",
+    "searchResults": "Результати пошуку",
+    "input": {
+      "label": "Пошук вмісту",
+      "placeholder": "Пошук..."
+    },
+    "shortcuts": {
+      "move": "Переміщення",
+      "select": "Вибір"
+    },
+    "system": "Система"
+  },
+  "timePicker": {
+    "placeholder": {
+      "hour": "ГГ",
+      "minute": "ХХ",
+      "second": "СС"
+    },
+    "labels": {
+      "from": "з",
+      "to": "до",
+      "iconButton": "Відкрити вибір часу",
+      "popover": "Вибір часу",
+      "hour": "Година",
+      "minute": "Хвилина",
+      "second": "Секунда",
+      "listLabel": "Варіанти часу",
+      "am": "AM",
+      "pm": "PM",
+      "timeSuffix": "Виберіть AM або PM"
+    },
+    "errors": {
+      "outsideRange": "Час має бути в діапазоні від {min} до {max}.",
+      "timeBeforeMin": "Час має починатися після {min}.",
+      "timeAfterMax": "Час має закінчуватися до {max}.",
+      "endTimeAfterStartTime": "Час завершення має бути пізнішим за час початку."
+    }
+  },
+  "itemsPerPage": {
+    "label": "Елементів на сторінці",
+    "select": {
+      "listLabel": "Виберіть кількість елементів на сторінці"
+    }
+  },
+  "tableOfContents": {
+    "label": "Зміст"
+  },
+  "key": {
+    "label": "Клавіша \"{name}\""
+  },
+  "editor": {
+    "bold": "Жирний",
+    "italic": "Курсив",
+    "underline": "Підкреслений",
+    "strike": "Закреслений",
+    "alignments": {
+      "left": "За лівим краєм",
+      "center": "По центру",
+      "right": "За правим краєм",
+      "block": "За шириною"
+    },
+    "link": {
+      "edit": "Редагувати посилання",
+      "link": "Посилання",
+      "text": "Текст"
+    },
+    "quote": "Цитата",
+    "undo": "Скасувати",
+    "redo": "Повторити",
+    "headings": {
+      "headlines": "Заголовки",
+      "level": "Заголовок {n}",
+      "paragraph": "Текст"
+    },
+    "lists": {
+      "lists": "Списки",
+      "orderedList": "Нумерований список",
+      "unorderedList": "Маркований список"
+    },
+    "blockquote": "Блок цитати"
+  },
+  "datePicker": {
+    "popoverLabel": "Календар"
+  },
+  "accordion": {
+    "toggle": "Натисніть, щоб показати або приховати вміст"
+  },
+  "errors": {
+    "backToHome": "Повернутися на головну",
+    "technicalDetails": "Технічні відомості про помилку"
+  }
+}

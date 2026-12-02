@@ -1,0 +1,378 @@
+{
+  "yes": "Evet",
+  "no": "Hayır",
+  "optional": "(isteğe bağlı)",
+  "cancel": "İptal",
+  "apply": "Uygula",
+  "back": "Geri",
+  "close": "Kapat",
+  "now": "Şimdi",
+  "save": "Kaydet",
+  "breadcrumb": {
+    "label": "Konum çubuğu navigasyonu",
+    "home": "Ana sayfa"
+  },
+  "dataGrid": {
+    "head": {
+      "selection": {
+        "selectAll": "Tüm satırları seç",
+        "deselectAll": "Tüm satırların seçimini kaldır",
+        "select": "'{id}' kimlikli satırı seçime ekle.",
+        "deselect": "'{id}' kimlikli satırı seçimden çıkar."
+      },
+      "sorting": {
+        "action": {
+          "asc": "Tabloyu {field} sütununa göre artan şekilde sırala.",
+          "desc": "Tabloyu {field} sütununa göre azalan şekilde sırala.",
+          "none": "Sıralamayı sıfırla."
+        },
+        "menu": {
+          "asc": "Artan sırala",
+          "desc": "Azalan sırala",
+          "none": "Sıralama yok"
+        }
+      },
+      "filtering": {
+        "removeLabel": "{column} sütunu için arama terimini kaldır",
+        "menu": {
+          "label": "{column} sütununda ara",
+          "placeholder": "Sütunda ara"
+        }
+      },
+      "hideColumns": {
+        "revealFlyout": "Gizli sütunların listesi",
+        "revealTrigger": "Gizli sütunları göster",
+        "menu": {
+          "hideButton": "Sütunu gizle",
+          "lastColumnTooltip": "Son sütun gizlenemez."
+        }
+      }
+    },
+    "editing": {
+      "label": "{id} kimlikli {column}"
+    },
+    "loadMore": "Daha fazla yükle",
+    "rowRearrange": {
+      "rearrange": "Satırları yeniden düzenle",
+      "reset": "Değişiklikleri sıfırla",
+      "dragToMove": "Satırı taşımak için sürükleyin"
+    },
+    "columnRearrange": {
+      "rearrange": "Sütunları yeniden düzenle",
+      "dragToMove": "Sütunu taşımak için sürükleyin"
+    }
+  },
+  "validations": {
+    "tooShort": {
+      "preview": "Çok kısa, en az {minLength} karakter gerekli",
+      "fullError": "Lütfen en az {minLength} karakter girin. Girişiniz şu anda {n} karakter uzunluğunda. Özel karakterler birden fazla karakter olarak sayılabilir."
+    },
+    "tooLong": {
+      "preview": "Çok uzun, en fazla {maxLength} karaktere izin verilir",
+      "fullError": "Lütfen girişi en fazla {maxLength} karakter olacak şekilde kısaltın. Girişiniz şu anda {n} karakter uzunluğunda. Özel karakterler birden fazla karakter olarak sayılabilir."
+    },
+    "rangeUnderflow": {
+      "preview": "Çok düşük",
+      "fullError": "Girilen değer {min} değerinden büyük veya ona eşit olmalıdır."
+    },
+    "rangeOverflow": {
+      "preview": "Çok yüksek",
+      "fullError": "Girilen değer {max} değerinden küçük veya ona eşit olmalıdır."
+    },
+    "patternMismatch": {
+      "preview": "Geçersiz biçim",
+      "fullError": "Lütfen istenen biçime uyun."
+    },
+    "valueMissing": {
+      "preview": "Zorunlu",
+      "fullError": "Alan boş. Bu alan zorunludur ve doldurulmalıdır.",
+      "whitespaceError": "Lütfen geçerli bir metin girin (yalnızca boşluk karakterlerine izin verilmez)."
+    },
+    "stepMismatch": {
+      "preview": "Geçersiz sayı",
+      "fullError": "Lütfen {step} değerinin katı olan geçerli bir sayı girin."
+    },
+    "badInput": {
+      "preview": "Geçersiz giriş",
+      "fullError": "\"{value}\" beklenen türle eşleşmiyor."
+    },
+    "typeMismatch": {
+      "generic": {
+        "preview": "Geçersiz giriş türü",
+        "fullError": "\"{value}\" beklenen türle eşleşmiyor."
+      },
+      "email": {
+        "preview": "Geçersiz e-posta",
+        "fullError": "\"{value}\" geçerli bir e-posta adresi değil. \"ahmetyilmaz{'@'}example.com\" adresine benzer olmalıdır (bir adet {'@'} işareti ve bir nokta içermelidir)."
+      },
+      "number": {
+        "preview": "Geçersiz sayı",
+        "fullError": "\"{value}\" geçerli bir sayı değil. Yalnızca rakam ve isteğe bağlı olarak tek bir ondalık ayırıcı içerdiğinden emin olun."
+      },
+      "tel": {
+        "preview": "Geçersiz telefon numarası",
+        "fullError": "\"{value}\" geçerli bir telefon numarası değil."
+      },
+      "url": {
+        "preview": "Geçersiz URL",
+        "fullError": "\"{value}\" geçerli bir URL değil. Bir URL genellikle bir web sitesini gösterir ve \"https://www.example.com\" adresine benzer olmalıdır."
+      }
+    }
+  },
+  "select": {
+    "toggleDropDown": "Seçim penceresini aç/kapat",
+    "empty": "Veri yok",
+    "noMatch": "Aramanızla eşleşen öğe yok",
+    "searchInputLabel": "Liste öğelerini filtrele",
+    "clearSearch": "Arama filtresini temizle",
+    "searchPlaceholder": "Ara"
+  },
+  "selections": {
+    "selectAll": "Tümünü seç",
+    "selectFiltered": "Filtrelenenleri seç",
+    "selectGroup": "Seçilenler",
+    "currentSelection": "{n} seçildi"
+  },
+  "stepper": {
+    "decrement": "{stepSize} kadar azalt",
+    "increment": "{stepSize} kadar artır"
+  },
+  "table": {
+    "empty": "Bu tablo boş."
+  },
+  "link": {
+    "opensExternally": "(yeni sekmede açılır)"
+  },
+  "navItemOptionsLabel": "{label} alt sayfaları",
+  "navigation": {
+    "appLogo": "{appName} uygulama logosu",
+    "goToHome": "Ana sayfaya git",
+    "goBack": "Geri dön",
+    "moreNavItems": "+{n} daha",
+    "moreNavItemsLabel": "Diğer öğeler",
+    "showMoreNavItemsLabel": "Daha fazla öğe göster",
+    "userMenuLabel": "Kullanıcı seçenekleri",
+    "toggleBurgerMenu": "Hamburger menüyü aç/kapat",
+    "toggleContextMenu": "Bağlam menüsünü aç/kapat",
+    "navigationHeadline": "Navigasyon",
+    "moreActionsFlyout": "\"{column}\" sütunu için bir işlem seçin",
+    "moreActionsTrigger": "Sütun işlemlerini aç/kapat",
+    "collapse": "Daralt",
+    "expand": "Genişlet"
+  },
+  "tooltip": {
+    "neutral": "Bilgi ipucunu aç/kapat",
+    "danger": "Hata ipucunu aç/kapat",
+    "success": "Başarı ipucunu aç/kapat"
+  },
+  "colorScheme": {
+    "headline": "Görünümü değiştir",
+    "subtitle": "Uygulamanın görünümünü seçin:",
+    "appearance": "Görünüm",
+    "auto": {
+      "label": "Otomatik",
+      "description": "Uygulama, görünümünü otomatik olarak sistem ayarlarınıza uyarlar."
+    },
+    "light": {
+      "label": "Açık",
+      "description": "Açık mod, aydınlık ortamlar için en iyi kontrastı sağlar."
+    },
+    "dark": {
+      "label": "Koyu",
+      "description": "Bu renk modu, daha karanlık ortamlar için optimize edilmiştir."
+    }
+  },
+  "pagination": {
+    "label": "Sayfalandırma",
+    "ofPages": "/ {pages} sayfa | / {pages} sayfa",
+    "previous": "önceki sayfa",
+    "next": "sonraki sayfa",
+    "buttonLabel": "Sayfa {page}",
+    "morePages": "Aradaki diğer sayfalar",
+    "select": {
+      "label": "Sayfa seçimi",
+      "listLabel": "Mevcut sayfalar"
+    },
+    "currentOfTotalPages": "1/1 sayfa | {current}/{total} sayfa"
+  },
+  "input": {
+    "clear": "Girişi temizle",
+    "showPassword": "Şifreyi göster",
+    "hidePassword": "Şifreyi gizle"
+  },
+  "dialog": {
+    "close": "İletişim kutusunu kapat"
+  },
+  "headline": {
+    "copyLink": "Bu başlığın bağlantısını kopyala",
+    "copyLinkTo": "Başlığın bağlantısını kopyala:"
+  },
+  "avatar": {
+    "ariaLabel": "{fullName} kullanıcısının avatarı"
+  },
+  "filterTag": {
+    "clickToAdd": "\"{label}\" filtresini ekle",
+    "clickToRemove": "\"{label}\" filtresini kaldır"
+  },
+  "languageSelect": {
+    "label": "Dil",
+    "headline": "Dili değiştir",
+    "subtitle": "Uygulamanın dilini seçin:"
+  },
+  "resizeHandle": {
+    "label": "Genişliği değiştirmek için sürükleyin"
+  },
+  "fileUpload": {
+    "select": "Seç",
+    "clickToUpload": "Seçmek için tıklayın",
+    "orDragAndDrop": "veya dosyayı sürükleyip bırakın",
+    "maxFileSize": "Maksimum dosya boyutu",
+    "inTotal": "toplamda",
+    "maxFileCount": "Toplamda en fazla {n} dosya seçilebilir",
+    "allowedFileTypes": "İzin verilen dosya türleri: {types}",
+    "hideFilesButton": "Tüm dosyaları gizle",
+    "revealFilesButton": "Tüm dosyaları göster",
+    "removeFile": "Dosyayı kaldır",
+    "requiredError": "En az bir dosya yüklemeniz gerekir",
+    "status": {
+      "fileTypeError": "'.{extension}' uzantılı dosya geçersiz",
+      "fileSizeError": "Dosya, izin verilen maksimum boyut olan {size} değerini aşıyor",
+      "maxFileSizeError": "Tüm dosyaların toplam boyutu, izin verilen maksimum {size} değerini aşıyor",
+      "maxCountError": "Dosya sayısı, izin verilen maksimum {count} değerini aşıyor"
+    }
+  },
+  "globalFAB": {
+    "label": "Genel işlemler"
+  },
+  "calendar": {
+    "todayButton": {
+      "label": "Bugün",
+      "tooltip": "Bugüne git"
+    },
+    "calendarWeek": "Hf.",
+    "calendarWeekButtonLabel": "{weekNumber}. takvim haftasını seç",
+    "previousMonthButton": "Önceki ay",
+    "nextMonthButton": "Sonraki ay",
+    "monthYearPicker": "Ay ve yıl seçici"
+  },
+  "flyoutMenu": {
+    "moreActions": "Diğer işlemler",
+    "toggleActions": {
+      "click": "İşlemlerin görünürlüğünü değiştirmek için tıklayın",
+      "hover": "İşlemlerin görünürlüğünü değiştirmek için üzerine gelin veya odaklanın"
+    }
+  },
+  "slider": {
+    "decreaseValueBy": "Değeri {n} kadar azalt",
+    "increaseValueBy": "Değeri {n} kadar artır",
+    "changeValue": "Değeri değiştir",
+    "changeStartValue": "Başlangıç değerini değiştir",
+    "changeEndValue": "Bitiş değerini değiştir"
+  },
+  "codeTabs": {
+    "label": "Kod parçacıkları",
+    "copySnippet": "Kodu kopyala",
+    "copied": "Kopyalandı!",
+    "failed": "Başarısız!",
+    "tabLabel": "Kod"
+  },
+  "search": {
+    "label": "Ara",
+    "filterLabel": "Filtreleri aç/kapat",
+    "selectFilter": "Filtreleri seç",
+    "leadingShortcutPlaceholder": "Aramak için",
+    "trailingShortcutPlaceholder": "tuşuna basın"
+  },
+  "globalSearch": {
+    "label": "Genel arama",
+    "searchResults": "Arama sonuçları",
+    "input": {
+      "label": "İçerik ara",
+      "placeholder": "Ara..."
+    },
+    "shortcuts": {
+      "move": "Gezin",
+      "select": "Seç"
+    },
+    "system": "Sistem"
+  },
+  "timePicker": {
+    "placeholder": {
+      "hour": "SS",
+      "minute": "DD",
+      "second": "SN"
+    },
+    "labels": {
+      "from": "başlangıç",
+      "to": "bitiş",
+      "iconButton": "Saat seçiciyi aç",
+      "popover": "Saat seçici",
+      "hour": "Saat",
+      "minute": "Dakika",
+      "second": "Saniye",
+      "listLabel": "Saat seçenekleri",
+      "am": "ÖÖ",
+      "pm": "ÖS",
+      "timeSuffix": "ÖÖ veya ÖS seçin"
+    },
+    "errors": {
+      "outsideRange": "Zaman aralığı {min} ile {max} arasında olmalıdır.",
+      "timeBeforeMin": "Zaman aralığı {min} saatinden sonra başlamalıdır",
+      "timeAfterMax": "Zaman aralığı {max} saatinden önce bitmelidir",
+      "endTimeAfterStartTime": "Bitiş saati, başlangıç saatinden sonra olmalıdır."
+    }
+  },
+  "itemsPerPage": {
+    "label": "Sayfa başına öğe",
+    "select": {
+      "listLabel": "Sayfa başına öğe sayısını seçin"
+    }
+  },
+  "tableOfContents": {
+    "label": "İçindekiler"
+  },
+  "key": {
+    "label": "\"{name}\" tuşu"
+  },
+  "editor": {
+    "bold": "Kalın",
+    "italic": "İtalik",
+    "underline": "Altı çizili",
+    "strike": "Üstü çizili",
+    "alignments": {
+      "left": "Sola hizalı",
+      "center": "Ortalanmış",
+      "right": "Sağa hizalı",
+      "block": "İki yana hizalı"
+    },
+    "link": {
+      "edit": "Bağlantıyı düzenle",
+      "link": "Bağlantı",
+      "text": "Metin"
+    },
+    "quote": "Alıntı",
+    "undo": "Geri al",
+    "redo": "Yinele",
+    "headings": {
+      "headlines": "Başlıklar",
+      "level": "Başlık {n}",
+      "paragraph": "Metin"
+    },
+    "lists": {
+      "lists": "Listeler",
+      "orderedList": "Numaralı liste",
+      "unorderedList": "Madde işaretli liste"
+    },
+    "blockquote": "Alıntı bloğu"
+  },
+  "datePicker": {
+    "popoverLabel": "Takvim"
+  },
+  "accordion": {
+    "toggle": "İçeriği açmak/kapatmak için tıklayın"
+  },
+  "errors": {
+    "backToHome": "Ana sayfaya dön",
+    "technicalDetails": "Teknik hata ayrıntıları"
+  }
+}
