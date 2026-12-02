@@ -140,14 +140,8 @@ defineExpose({ input });
     :list-description="props.popoverOptions?.description"
     @validity-change="emit('validityChange', $event)"
   >
-    <template #toggleIcon>
-      <OnyxFormElementAction
-        :label="t('select.toggleDropDown')"
-        :icon="iconClock"
-        :disabled="disabled || props.readonly || props.loading"
-        highlighted="auto"
-        @click="open = !open"
-      />
+    <template #toggleIcon="toggleIconProps">
+      <OnyxFormElementAction v-bind="toggleIconProps" :icon="iconClock" />
     </template>
 
     <!-- pass through slots -->

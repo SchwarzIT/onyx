@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { iconChevronDownSmall, iconClock, iconXSmall } from "@sit-onyx/icons";
+import { iconClock, iconXSmall } from "@sit-onyx/icons";
 import { computed, useTemplateRef } from "vue";
 import { useAutofocus } from "../../composables/useAutoFocus.js";
 import { useClearButton } from "../../composables/useClearButton.js";
@@ -12,7 +12,6 @@ import { useFormContext } from "../OnyxForm/OnyxForm.core.js";
 import OnyxFormElementAction from "../OnyxFormElementAction/OnyxFormElementAction.vue";
 import OnyxFormElementV2 from "../OnyxFormElementV2/OnyxFormElementV2.vue";
 import { customMessageToFormElementV2Message } from "../OnyxFormElementV2/useLegacyFormElementProps.js";
-import OnyxIcon from "../OnyxIcon/OnyxIcon.vue";
 import OnyxSelect from "../OnyxSelect/OnyxSelect.vue";
 import type { SelectOption } from "../OnyxSelect/types.js";
 import type { OnyxTimePickerProps, OnyxTimePickerSlots } from "./types.js";
@@ -155,12 +154,7 @@ defineExpose({ input });
           hide-label
           hide-clear-icon
           :options="amPmOptions"
-        >
-          <template #toggleIcon>
-            <!-- TODO: fix this to toggle the select -->
-            <OnyxIcon :icon="iconChevronDownSmall" />
-          </template>
-        </OnyxSelect>
+        />
       </slot>
     </template>
 
