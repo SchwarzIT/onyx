@@ -1,0 +1,378 @@
+{
+  "yes": "Jā",
+  "no": "Nē",
+  "optional": "(neobligāts)",
+  "cancel": "Atcelt",
+  "apply": "Lietot",
+  "back": "Atpakaļ",
+  "close": "Aizvērt",
+  "now": "Tagad",
+  "save": "Saglabāt",
+  "breadcrumb": {
+    "label": "Navigācijas ceļš",
+    "home": "Sākums"
+  },
+  "dataGrid": {
+    "head": {
+      "selection": {
+        "selectAll": "Atlasīt visas rindas",
+        "deselectAll": "Noņemt atlasi visām rindām",
+        "select": "Pievienot atlasei rindu ar ID '{id}'.",
+        "deselect": "Noņemt no atlases rindu ar ID '{id}'."
+      },
+      "sorting": {
+        "action": {
+          "asc": "Kārtot tabulu augošā secībā pēc kolonnas {field}.",
+          "desc": "Kārtot tabulu dilstošā secībā pēc kolonnas {field}.",
+          "none": "Atiestatīt kārtošanu."
+        },
+        "menu": {
+          "asc": "Kārtot augošā secībā",
+          "desc": "Kārtot dilstošā secībā",
+          "none": "Bez kārtošanas"
+        }
+      },
+      "filtering": {
+        "removeLabel": "Noņemt kolonnas {column} meklēšanas vaicājumu",
+        "menu": {
+          "label": "Meklēt kolonnā {column}",
+          "placeholder": "Meklēt kolonnā"
+        }
+      },
+      "hideColumns": {
+        "revealFlyout": "Paslēpto kolonnu saraksts",
+        "revealTrigger": "Rādīt paslēptās kolonnas",
+        "menu": {
+          "hideButton": "Paslēpt kolonnu",
+          "lastColumnTooltip": "Pēdējo kolonnu nevar paslēpt."
+        }
+      }
+    },
+    "editing": {
+      "label": "{column} ar ID {id}"
+    },
+    "loadMore": "Ielādēt vairāk",
+    "rowRearrange": {
+      "rearrange": "Pārkārtot rindas",
+      "reset": "Atiestatīt izmaiņas",
+      "dragToMove": "Velciet, lai pārvietotu rindu"
+    },
+    "columnRearrange": {
+      "rearrange": "Pārkārtot kolonnas",
+      "dragToMove": "Velciet, lai pārvietotu kolonnu"
+    }
+  },
+  "validations": {
+    "tooShort": {
+      "preview": "Pārāk īss, minimālais rakstzīmju skaits: {minLength}",
+      "fullError": "Ievadei jābūt vismaz {minLength} rakstzīmju garai. Pašreizējais garums: {n}. Speciālās rakstzīmes var aizņemt vairāk nekā vienu rakstzīmi."
+    },
+    "tooLong": {
+      "preview": "Pārāk garš, maksimālais rakstzīmju skaits: {maxLength}",
+      "fullError": "Saīsiniet ievadi līdz {maxLength} rakstzīmēm vai mazāk. Pašreizējais garums: {n}. Speciālās rakstzīmes var aizņemt vairāk nekā vienu rakstzīmi."
+    },
+    "rangeUnderflow": {
+      "preview": "Pārāk maza vērtība",
+      "fullError": "Ievades vērtībai jābūt lielākai par {min} vai vienādai ar to."
+    },
+    "rangeOverflow": {
+      "preview": "Pārāk liela vērtība",
+      "fullError": "Ievades vērtībai jābūt mazākai par {max} vai vienādai ar to."
+    },
+    "patternMismatch": {
+      "preview": "Nederīgs formāts",
+      "fullError": "Lūdzu, ievērojiet pieprasīto formātu."
+    },
+    "valueMissing": {
+      "preview": "Obligāts",
+      "fullError": "Lauks ir tukšs. Tas ir obligāts un ir jāaizpilda.",
+      "whitespaceError": "Lūdzu, ievadiet derīgu tekstu (tikai atstarpes nav atļautas)."
+    },
+    "stepMismatch": {
+      "preview": "Nederīgs skaitlis",
+      "fullError": "Lūdzu, ievadiet derīgu skaitli, kas ir {step} daudzkārtnis."
+    },
+    "badInput": {
+      "preview": "Nederīga ievade",
+      "fullError": "\"{value}\" neatbilst gaidītajam tipam."
+    },
+    "typeMismatch": {
+      "generic": {
+        "preview": "Nederīgs ievades tips",
+        "fullError": "\"{value}\" neatbilst gaidītajam tipam."
+      },
+      "email": {
+        "preview": "Nederīga e-pasta adrese",
+        "fullError": "\"{value}\" nav derīga e-pasta adrese. Tai jābūt līdzīgai \"janis.berzins{'@'}piemers.lv\" (jāietver viens simbols {'@'} un punkts)."
+      },
+      "number": {
+        "preview": "Nederīgs skaitlis",
+        "fullError": "\"{value}\" nav derīgs skaitlis. Pārliecinieties, ka tas satur tikai ciparus un, ja nepieciešams, vienu decimālatdalītāju."
+      },
+      "tel": {
+        "preview": "Nederīgs tālruņa numurs",
+        "fullError": "\"{value}\" nav derīgs tālruņa numurs."
+      },
+      "url": {
+        "preview": "Nederīgs URL",
+        "fullError": "\"{value}\" nav derīgs URL. URL parasti norāda uz tīmekļa vietni, un tam jābūt līdzīgam \"https://www.piemers.lv\"."
+      }
+    }
+  },
+  "select": {
+    "toggleDropDown": "Rādīt vai paslēpt atlases logu",
+    "empty": "Nav pieejamu datu",
+    "noMatch": "Neviens vienums neatbilst meklēšanas vaicājumam",
+    "searchInputLabel": "Filtrēt saraksta vienumus",
+    "clearSearch": "Notīrīt meklēšanas filtru",
+    "searchPlaceholder": "Meklēt"
+  },
+  "selections": {
+    "selectAll": "Atlasīt visu",
+    "selectFiltered": "Atlasīt filtrētos",
+    "selectGroup": "Atlasītie",
+    "currentSelection": "Atlasīti: {n}"
+  },
+  "stepper": {
+    "decrement": "Samazināt par {stepSize}",
+    "increment": "Palielināt par {stepSize}"
+  },
+  "table": {
+    "empty": "Šī tabula ir tukša."
+  },
+  "link": {
+    "opensExternally": "(atveras jaunā cilnē)"
+  },
+  "navItemOptionsLabel": "Apakšlapas: {label}",
+  "navigation": {
+    "appLogo": "Lietotnes {appName} logotips",
+    "goToHome": "Doties uz sākumlapu",
+    "goBack": "Atgriezties",
+    "moreNavItems": "+{n} vairāk",
+    "moreNavItemsLabel": "Vairāk vienumu",
+    "showMoreNavItemsLabel": "Rādīt vairāk vienumu",
+    "userMenuLabel": "Lietotāja opcijas",
+    "toggleBurgerMenu": "Rādīt vai paslēpt izvēlni",
+    "toggleContextMenu": "Rādīt vai paslēpt konteksta izvēlni",
+    "navigationHeadline": "Navigācija",
+    "moreActionsFlyout": "Izvēlieties darbību kolonnai \"{column}\"",
+    "moreActionsTrigger": "Rādīt vai paslēpt kolonnas darbības",
+    "collapse": "Sakļaut",
+    "expand": "Izvērst"
+  },
+  "tooltip": {
+    "neutral": "Rādīt vai paslēpt informatīvo rīka padomu",
+    "danger": "Rādīt vai paslēpt kļūdas rīka padomu",
+    "success": "Rādīt vai paslēpt veiksmes rīka padomu"
+  },
+  "colorScheme": {
+    "headline": "Mainīt izskatu",
+    "subtitle": "Izvēlieties lietotnes izskatu:",
+    "appearance": "Izskats",
+    "auto": {
+      "label": "Automātiski",
+      "description": "Lietotne automātiski pielāgo savu izskatu jūsu sistēmas iestatījumiem."
+    },
+    "light": {
+      "label": "Gaišs",
+      "description": "Gaišais režīms nodrošina optimālu kontrastu gaišā vidē."
+    },
+    "dark": {
+      "label": "Tumšs",
+      "description": "Šis krāsu režīms ir optimizēts tumšākai videi."
+    }
+  },
+  "pagination": {
+    "label": "Lappušu numerācija",
+    "ofPages": "no {pages} lappuses | no {pages} lappusēm",
+    "previous": "iepriekšējā lappuse",
+    "next": "nākamā lappuse",
+    "buttonLabel": "Lappuse {page}",
+    "morePages": "Vairāk lappušu starpā",
+    "select": {
+      "label": "Lappuses izvēle",
+      "listLabel": "Pieejamās lappuses"
+    },
+    "currentOfTotalPages": "1/1 lappuse | {current}/{total} lpp."
+  },
+  "input": {
+    "clear": "Notīrīt ievadi",
+    "showPassword": "Rādīt paroli",
+    "hidePassword": "Paslēpt paroli"
+  },
+  "dialog": {
+    "close": "Aizvērt dialoglodziņu"
+  },
+  "headline": {
+    "copyLink": "Kopēt saiti uz šo virsrakstu",
+    "copyLinkTo": "Kopēt saiti uz virsrakstu:"
+  },
+  "avatar": {
+    "ariaLabel": "Avatārs: {fullName}"
+  },
+  "filterTag": {
+    "clickToAdd": "Pievienot filtru \"{label}\"",
+    "clickToRemove": "Noņemt filtru \"{label}\""
+  },
+  "languageSelect": {
+    "label": "Valoda",
+    "headline": "Mainīt valodu",
+    "subtitle": "Izvēlieties lietotnes valodu:"
+  },
+  "resizeHandle": {
+    "label": "Velciet, lai mainītu platumu"
+  },
+  "fileUpload": {
+    "select": "Atlasīt",
+    "clickToUpload": "Noklikšķiniet, lai atlasītu",
+    "orDragAndDrop": "vai ievelciet failu šeit",
+    "maxFileSize": "Maksimālais faila lielums",
+    "inTotal": "kopā",
+    "maxFileCount": "Maksimālais atlasāmo failu skaits: {n}",
+    "allowedFileTypes": "Atļautie failu tipi: {types}",
+    "hideFilesButton": "Paslēpt visus failus",
+    "revealFilesButton": "Rādīt visus failus",
+    "removeFile": "Noņemt failu",
+    "requiredError": "Jāaugšupielādē vismaz viens fails",
+    "status": {
+      "fileTypeError": "Fails ar paplašinājumu '.{extension}' nav derīgs",
+      "fileSizeError": "Fails pārsniedz maksimālo atļauto lielumu ({size})",
+      "maxFileSizeError": "Visu failu kopējais lielums pārsniedz maksimālo atļauto lielumu ({size})",
+      "maxCountError": "Failu skaits pārsniedz maksimālo atļauto skaitu ({count})"
+    }
+  },
+  "globalFAB": {
+    "label": "Globālās darbības"
+  },
+  "calendar": {
+    "todayButton": {
+      "label": "Šodien",
+      "tooltip": "Pāriet uz šodienu"
+    },
+    "calendarWeek": "Ned.",
+    "calendarWeekButtonLabel": "Atlasīt {weekNumber}. nedēļu",
+    "previousMonthButton": "Iepriekšējais mēnesis",
+    "nextMonthButton": "Nākamais mēnesis",
+    "monthYearPicker": "Mēneša un gada atlasītājs"
+  },
+  "flyoutMenu": {
+    "moreActions": "Vairāk darbību",
+    "toggleActions": {
+      "click": "Noklikšķiniet, lai parādītu vai paslēptu darbības",
+      "hover": "Novietojiet kursoru vai fokusu, lai parādītu vai paslēptu darbības"
+    }
+  },
+  "slider": {
+    "decreaseValueBy": "Samazināt vērtību par {n}",
+    "increaseValueBy": "Palielināt vērtību par {n}",
+    "changeValue": "Mainīt vērtību",
+    "changeStartValue": "Mainīt sākuma vērtību",
+    "changeEndValue": "Mainīt beigu vērtību"
+  },
+  "codeTabs": {
+    "label": "Koda fragmenti",
+    "copySnippet": "Kopēt kodu",
+    "copied": "Nokopēts!",
+    "failed": "Neizdevās!",
+    "tabLabel": "Kods"
+  },
+  "search": {
+    "label": "Meklēšana",
+    "filterLabel": "Rādīt vai paslēpt filtrus",
+    "selectFilter": "Atlasīt filtrus",
+    "leadingShortcutPlaceholder": "Nospiediet",
+    "trailingShortcutPlaceholder": "meklēšanai"
+  },
+  "globalSearch": {
+    "label": "Globālā meklēšana",
+    "searchResults": "Meklēšanas rezultāti",
+    "input": {
+      "label": "Meklēt saturu",
+      "placeholder": "Meklēt..."
+    },
+    "shortcuts": {
+      "move": "Pārvietoties",
+      "select": "Atlasīt"
+    },
+    "system": "Sistēma"
+  },
+  "timePicker": {
+    "placeholder": {
+      "hour": "HH",
+      "minute": "MM",
+      "second": "SS"
+    },
+    "labels": {
+      "from": "no",
+      "to": "līdz",
+      "iconButton": "Atvērt laika atlasītāju",
+      "popover": "Laika atlasītājs",
+      "hour": "Stunda",
+      "minute": "Minūte",
+      "second": "Sekunde",
+      "listLabel": "Laika opcijas",
+      "am": "AM",
+      "pm": "PM",
+      "timeSuffix": "Atlasīt AM vai PM"
+    },
+    "errors": {
+      "outsideRange": "Laikam jābūt no {min} līdz {max}.",
+      "timeBeforeMin": "Laikam jābūt pēc {min}.",
+      "timeAfterMax": "Laikam jābūt pirms {max}.",
+      "endTimeAfterStartTime": "Beigu laikam jābūt pēc sākuma laika."
+    }
+  },
+  "itemsPerPage": {
+    "label": "Vienumi lappusē",
+    "select": {
+      "listLabel": "Atlasīt vienumu skaitu lappusē"
+    }
+  },
+  "tableOfContents": {
+    "label": "Satura rādītājs"
+  },
+  "key": {
+    "label": "Taustiņš \"{name}\""
+  },
+  "editor": {
+    "bold": "Treknraksts",
+    "italic": "Slīpraksts",
+    "underline": "Pasvītrojums",
+    "strike": "Pārsvītrojums",
+    "alignments": {
+      "left": "Līdzināts pa kreisi",
+      "center": "Centrēts",
+      "right": "Līdzināts pa labi",
+      "block": "Līdzināts abās malās"
+    },
+    "link": {
+      "edit": "Rediģēt saiti",
+      "link": "Saite",
+      "text": "Teksts"
+    },
+    "quote": "Citāts",
+    "undo": "Atsaukt",
+    "redo": "Atcelt atsaukšanu",
+    "headings": {
+      "headlines": "Virsraksti",
+      "level": "Virsraksts {n}",
+      "paragraph": "Teksts"
+    },
+    "lists": {
+      "lists": "Saraksti",
+      "orderedList": "Numurēts saraksts",
+      "unorderedList": "Aizzīmju saraksts"
+    },
+    "blockquote": "Citāta bloks"
+  },
+  "datePicker": {
+    "popoverLabel": "Kalendārs"
+  },
+  "accordion": {
+    "toggle": "Noklikšķiniet, lai izvērstu vai sakļautu saturu"
+  },
+  "errors": {
+    "backToHome": "Atpakaļ uz sākumlapu",
+    "technicalDetails": "Tehniskā informācija par kļūdu"
+  }
+}

@@ -1,0 +1,378 @@
+{
+  "yes": "Да",
+  "no": "Не",
+  "optional": "(незадолжително)",
+  "cancel": "Откажи",
+  "apply": "Примени",
+  "back": "Назад",
+  "close": "Затвори",
+  "now": "Сега",
+  "save": "Зачувај",
+  "breadcrumb": {
+    "label": "Навигациска патека",
+    "home": "Почетна"
+  },
+  "dataGrid": {
+    "head": {
+      "selection": {
+        "selectAll": "Избери ги сите редови",
+        "deselectAll": "Поништи го изборот на сите редови",
+        "select": "Додај го редот со ID '{id}' во изборот.",
+        "deselect": "Отстрани го редот со ID '{id}' од изборот."
+      },
+      "sorting": {
+        "action": {
+          "asc": "Подреди ја табелата растечки според колоната {field}.",
+          "desc": "Подреди ја табелата опаѓачки според колоната {field}.",
+          "none": "Ресетирај го подредувањето."
+        },
+        "menu": {
+          "asc": "Подреди растечки",
+          "desc": "Подреди опаѓачки",
+          "none": "Без подредување"
+        }
+      },
+      "filtering": {
+        "removeLabel": "Отстрани го поимот за пребарување за колоната {column}",
+        "menu": {
+          "label": "Пребарај ја колоната {column}",
+          "placeholder": "Пребарај ја колоната"
+        }
+      },
+      "hideColumns": {
+        "revealFlyout": "Список на скриени колони",
+        "revealTrigger": "Прикажи ги скриените колони",
+        "menu": {
+          "hideButton": "Скриј ја колоната",
+          "lastColumnTooltip": "Последната колона не може да се скрие."
+        }
+      }
+    },
+    "editing": {
+      "label": "{column} со ID {id}"
+    },
+    "loadMore": "Вчитај повеќе",
+    "rowRearrange": {
+      "rearrange": "Преуреди ги редовите",
+      "reset": "Поништи ги промените",
+      "dragToMove": "Повлечете за да го преместите редот"
+    },
+    "columnRearrange": {
+      "rearrange": "Преуреди ги колоните",
+      "dragToMove": "Повлечете за да ја преместите колоната"
+    }
+  },
+  "validations": {
+    "tooShort": {
+      "preview": "Прекратко, потребни се најмалку {minLength} знаци",
+      "fullError": "Продолжете го внесот на најмалку {minLength} знаци. Моментално има {n} знаци. Посебните знаци може да заземаат повеќе од еден знак."
+    },
+    "tooLong": {
+      "preview": "Предолго, дозволени се најмногу {maxLength} знаци",
+      "fullError": "Скратете го внесот на {maxLength} знаци или помалку. Моментално има {n} знаци. Посебните знаци може да заземаат повеќе од еден знак."
+    },
+    "rangeUnderflow": {
+      "preview": "Премногу ниско",
+      "fullError": "Внесената вредност мора да биде поголема или еднаква на {min}."
+    },
+    "rangeOverflow": {
+      "preview": "Премногу високо",
+      "fullError": "Внесената вредност мора да биде помала или еднаква на {max}."
+    },
+    "patternMismatch": {
+      "preview": "Неважечки формат",
+      "fullError": "Внесете ги податоците во бараниот формат."
+    },
+    "valueMissing": {
+      "preview": "Задолжително",
+      "fullError": "Полето е празно, а е задолжително и мора да се пополни.",
+      "whitespaceError": "Внесете важечки текст (не се дозволени само празни места)."
+    },
+    "stepMismatch": {
+      "preview": "Неважечки број",
+      "fullError": "Внесете важечки број што е повеќекратник на {step}."
+    },
+    "badInput": {
+      "preview": "Неважечки внес",
+      "fullError": "\"{value}\" не одговара на очекуваниот тип."
+    },
+    "typeMismatch": {
+      "generic": {
+        "preview": "Неважечки тип на внес",
+        "fullError": "\"{value}\" не одговара на очекуваниот тип."
+      },
+      "email": {
+        "preview": "Неважечка е-пошта",
+        "fullError": "\"{value}\" не е важечка адреса за е-пошта. Треба да биде слична на \"petar.petrovski{'@'}example.com\" (мора да содржи еден знак {'@'} и точка)."
+      },
+      "number": {
+        "preview": "Неважечки број",
+        "fullError": "\"{value}\" не е важечки број. Проверете дали содржи само цифри и, по потреба, еден децимален знак."
+      },
+      "tel": {
+        "preview": "Неважечки телефонски број",
+        "fullError": "\"{value}\" не е важечки телефонски број."
+      },
+      "url": {
+        "preview": "Неважечка URL-адреса",
+        "fullError": "\"{value}\" не е важечка URL-адреса. URL-адресата обично покажува кон веб-страница и треба да биде слична на \"https://www.example.com\"."
+      }
+    }
+  },
+  "select": {
+    "toggleDropDown": "Отвори/затвори го списокот за избор",
+    "empty": "Нема достапни податоци",
+    "noMatch": "Ниедна ставка не одговара на пребарувањето",
+    "searchInputLabel": "Филтрирај ги ставките од списокот",
+    "clearSearch": "Исчисти го филтерот за пребарување",
+    "searchPlaceholder": "Пребарај"
+  },
+  "selections": {
+    "selectAll": "Избери ги сите",
+    "selectFiltered": "Избери ги филтрираните",
+    "selectGroup": "Избрани",
+    "currentSelection": "Избрани: {n}"
+  },
+  "stepper": {
+    "decrement": "Намали за {stepSize}",
+    "increment": "Зголеми за {stepSize}"
+  },
+  "table": {
+    "empty": "Табелата е празна."
+  },
+  "link": {
+    "opensExternally": "(се отвора во нова картичка)"
+  },
+  "navItemOptionsLabel": "Подстраници на {label}",
+  "navigation": {
+    "appLogo": "Лого на апликацијата {appName}",
+    "goToHome": "Оди на почетната страница",
+    "goBack": "Назад",
+    "moreNavItems": "+{n} повеќе",
+    "moreNavItemsLabel": "Повеќе ставки",
+    "showMoreNavItemsLabel": "Прикажи повеќе ставки",
+    "userMenuLabel": "Кориснички опции",
+    "toggleBurgerMenu": "Отвори/затвори го менито",
+    "toggleContextMenu": "Отвори/затвори го контекстното мени",
+    "navigationHeadline": "Навигација",
+    "moreActionsFlyout": "Изберете дејство за колоната \"{column}\"",
+    "moreActionsTrigger": "Отвори/затвори ги дејствата за колоната",
+    "collapse": "Собери",
+    "expand": "Прошири"
+  },
+  "tooltip": {
+    "neutral": "Прикажи/скриј го информативниот совет",
+    "danger": "Прикажи/скриј го советот за грешка",
+    "success": "Прикажи/скриј го советот за успех"
+  },
+  "colorScheme": {
+    "headline": "Промени го изгледот",
+    "subtitle": "Изберете го изгледот на апликацијата:",
+    "appearance": "Изглед",
+    "auto": {
+      "label": "Автоматски",
+      "description": "Апликацијата автоматски го прилагодува својот изглед според поставките на вашиот систем."
+    },
+    "light": {
+      "label": "Светло",
+      "description": "Светлиот режим обезбедува оптимален контраст за светли средини."
+    },
+    "dark": {
+      "label": "Темно",
+      "description": "Овој режим на бои е оптимизиран за потемни средини."
+    }
+  },
+  "pagination": {
+    "label": "Пагинација",
+    "ofPages": "од {pages} страница | од {pages} страници",
+    "previous": "претходна страница",
+    "next": "следна страница",
+    "buttonLabel": "Страница {page}",
+    "morePages": "Уште страници помеѓу",
+    "select": {
+      "label": "Избор на страница",
+      "listLabel": "Достапни страници"
+    },
+    "currentOfTotalPages": "1/1 страница | {current}/{total} страници"
+  },
+  "input": {
+    "clear": "Исчисти го внесот",
+    "showPassword": "Прикажи ја лозинката",
+    "hidePassword": "Скриј ја лозинката"
+  },
+  "dialog": {
+    "close": "Затвори го дијалогот"
+  },
+  "headline": {
+    "copyLink": "Копирај врска до овој наслов",
+    "copyLinkTo": "Копирај врска до насловот:"
+  },
+  "avatar": {
+    "ariaLabel": "Аватар на {fullName}"
+  },
+  "filterTag": {
+    "clickToAdd": "Додај филтер \"{label}\"",
+    "clickToRemove": "Отстрани филтер \"{label}\""
+  },
+  "languageSelect": {
+    "label": "Јазик",
+    "headline": "Промени го јазикот",
+    "subtitle": "Изберете го јазикот на апликацијата:"
+  },
+  "resizeHandle": {
+    "label": "Повлечете за да ја промените ширината"
+  },
+  "fileUpload": {
+    "select": "Избери",
+    "clickToUpload": "Кликнете за избор",
+    "orDragAndDrop": "или повлечете и пуштете датотека",
+    "maxFileSize": "Максимална големина на датотека",
+    "inTotal": "вкупно",
+    "maxFileCount": "Може да се изберат најмногу {n} датотеки вкупно",
+    "allowedFileTypes": "Дозволени типови датотеки: {types}",
+    "hideFilesButton": "Скриј ги сите датотеки",
+    "revealFilesButton": "Прикажи ги сите датотеки",
+    "removeFile": "Отстрани ја датотеката",
+    "requiredError": "Мора да прикачите најмалку една датотека",
+    "status": {
+      "fileTypeError": "Датотеката со наставка '.{extension}' не е важечка",
+      "fileSizeError": "Датотеката ја надминува максимално дозволената големина од {size}",
+      "maxFileSizeError": "Вкупната големина на сите датотеки го надминува дозволениот максимум од {size}",
+      "maxCountError": "Бројот на датотеки го надминува дозволениот максимум од {count}"
+    }
+  },
+  "globalFAB": {
+    "label": "Глобални дејства"
+  },
+  "calendar": {
+    "todayButton": {
+      "label": "Денес",
+      "tooltip": "Оди на денешниот ден"
+    },
+    "calendarWeek": "Нед.",
+    "calendarWeekButtonLabel": "Избери календарска недела {weekNumber}",
+    "previousMonthButton": "Претходен месец",
+    "nextMonthButton": "Следен месец",
+    "monthYearPicker": "Избор на месец и година"
+  },
+  "flyoutMenu": {
+    "moreActions": "Повеќе дејства",
+    "toggleActions": {
+      "click": "Кликнете за да ги прикажете или скриете дејствата",
+      "hover": "Поставете го покажувачот или фокусот за да ги прикажете или скриете дејствата"
+    }
+  },
+  "slider": {
+    "decreaseValueBy": "Намали ја вредноста за {n}",
+    "increaseValueBy": "Зголеми ја вредноста за {n}",
+    "changeValue": "Промени ја вредноста",
+    "changeStartValue": "Промени ја почетната вредност",
+    "changeEndValue": "Промени ја крајната вредност"
+  },
+  "codeTabs": {
+    "label": "Делови од код",
+    "copySnippet": "Копирај го кодот",
+    "copied": "Копирано!",
+    "failed": "Неуспешно!",
+    "tabLabel": "Код"
+  },
+  "search": {
+    "label": "Пребарување",
+    "filterLabel": "Прикажи/скриј ги филтрите",
+    "selectFilter": "Избери филтри",
+    "leadingShortcutPlaceholder": "Притиснете",
+    "trailingShortcutPlaceholder": "за пребарување"
+  },
+  "globalSearch": {
+    "label": "Глобално пребарување",
+    "searchResults": "Резултати од пребарувањето",
+    "input": {
+      "label": "Пребарај содржина",
+      "placeholder": "Пребарај..."
+    },
+    "shortcuts": {
+      "move": "Навигирај",
+      "select": "Избери"
+    },
+    "system": "Систем"
+  },
+  "timePicker": {
+    "placeholder": {
+      "hour": "ЧЧ",
+      "minute": "ММ",
+      "second": "СС"
+    },
+    "labels": {
+      "from": "од",
+      "to": "до",
+      "iconButton": "Отвори го изборот на време",
+      "popover": "Избор на време",
+      "hour": "Час",
+      "minute": "Минута",
+      "second": "Секунда",
+      "listLabel": "Опции за време",
+      "am": "AM",
+      "pm": "PM",
+      "timeSuffix": "Изберете AM или PM"
+    },
+    "errors": {
+      "outsideRange": "Времето мора да биде помеѓу {min} и {max}.",
+      "timeBeforeMin": "Времето мора да започнува по {min}.",
+      "timeAfterMax": "Времето мора да завршува пред {max}.",
+      "endTimeAfterStartTime": "Времето на завршување мора да биде по времето на почеток."
+    }
+  },
+  "itemsPerPage": {
+    "label": "Ставки по страница",
+    "select": {
+      "listLabel": "Изберете број на ставки по страница"
+    }
+  },
+  "tableOfContents": {
+    "label": "Содржина"
+  },
+  "key": {
+    "label": "Тастер \"{name}\""
+  },
+  "editor": {
+    "bold": "Задебелено",
+    "italic": "Закосено",
+    "underline": "Подвлечено",
+    "strike": "Прецртано",
+    "alignments": {
+      "left": "Порамнето лево",
+      "center": "Центрирано",
+      "right": "Порамнето десно",
+      "block": "Двострано порамнето"
+    },
+    "link": {
+      "edit": "Уреди ја врската",
+      "link": "Врска",
+      "text": "Текст"
+    },
+    "quote": "Цитат",
+    "undo": "Врати",
+    "redo": "Повтори",
+    "headings": {
+      "headlines": "Наслови",
+      "level": "Наслов {n}",
+      "paragraph": "Текст"
+    },
+    "lists": {
+      "lists": "Списоци",
+      "orderedList": "Нумериран список",
+      "unorderedList": "Список со точки"
+    },
+    "blockquote": "Блок-цитат"
+  },
+  "datePicker": {
+    "popoverLabel": "Календар"
+  },
+  "accordion": {
+    "toggle": "Кликнете за да ја прикажете или скриете содржината"
+  },
+  "errors": {
+    "backToHome": "Назад кон почетната страница",
+    "technicalDetails": "Технички детали за грешката"
+  }
+}

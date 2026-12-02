@@ -1,0 +1,378 @@
+{
+  "yes": "Jah",
+  "no": "Ei",
+  "optional": "(valikuline)",
+  "cancel": "Tühista",
+  "apply": "Rakenda",
+  "back": "Tagasi",
+  "close": "Sulge",
+  "now": "Praegu",
+  "save": "Salvesta",
+  "breadcrumb": {
+    "label": "Navigeerimisrada",
+    "home": "Avaleht"
+  },
+  "dataGrid": {
+    "head": {
+      "selection": {
+        "selectAll": "Vali kõik read",
+        "deselectAll": "Tühista kõigi ridade valik",
+        "select": "Lisa valikusse rida ID-ga '{id}'.",
+        "deselect": "Eemalda valikust rida ID-ga '{id}'."
+      },
+      "sorting": {
+        "action": {
+          "asc": "Sordi tabel veeru {field} järgi kasvavalt.",
+          "desc": "Sordi tabel veeru {field} järgi kahanevalt.",
+          "none": "Lähtesta sortimine."
+        },
+        "menu": {
+          "asc": "Sordi kasvavalt",
+          "desc": "Sordi kahanevalt",
+          "none": "Sortimata"
+        }
+      },
+      "filtering": {
+        "removeLabel": "Eemalda veeru {column} otsingutermin",
+        "menu": {
+          "label": "Otsi veerust {column}",
+          "placeholder": "Otsi veerust"
+        }
+      },
+      "hideColumns": {
+        "revealFlyout": "Peidetud veergude loend",
+        "revealTrigger": "Kuva peidetud veerud",
+        "menu": {
+          "hideButton": "Peida veerg",
+          "lastColumnTooltip": "Viimast veergu ei saa peita."
+        }
+      }
+    },
+    "editing": {
+      "label": "{column} ID-ga {id}"
+    },
+    "loadMore": "Laadi veel",
+    "rowRearrange": {
+      "rearrange": "Muuda ridade järjestust",
+      "reset": "Lähtesta muudatused",
+      "dragToMove": "Lohistage rea teisaldamiseks"
+    },
+    "columnRearrange": {
+      "rearrange": "Muuda veergude järjestust",
+      "dragToMove": "Lohistage veeru teisaldamiseks"
+    }
+  },
+  "validations": {
+    "tooShort": {
+      "preview": "Liiga lühike, nõutav märkide arv vähemalt {minLength}",
+      "fullError": "Sisestus peab olema vähemalt {minLength} märki pikk. Praegune pikkus: {n}. Erimärgid võivad võtta rohkem kui ühe märgi."
+    },
+    "tooLong": {
+      "preview": "Liiga pikk, lubatud märkide arv kuni {maxLength}",
+      "fullError": "Lühendage sisestust kuni {maxLength} märgini. Praegune pikkus: {n}. Erimärgid võivad võtta rohkem kui ühe märgi."
+    },
+    "rangeUnderflow": {
+      "preview": "Liiga väike",
+      "fullError": "Sisestatud väärtus peab olema suurem kui {min} või sellega võrdne."
+    },
+    "rangeOverflow": {
+      "preview": "Liiga suur",
+      "fullError": "Sisestatud väärtus peab olema väiksem kui {max} või sellega võrdne."
+    },
+    "patternMismatch": {
+      "preview": "Vigane vorming",
+      "fullError": "Järgige nõutud vormingut."
+    },
+    "valueMissing": {
+      "preview": "Kohustuslik",
+      "fullError": "Väli on tühi. See on kohustuslik ja tuleb täita.",
+      "whitespaceError": "Sisestage kehtiv tekst (ainult tühikud ei ole lubatud)."
+    },
+    "stepMismatch": {
+      "preview": "Vigane arv",
+      "fullError": "Sisestage kehtiv arv, mis on arvu {step} kordne."
+    },
+    "badInput": {
+      "preview": "Vigane sisestus",
+      "fullError": "\"{value}\" ei vasta oodatud tüübile."
+    },
+    "typeMismatch": {
+      "generic": {
+        "preview": "Vigane sisestustüüp",
+        "fullError": "\"{value}\" ei vasta oodatud tüübile."
+      },
+      "email": {
+        "preview": "Vigane e-posti aadress",
+        "fullError": "\"{value}\" ei ole kehtiv e-posti aadress. See peaks olema kujul \"mari.maasikas{'@'}naide.ee\" (peab sisaldama üht {'@'}-märki ja punkti)."
+      },
+      "number": {
+        "preview": "Vigane arv",
+        "fullError": "\"{value}\" ei ole kehtiv arv. Veenduge, et see sisaldab ainult numbreid ja vajaduse korral üht kümnenderaldajat."
+      },
+      "tel": {
+        "preview": "Vigane telefoninumber",
+        "fullError": "\"{value}\" ei ole kehtiv telefoninumber."
+      },
+      "url": {
+        "preview": "Vigane URL",
+        "fullError": "\"{value}\" ei ole kehtiv URL. URL viitab tavaliselt veebisaidile ja peaks olema kujul \"https://www.naide.ee\"."
+      }
+    }
+  },
+  "select": {
+    "toggleDropDown": "Ava või sulge valikuaken",
+    "empty": "Andmed puuduvad",
+    "noMatch": "Otsingule ei vasta ükski üksus",
+    "searchInputLabel": "Filtreeri loendi üksusi",
+    "clearSearch": "Tühjenda otsingufilter",
+    "searchPlaceholder": "Otsi"
+  },
+  "selections": {
+    "selectAll": "Vali kõik",
+    "selectFiltered": "Vali filtreeritud",
+    "selectGroup": "Valitud",
+    "currentSelection": "{n} valitud"
+  },
+  "stepper": {
+    "decrement": "Vähenda {stepSize} võrra",
+    "increment": "Suurenda {stepSize} võrra"
+  },
+  "table": {
+    "empty": "See tabel on tühi."
+  },
+  "link": {
+    "opensExternally": "(avaneb uuel vahekaardil)"
+  },
+  "navItemOptionsLabel": "Alamlehed: {label}",
+  "navigation": {
+    "appLogo": "Rakenduse {appName} logo",
+    "goToHome": "Mine avalehele",
+    "goBack": "Mine tagasi",
+    "moreNavItems": "+{n} veel",
+    "moreNavItemsLabel": "Rohkem üksusi",
+    "showMoreNavItemsLabel": "Kuva rohkem üksusi",
+    "userMenuLabel": "Kasutaja valikud",
+    "toggleBurgerMenu": "Ava või sulge menüü",
+    "toggleContextMenu": "Ava või sulge kontekstimenüü",
+    "navigationHeadline": "Navigeerimine",
+    "moreActionsFlyout": "Valige veeru \"{column}\" toiming",
+    "moreActionsTrigger": "Ava või sulge veeru toimingud",
+    "collapse": "Ahenda",
+    "expand": "Laienda"
+  },
+  "tooltip": {
+    "neutral": "Kuva või peida infokohtspikker",
+    "danger": "Kuva või peida veakohtspikker",
+    "success": "Kuva või peida edukohtspikker"
+  },
+  "colorScheme": {
+    "headline": "Muuda välimust",
+    "subtitle": "Valige rakenduse välimus:",
+    "appearance": "Välimus",
+    "auto": {
+      "label": "Automaatne",
+      "description": "Rakendus kohandab oma välimust automaatselt teie süsteemisätete järgi."
+    },
+    "light": {
+      "label": "Hele",
+      "description": "Hele režiim tagab optimaalse kontrasti valgusküllases keskkonnas."
+    },
+    "dark": {
+      "label": "Tume",
+      "description": "See värvirežiim on optimeeritud hämaramate keskkondade jaoks."
+    }
+  },
+  "pagination": {
+    "label": "Lehekülgede navigeerimine",
+    "ofPages": "/ {pages} lehekülg | / {pages} lehekülge",
+    "previous": "eelmine lehekülg",
+    "next": "järgmine lehekülg",
+    "buttonLabel": "Lehekülg {page}",
+    "morePages": "Rohkem vahepealseid lehekülgi",
+    "select": {
+      "label": "Lehekülje valik",
+      "listLabel": "Saadaolevad leheküljed"
+    },
+    "currentOfTotalPages": "1/1 lehekülg | {current}/{total} lehekülge"
+  },
+  "input": {
+    "clear": "Tühjenda sisestus",
+    "showPassword": "Kuva parool",
+    "hidePassword": "Peida parool"
+  },
+  "dialog": {
+    "close": "Sulge dialoog"
+  },
+  "headline": {
+    "copyLink": "Kopeeri link sellele pealkirjale",
+    "copyLinkTo": "Kopeeri link pealkirjale:"
+  },
+  "avatar": {
+    "ariaLabel": "Avatar: {fullName}"
+  },
+  "filterTag": {
+    "clickToAdd": "Lisa filter \"{label}\"",
+    "clickToRemove": "Eemalda filter \"{label}\""
+  },
+  "languageSelect": {
+    "label": "Keel",
+    "headline": "Muuda keelt",
+    "subtitle": "Valige rakenduse keel:"
+  },
+  "resizeHandle": {
+    "label": "Lohistage laiuse muutmiseks"
+  },
+  "fileUpload": {
+    "select": "Vali",
+    "clickToUpload": "Klõpsake valimiseks",
+    "orDragAndDrop": "või lohistage fail siia",
+    "maxFileSize": "Faili maksimaalne suurus",
+    "inTotal": "kokku",
+    "maxFileCount": "Kokku saab valida kuni {n} faili",
+    "allowedFileTypes": "Lubatud failitüübid: {types}",
+    "hideFilesButton": "Peida kõik failid",
+    "revealFilesButton": "Kuva kõik failid",
+    "removeFile": "Eemalda fail",
+    "requiredError": "Laadige üles vähemalt üks fail",
+    "status": {
+      "fileTypeError": "Laiendiga '.{extension}' fail ei ole lubatud",
+      "fileSizeError": "Fail ületab maksimaalse lubatud suuruse {size}",
+      "maxFileSizeError": "Kõigi failide kogusuurus ületab maksimaalse lubatud suuruse {size}",
+      "maxCountError": "Failide arv ületab maksimaalse lubatud arvu {count}"
+    }
+  },
+  "globalFAB": {
+    "label": "Globaalsed toimingud"
+  },
+  "calendar": {
+    "todayButton": {
+      "label": "Täna",
+      "tooltip": "Mine tänasele päevale"
+    },
+    "calendarWeek": "Näd",
+    "calendarWeekButtonLabel": "Vali nädal {weekNumber}",
+    "previousMonthButton": "Eelmine kuu",
+    "nextMonthButton": "Järgmine kuu",
+    "monthYearPicker": "Kuu ja aasta valija"
+  },
+  "flyoutMenu": {
+    "moreActions": "Rohkem toiminguid",
+    "toggleActions": {
+      "click": "Klõpsake toimingute kuvamiseks või peitmiseks",
+      "hover": "Viige kursor või fookus elemendile toimingute kuvamiseks või peitmiseks"
+    }
+  },
+  "slider": {
+    "decreaseValueBy": "Vähenda väärtust {n} võrra",
+    "increaseValueBy": "Suurenda väärtust {n} võrra",
+    "changeValue": "Muuda väärtust",
+    "changeStartValue": "Muuda algväärtust",
+    "changeEndValue": "Muuda lõppväärtust"
+  },
+  "codeTabs": {
+    "label": "Koodilõigud",
+    "copySnippet": "Kopeeri kood",
+    "copied": "Kopeeritud!",
+    "failed": "Nurjus!",
+    "tabLabel": "Kood"
+  },
+  "search": {
+    "label": "Otsing",
+    "filterLabel": "Kuva või peida filtrid",
+    "selectFilter": "Vali filtrid",
+    "leadingShortcutPlaceholder": "Vajutage",
+    "trailingShortcutPlaceholder": "otsimiseks"
+  },
+  "globalSearch": {
+    "label": "Globaalne otsing",
+    "searchResults": "Otsingutulemused",
+    "input": {
+      "label": "Otsi sisu",
+      "placeholder": "Otsi..."
+    },
+    "shortcuts": {
+      "move": "Liigu",
+      "select": "Vali"
+    },
+    "system": "Süsteem"
+  },
+  "timePicker": {
+    "placeholder": {
+      "hour": "TT",
+      "minute": "MM",
+      "second": "SS"
+    },
+    "labels": {
+      "from": "alates",
+      "to": "kuni",
+      "iconButton": "Ava kellaajavalija",
+      "popover": "Kellaajavalija",
+      "hour": "Tund",
+      "minute": "Minut",
+      "second": "Sekund",
+      "listLabel": "Kellaaja valikud",
+      "am": "AM",
+      "pm": "PM",
+      "timeSuffix": "Vali AM või PM"
+    },
+    "errors": {
+      "outsideRange": "Kellaaeg peab jääma vahemikku {min} kuni {max}.",
+      "timeBeforeMin": "Kellaaeg peab olema hilisem kui {min}.",
+      "timeAfterMax": "Kellaaeg peab olema varasem kui {max}.",
+      "endTimeAfterStartTime": "Lõppaeg peab olema hilisem kui algusaeg."
+    }
+  },
+  "itemsPerPage": {
+    "label": "Üksusi lehel",
+    "select": {
+      "listLabel": "Vali üksuste arv lehel"
+    }
+  },
+  "tableOfContents": {
+    "label": "Sisukord"
+  },
+  "key": {
+    "label": "Klahv \"{name}\""
+  },
+  "editor": {
+    "bold": "Paks",
+    "italic": "Kursiiv",
+    "underline": "Allakriipsutus",
+    "strike": "Läbikriipsutus",
+    "alignments": {
+      "left": "Vasakjoondus",
+      "center": "Keskjoondus",
+      "right": "Paremjoondus",
+      "block": "Rööpjoondus"
+    },
+    "link": {
+      "edit": "Muuda linki",
+      "link": "Link",
+      "text": "Tekst"
+    },
+    "quote": "Tsitaat",
+    "undo": "Võta tagasi",
+    "redo": "Tee uuesti",
+    "headings": {
+      "headlines": "Pealkirjad",
+      "level": "Pealkiri {n}",
+      "paragraph": "Tekst"
+    },
+    "lists": {
+      "lists": "Loendid",
+      "orderedList": "Nummerdatud loend",
+      "unorderedList": "Täpploend"
+    },
+    "blockquote": "Plokktsitaat"
+  },
+  "datePicker": {
+    "popoverLabel": "Kalender"
+  },
+  "accordion": {
+    "toggle": "Klõpsake sisu laiendamiseks või ahendamiseks"
+  },
+  "errors": {
+    "backToHome": "Tagasi avalehele",
+    "technicalDetails": "Tehnilised veaandmed"
+  }
+}
