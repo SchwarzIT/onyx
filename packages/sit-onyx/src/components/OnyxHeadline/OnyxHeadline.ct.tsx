@@ -1,7 +1,7 @@
 import { expect, test } from "../../playwright/a11y.js";
 import { executeMatrixScreenshotTest } from "../../playwright/screenshots.js";
 import OnyxHeadline from "./OnyxHeadline.vue";
-import { HEADLINE_TYPES } from "./types.js";
+import { DISPLAY_TYPES, HEADLINE_TYPES } from "./types.js";
 
 test.describe("Screenshot tests", () => {
   executeMatrixScreenshotTest({
@@ -20,7 +20,7 @@ test.describe("Screenshot tests", () => {
 test.describe("Screenshot tests (visual size)", () => {
   executeMatrixScreenshotTest({
     name: "Headline (visual sizes)",
-    columns: ["h1", "h2", "h3", "h4"],
+    columns: ["h1", "h2", "h3", "h4", ...DISPLAY_TYPES],
     rows: HEADLINE_TYPES,
     fastNoIsolation: true,
     component: (column, row) => (
