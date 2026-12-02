@@ -1085,8 +1085,8 @@ importers:
         specifier: 1.108.2
         version: 1.108.2
       storybook-addon-tag-badges:
-        specifier: ^3.1.0
-        version: 3.1.0(storybook@10.6.9(@types/react@19.3.0)(prettier@3.10.1)(react@19.3.1))
+        specifier: ^4.0.1
+        version: 4.0.1(storybook@10.6.9(@types/react@19.3.0)(prettier@3.10.1)(react@19.3.1))
       tsx:
         specifier: ^4.23.15
         version: 4.23.15
@@ -8967,11 +8967,11 @@ packages:
   std-env@4.3.0:
     resolution: {integrity: sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==}
 
-  storybook-addon-tag-badges@3.1.0:
-    resolution: {integrity: sha512-sVWVyUT8woEmSKDsePJtSFCP9RFojrmsibD11dL0/+pkn7HrkhaJC96uz3mnqt78OuO7qflFMLF1Bqg3JwnrJA==}
-    engines: {node: '>=20'}
+  storybook-addon-tag-badges@4.0.1:
+    resolution: {integrity: sha512-TSb9KRcaXaohJdopvlZvRFJtHdRCmHkJDnNDYeHgK3WaJRqs4ERHW6AgJbALjLPmxQwZ8jqE0ZscGb/kpJs7WQ==}
+    engines: {node: '>=22.19.1'}
     peerDependencies:
-      storybook: ^10.0.0
+      storybook: ^11.0.0-beta.3
 
   storybook@10.6.9:
     resolution: {integrity: sha512-oHrKKrDqpvIgwo8631SlHR/20pSOKStm5PQ+SxXXjSanE+xnQwu0az+n7GaBCpNKOOzrgfiA+ML+o2TcwLAQ9g==}
@@ -21044,7 +21044,7 @@ snapshots:
 
   std-env@4.3.0: {}
 
-  storybook-addon-tag-badges@3.1.0(storybook@10.6.9(@types/react@19.3.0)(prettier@3.10.1)(react@19.3.1)):
+  storybook-addon-tag-badges@4.0.1(storybook@10.6.9(@types/react@19.3.0)(prettier@3.10.1)(react@19.3.1)):
     dependencies:
       memoizerific: 1.11.3
       storybook: 10.6.9(@types/react@19.3.0)(prettier@3.10.1)(react@19.3.1)
