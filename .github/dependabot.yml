@@ -26,6 +26,9 @@ updates:
         update-types: [patch, minor]
       major:
         update-types: [major]
+      security:
+        update-types: [patch, minor]
+        applies-to: security-updates
 
     ignore:
       # typescript v7.0 doesn't expose an API yet, the API is supposed to be made available with v7.1
