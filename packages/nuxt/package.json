@@ -36,9 +36,9 @@
   },
   "devDependencies": {
     "@nuxt/devtools": "^4.2.2",
-    "@nuxt/kit": "^4.7.0",
+    "@nuxt/kit": "^4.7.1",
     "@nuxt/module-builder": "^1.0.4",
-    "@nuxt/schema": "^4.7.0",
+    "@nuxt/schema": "^4.7.1",
     "@nuxt/test-utils": "catalog:",
     "@nuxtjs/i18n": "^10.7.0",
     "@sit-onyx/shared": "workspace:^",
