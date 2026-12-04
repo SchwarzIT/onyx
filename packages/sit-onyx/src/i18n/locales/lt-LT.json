@@ -1,0 +1,378 @@
+{
+  "yes": "Taip",
+  "no": "Ne",
+  "optional": "(neprivaloma)",
+  "cancel": "Atšaukti",
+  "apply": "Taikyti",
+  "back": "Atgal",
+  "close": "Uždaryti",
+  "now": "Dabar",
+  "save": "Išsaugoti",
+  "breadcrumb": {
+    "label": "Naršymo kelias",
+    "home": "Pradžia"
+  },
+  "dataGrid": {
+    "head": {
+      "selection": {
+        "selectAll": "Pažymėti visas eilutes",
+        "deselectAll": "Atžymėti visas eilutes",
+        "select": "Įtraukti eilutę su ID '{id}' į pasirinkimą.",
+        "deselect": "Pašalinti eilutę su ID '{id}' iš pasirinkimo."
+      },
+      "sorting": {
+        "action": {
+          "asc": "Rūšiuoti lentelę pagal stulpelį {field} didėjimo tvarka.",
+          "desc": "Rūšiuoti lentelę pagal stulpelį {field} mažėjimo tvarka.",
+          "none": "Atkurti pradinį rūšiavimą."
+        },
+        "menu": {
+          "asc": "Rūšiuoti didėjimo tvarka",
+          "desc": "Rūšiuoti mažėjimo tvarka",
+          "none": "Be rūšiavimo"
+        }
+      },
+      "filtering": {
+        "removeLabel": "Pašalinti stulpelio {column} paieškos frazę",
+        "menu": {
+          "label": "Ieškoti stulpelyje {column}",
+          "placeholder": "Ieškoti stulpelyje"
+        }
+      },
+      "hideColumns": {
+        "revealFlyout": "Paslėptų stulpelių sąrašas",
+        "revealTrigger": "Rodyti paslėptus stulpelius",
+        "menu": {
+          "hideButton": "Slėpti stulpelį",
+          "lastColumnTooltip": "Paskutinio stulpelio paslėpti negalima."
+        }
+      }
+    },
+    "editing": {
+      "label": "{column} su ID {id}"
+    },
+    "loadMore": "Įkelti daugiau",
+    "rowRearrange": {
+      "rearrange": "Pertvarkyti eilutes",
+      "reset": "Atšaukti pakeitimus",
+      "dragToMove": "Vilkite, kad perkeltumėte eilutę"
+    },
+    "columnRearrange": {
+      "rearrange": "Pertvarkyti stulpelius",
+      "dragToMove": "Vilkite, kad perkeltumėte stulpelį"
+    }
+  },
+  "validations": {
+    "tooShort": {
+      "preview": "Per trumpa, mažiausias simbolių skaičius: {minLength}",
+      "fullError": "Pailginkite įvestį iki bent {minLength} simb. Dabartinis ilgis: {n} simb. Specialieji simboliai gali užimti daugiau nei vieną simbolį."
+    },
+    "tooLong": {
+      "preview": "Per ilga, didžiausias simbolių skaičius: {maxLength}",
+      "fullError": "Sutrumpinkite įvestį iki {maxLength} simb. ar mažiau. Dabartinis ilgis: {n} simb. Specialieji simboliai gali užimti daugiau nei vieną simbolį."
+    },
+    "rangeUnderflow": {
+      "preview": "Per maža",
+      "fullError": "Įvesties reikšmė turi būti didesnė arba lygi {min}."
+    },
+    "rangeOverflow": {
+      "preview": "Per didelė",
+      "fullError": "Įvesties reikšmė turi būti mažesnė arba lygi {max}."
+    },
+    "patternMismatch": {
+      "preview": "Netinkamas formatas",
+      "fullError": "Laikykitės reikalaujamo formato."
+    },
+    "valueMissing": {
+      "preview": "Privaloma",
+      "fullError": "Laukas tuščias. Jis yra privalomas ir turi būti užpildytas.",
+      "whitespaceError": "Įveskite tinkamą tekstą (vien tarpai neleidžiami)."
+    },
+    "stepMismatch": {
+      "preview": "Netinkamas skaičius",
+      "fullError": "Įveskite tinkamą skaičių, kuris būtų {step} kartotinis."
+    },
+    "badInput": {
+      "preview": "Netinkama įvestis",
+      "fullError": "\"{value}\" neatitinka laukiamo tipo."
+    },
+    "typeMismatch": {
+      "generic": {
+        "preview": "Netinkamas įvesties tipas",
+        "fullError": "\"{value}\" neatitinka laukiamo tipo."
+      },
+      "email": {
+        "preview": "Netinkamas el. pašto adresas",
+        "fullError": "\"{value}\" nėra tinkamas el. pašto adresas. Jis turėtų būti panašus į \"vardenis{'@'}pavyzdys.lt\" (turi būti vienas simbolis {'@'} ir taškas)."
+      },
+      "number": {
+        "preview": "Netinkamas skaičius",
+        "fullError": "\"{value}\" nėra tinkamas skaičius. Įsitikinkite, kad jį sudaro tik skaitmenys ir, jei reikia, vienas dešimtainis skirtukas."
+      },
+      "tel": {
+        "preview": "Netinkamas telefono numeris",
+        "fullError": "\"{value}\" nėra tinkamas telefono numeris."
+      },
+      "url": {
+        "preview": "Netinkamas URL",
+        "fullError": "\"{value}\" nėra tinkamas URL. URL paprastai nurodo svetainę ir turėtų būti panašus į \"https://www.pavyzdys.lt\"."
+      }
+    }
+  },
+  "select": {
+    "toggleDropDown": "Rodyti arba slėpti pasirinkimo langą",
+    "empty": "Duomenų nėra",
+    "noMatch": "Pagal paiešką elementų nerasta",
+    "searchInputLabel": "Filtruoti sąrašo elementus",
+    "clearSearch": "Išvalyti paieškos filtrą",
+    "searchPlaceholder": "Ieškoti"
+  },
+  "selections": {
+    "selectAll": "Pažymėti viską",
+    "selectFiltered": "Pažymėti filtruotus",
+    "selectGroup": "Pažymėti elementai",
+    "currentSelection": "Pažymėta: {n}"
+  },
+  "stepper": {
+    "decrement": "Sumažinti per {stepSize}",
+    "increment": "Padidinti per {stepSize}"
+  },
+  "table": {
+    "empty": "Ši lentelė tuščia."
+  },
+  "link": {
+    "opensExternally": "(atidaroma naujame skirtuke)"
+  },
+  "navItemOptionsLabel": "Antriniai puslapiai: {label}",
+  "navigation": {
+    "appLogo": "Programos {appName} logotipas",
+    "goToHome": "Eiti į pradžios puslapį",
+    "goBack": "Grįžti atgal",
+    "moreNavItems": "+{n} daugiau",
+    "moreNavItemsLabel": "Daugiau elementų",
+    "showMoreNavItemsLabel": "Rodyti daugiau elementų",
+    "userMenuLabel": "Naudotojo parinktys",
+    "toggleBurgerMenu": "Rodyti arba slėpti meniu",
+    "toggleContextMenu": "Rodyti arba slėpti kontekstinį meniu",
+    "navigationHeadline": "Naršymas",
+    "moreActionsFlyout": "Pasirinkite stulpelio \"{column}\" veiksmą",
+    "moreActionsTrigger": "Rodyti arba slėpti stulpelio veiksmus",
+    "collapse": "Sutraukti",
+    "expand": "Išskleisti"
+  },
+  "tooltip": {
+    "neutral": "Rodyti arba slėpti informacinį patarimą",
+    "danger": "Rodyti arba slėpti klaidos patarimą",
+    "success": "Rodyti arba slėpti sėkmės patarimą"
+  },
+  "colorScheme": {
+    "headline": "Keisti išvaizdą",
+    "subtitle": "Pasirinkite programos išvaizdą:",
+    "appearance": "Išvaizda",
+    "auto": {
+      "label": "Automatinė",
+      "description": "Programa automatiškai pritaiko savo išvaizdą pagal jūsų sistemos nustatymus."
+    },
+    "light": {
+      "label": "Šviesi",
+      "description": "Šviesus režimas užtikrina optimalų kontrastą šviesioje aplinkoje."
+    },
+    "dark": {
+      "label": "Tamsi",
+      "description": "Šis spalvų režimas optimizuotas tamsesnei aplinkai."
+    }
+  },
+  "pagination": {
+    "label": "Puslapiavimas",
+    "ofPages": "iš {pages} puslapio | iš {pages} puslapių",
+    "previous": "ankstesnis puslapis",
+    "next": "kitas puslapis",
+    "buttonLabel": "Puslapis {page}",
+    "morePages": "Daugiau tarpinių puslapių",
+    "select": {
+      "label": "Puslapio pasirinkimas",
+      "listLabel": "Galimi puslapiai"
+    },
+    "currentOfTotalPages": "1/1 puslapis | {current}/{total} psl."
+  },
+  "input": {
+    "clear": "Išvalyti įvestį",
+    "showPassword": "Rodyti slaptažodį",
+    "hidePassword": "Slėpti slaptažodį"
+  },
+  "dialog": {
+    "close": "Uždaryti dialogo langą"
+  },
+  "headline": {
+    "copyLink": "Kopijuoti nuorodą į šią antraštę",
+    "copyLinkTo": "Kopijuoti nuorodą į antraštę:"
+  },
+  "avatar": {
+    "ariaLabel": "Avataras: {fullName}"
+  },
+  "filterTag": {
+    "clickToAdd": "Pridėti filtrą \"{label}\"",
+    "clickToRemove": "Pašalinti filtrą \"{label}\""
+  },
+  "languageSelect": {
+    "label": "Kalba",
+    "headline": "Keisti kalbą",
+    "subtitle": "Pasirinkite programos kalbą:"
+  },
+  "resizeHandle": {
+    "label": "Vilkite, kad pakeistumėte plotį"
+  },
+  "fileUpload": {
+    "select": "Pasirinkti",
+    "clickToUpload": "Spustelėkite, kad pasirinktumėte",
+    "orDragAndDrop": "arba nuvilkite failą čia",
+    "maxFileSize": "Didžiausias failo dydis",
+    "inTotal": "iš viso",
+    "maxFileCount": "Didžiausias pasirenkamų failų skaičius: {n}",
+    "allowedFileTypes": "Leidžiami failų tipai: {types}",
+    "hideFilesButton": "Slėpti visus failus",
+    "revealFilesButton": "Rodyti visus failus",
+    "removeFile": "Pašalinti failą",
+    "requiredError": "Turite įkelti bent vieną failą",
+    "status": {
+      "fileTypeError": "Failas su plėtiniu '.{extension}' netinkamas",
+      "fileSizeError": "Failas viršija didžiausią leidžiamą dydį ({size})",
+      "maxFileSizeError": "Bendras visų failų dydis viršija didžiausią leidžiamą dydį ({size})",
+      "maxCountError": "Failų skaičius viršija didžiausią leidžiamą skaičių ({count})"
+    }
+  },
+  "globalFAB": {
+    "label": "Bendrieji veiksmai"
+  },
+  "calendar": {
+    "todayButton": {
+      "label": "Šiandien",
+      "tooltip": "Pereiti į šiandieną"
+    },
+    "calendarWeek": "Sav.",
+    "calendarWeekButtonLabel": "Pasirinkti savaitę Nr. {weekNumber}",
+    "previousMonthButton": "Ankstesnis mėnuo",
+    "nextMonthButton": "Kitas mėnuo",
+    "monthYearPicker": "Mėnesio ir metų pasirinkimas"
+  },
+  "flyoutMenu": {
+    "moreActions": "Daugiau veiksmų",
+    "toggleActions": {
+      "click": "Spustelėkite, kad parodytumėte arba paslėptumėte veiksmus",
+      "hover": "Užveskite žymeklį arba perkelkite fokusą, kad parodytumėte arba paslėptumėte veiksmus"
+    }
+  },
+  "slider": {
+    "decreaseValueBy": "Sumažinti reikšmę per {n}",
+    "increaseValueBy": "Padidinti reikšmę per {n}",
+    "changeValue": "Keisti reikšmę",
+    "changeStartValue": "Keisti pradinę reikšmę",
+    "changeEndValue": "Keisti galutinę reikšmę"
+  },
+  "codeTabs": {
+    "label": "Kodo fragmentai",
+    "copySnippet": "Kopijuoti kodą",
+    "copied": "Nukopijuota!",
+    "failed": "Nepavyko!",
+    "tabLabel": "Kodas"
+  },
+  "search": {
+    "label": "Paieška",
+    "filterLabel": "Rodyti arba slėpti filtrus",
+    "selectFilter": "Pasirinkti filtrus",
+    "leadingShortcutPlaceholder": "Paspauskite",
+    "trailingShortcutPlaceholder": "paieškai"
+  },
+  "globalSearch": {
+    "label": "Visuotinė paieška",
+    "searchResults": "Paieškos rezultatai",
+    "input": {
+      "label": "Ieškoti turinio",
+      "placeholder": "Ieškoti..."
+    },
+    "shortcuts": {
+      "move": "Naršyti",
+      "select": "Pasirinkti"
+    },
+    "system": "Sistema"
+  },
+  "timePicker": {
+    "placeholder": {
+      "hour": "VV",
+      "minute": "MM",
+      "second": "SS"
+    },
+    "labels": {
+      "from": "nuo",
+      "to": "iki",
+      "iconButton": "Atidaryti laiko pasirinkimą",
+      "popover": "Laiko pasirinkimas",
+      "hour": "Valanda",
+      "minute": "Minutė",
+      "second": "Sekundė",
+      "listLabel": "Laiko parinktys",
+      "am": "AM",
+      "pm": "PM",
+      "timeSuffix": "Pasirinkti AM arba PM"
+    },
+    "errors": {
+      "outsideRange": "Laikas turi būti tarp {min} ir {max}.",
+      "timeBeforeMin": "Laikas turi būti vėlesnis nei {min}.",
+      "timeAfterMax": "Laikas turi būti ankstesnis nei {max}.",
+      "endTimeAfterStartTime": "Pabaigos laikas turi būti vėlesnis nei pradžios laikas."
+    }
+  },
+  "itemsPerPage": {
+    "label": "Elementų puslapyje",
+    "select": {
+      "listLabel": "Pasirinkti elementų skaičių puslapyje"
+    }
+  },
+  "tableOfContents": {
+    "label": "Turinys"
+  },
+  "key": {
+    "label": "Klavišas \"{name}\""
+  },
+  "editor": {
+    "bold": "Paryškintasis",
+    "italic": "Kursyvas",
+    "underline": "Pabrauktasis",
+    "strike": "Perbrauktasis",
+    "alignments": {
+      "left": "Lygiuota kairėje",
+      "center": "Centruota",
+      "right": "Lygiuota dešinėje",
+      "block": "Lygiuota abiejose pusėse"
+    },
+    "link": {
+      "edit": "Redaguoti nuorodą",
+      "link": "Nuoroda",
+      "text": "Tekstas"
+    },
+    "quote": "Citata",
+    "undo": "Anuliuoti",
+    "redo": "Perdaryti",
+    "headings": {
+      "headlines": "Antraštės",
+      "level": "Antraštė {n}",
+      "paragraph": "Tekstas"
+    },
+    "lists": {
+      "lists": "Sąrašai",
+      "orderedList": "Numeruotas sąrašas",
+      "unorderedList": "Ženklinamasis sąrašas"
+    },
+    "blockquote": "Citatos blokas"
+  },
+  "datePicker": {
+    "popoverLabel": "Kalendorius"
+  },
+  "accordion": {
+    "toggle": "Spustelėkite, kad išskleistumėte arba sutrauktumėte turinį"
+  },
+  "errors": {
+    "backToHome": "Grįžti į pradžios puslapį",
+    "technicalDetails": "Techninė informacija apie klaidą"
+  }
+}

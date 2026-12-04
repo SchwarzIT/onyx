@@ -1,0 +1,378 @@
+{
+  "yes": "Po",
+  "no": "Jo",
+  "optional": "(opsionale)",
+  "cancel": "Anulo",
+  "apply": "Zbato",
+  "back": "Prapa",
+  "close": "Mbyll",
+  "now": "Tani",
+  "save": "Ruaj",
+  "breadcrumb": {
+    "label": "Navigimi me shtigje",
+    "home": "Faqja kryesore"
+  },
+  "dataGrid": {
+    "head": {
+      "selection": {
+        "selectAll": "Përzgjidh të gjithë rreshtat",
+        "deselectAll": "Hiq përzgjedhjen e të gjithë rreshtave",
+        "select": "Shto rreshtin me ID '{id}' në përzgjedhje.",
+        "deselect": "Hiq rreshtin me ID '{id}' nga përzgjedhja."
+      },
+      "sorting": {
+        "action": {
+          "asc": "Rendit tabelën në rendin rritës sipas kolonës {field}.",
+          "desc": "Rendit tabelën në rendin zbritës sipas kolonës {field}.",
+          "none": "Rivendos renditjen."
+        },
+        "menu": {
+          "asc": "Rendit në rendin rritës",
+          "desc": "Rendit në rendin zbritës",
+          "none": "Pa renditje"
+        }
+      },
+      "filtering": {
+        "removeLabel": "Hiq termin e kërkimit për kolonën {column}",
+        "menu": {
+          "label": "Kërko në kolonën {column}",
+          "placeholder": "Kërko në kolonë"
+        }
+      },
+      "hideColumns": {
+        "revealFlyout": "Lista e kolonave të fshehura",
+        "revealTrigger": "Shfaq kolonat e fshehura",
+        "menu": {
+          "hideButton": "Fshih kolonën",
+          "lastColumnTooltip": "Kolona e fundit nuk mund të fshihet."
+        }
+      }
+    },
+    "editing": {
+      "label": "{column} me ID {id}"
+    },
+    "loadMore": "Ngarko më shumë",
+    "rowRearrange": {
+      "rearrange": "Rirendit rreshtat",
+      "reset": "Rivendos ndryshimet",
+      "dragToMove": "Tërhiqeni për të zhvendosur rreshtin"
+    },
+    "columnRearrange": {
+      "rearrange": "Rirendit kolonat",
+      "dragToMove": "Tërhiqeni për të zhvendosur kolonën"
+    }
+  },
+  "validations": {
+    "tooShort": {
+      "preview": "Shumë i shkurtër, kërkohen të paktën {minLength} karaktere",
+      "fullError": "Futni të paktën {minLength} karaktere. Aktualisht janë {n} karaktere. Disa karaktere të veçanta mund të numërohen si më shumë se një karakter."
+    },
+    "tooLong": {
+      "preview": "Shumë i gjatë, lejohen deri në {maxLength} karaktere",
+      "fullError": "Shkurtojeni tekstin në {maxLength} karaktere ose më pak. Aktualisht janë {n} karaktere. Disa karaktere të veçanta mund të numërohen si më shumë se një karakter."
+    },
+    "rangeUnderflow": {
+      "preview": "Shumë e ulët",
+      "fullError": "Vlera duhet të jetë më e madhe ose e barabartë me {min}."
+    },
+    "rangeOverflow": {
+      "preview": "Shumë e lartë",
+      "fullError": "Vlera duhet të jetë më e vogël ose e barabartë me {max}."
+    },
+    "patternMismatch": {
+      "preview": "Format i pavlefshëm",
+      "fullError": "Ju lutemi, përdorni formatin e kërkuar."
+    },
+    "valueMissing": {
+      "preview": "E detyrueshme",
+      "fullError": "Fusha është bosh. Ajo është e detyrueshme dhe duhet plotësuar.",
+      "whitespaceError": "Ju lutemi, futni një tekst të vlefshëm (nuk lejohen vetëm hapësira)."
+    },
+    "stepMismatch": {
+      "preview": "Numër i pavlefshëm",
+      "fullError": "Ju lutemi, futni një numër të vlefshëm që është shumëfish i {step}."
+    },
+    "badInput": {
+      "preview": "Hyrje e pavlefshme",
+      "fullError": "\"{value}\" nuk përputhet me llojin e pritur."
+    },
+    "typeMismatch": {
+      "generic": {
+        "preview": "Lloj i pavlefshëm hyrjeje",
+        "fullError": "\"{value}\" nuk përputhet me llojin e pritur."
+      },
+      "email": {
+        "preview": "Email i pavlefshëm",
+        "fullError": "\"{value}\" nuk është adresë email e vlefshme. Duhet të jetë e ngjashme me \"artanhoxha{'@'}example.com\" (duhet të përmbajë një simbol {'@'} dhe një pikë)."
+      },
+      "number": {
+        "preview": "Numër i pavlefshëm",
+        "fullError": "\"{value}\" nuk është numër i vlefshëm. Sigurohuni që të përmbajë vetëm shifra dhe, sipas nevojës, një ndarës të vetëm dhjetor."
+      },
+      "tel": {
+        "preview": "Numër telefoni i pavlefshëm",
+        "fullError": "\"{value}\" nuk është numër telefoni i vlefshëm."
+      },
+      "url": {
+        "preview": "URL e pavlefshme",
+        "fullError": "\"{value}\" nuk është URL e vlefshme. Një URL zakonisht të çon te një faqe interneti dhe duhet të jetë e ngjashme me \"https://www.example.com\"."
+      }
+    }
+  },
+  "select": {
+    "toggleDropDown": "Hap/mbyll dritaren e përzgjedhjes",
+    "empty": "Nuk ka të dhëna",
+    "noMatch": "Asnjë element nuk përputhet me kërkimin tuaj",
+    "searchInputLabel": "Filtro elementet e listës",
+    "clearSearch": "Pastro filtrin e kërkimit",
+    "searchPlaceholder": "Kërko"
+  },
+  "selections": {
+    "selectAll": "Përzgjidh të gjitha",
+    "selectFiltered": "Përzgjidh të filtruarat",
+    "selectGroup": "Të përzgjedhura",
+    "currentSelection": "{n} të përzgjedhura"
+  },
+  "stepper": {
+    "decrement": "Zvogëlo me {stepSize}",
+    "increment": "Rrit me {stepSize}"
+  },
+  "table": {
+    "empty": "Kjo tabelë është bosh."
+  },
+  "link": {
+    "opensExternally": "(hapet në një skedë të re)"
+  },
+  "navItemOptionsLabel": "Nënfaqet e {label}",
+  "navigation": {
+    "appLogo": "Logoja e aplikacionit {appName}",
+    "goToHome": "Shko te faqja kryesore",
+    "goBack": "Kthehu prapa",
+    "moreNavItems": "+{n} të tjera",
+    "moreNavItemsLabel": "Më shumë elemente",
+    "showMoreNavItemsLabel": "Shfaq më shumë elemente",
+    "userMenuLabel": "Opsionet e përdoruesit",
+    "toggleBurgerMenu": "Hap/mbyll menynë hamburger",
+    "toggleContextMenu": "Hap/mbyll menynë e kontekstit",
+    "navigationHeadline": "Navigimi",
+    "moreActionsFlyout": "Zgjidhni një veprim për kolonën \"{column}\"",
+    "moreActionsTrigger": "Hap/mbyll veprimet e kolonës",
+    "collapse": "Palos",
+    "expand": "Zgjero"
+  },
+  "tooltip": {
+    "neutral": "Shfaq/fshih këshillën informuese",
+    "danger": "Shfaq/fshih këshillën e gabimit",
+    "success": "Shfaq/fshih këshillën e suksesit"
+  },
+  "colorScheme": {
+    "headline": "Ndrysho pamjen",
+    "subtitle": "Zgjidhni pamjen e aplikacionit:",
+    "appearance": "Pamja",
+    "auto": {
+      "label": "Automatike",
+      "description": "Aplikacioni e përshtat automatikisht pamjen e tij me cilësimet e sistemit tuaj."
+    },
+    "light": {
+      "label": "E çelët",
+      "description": "Modaliteti i çelët ofron kontrast optimal për mjedise të ndriçuara."
+    },
+    "dark": {
+      "label": "E errët",
+      "description": "Ky modalitet ngjyrash është optimizuar për mjedise më të errëta."
+    }
+  },
+  "pagination": {
+    "label": "Faqosja",
+    "ofPages": "nga {pages} faqe | nga {pages} faqe",
+    "previous": "faqja e mëparshme",
+    "next": "faqja tjetër",
+    "buttonLabel": "Faqja {page}",
+    "morePages": "Faqe të tjera ndërmjet",
+    "select": {
+      "label": "Përzgjedhja e faqes",
+      "listLabel": "Faqet e disponueshme"
+    },
+    "currentOfTotalPages": "1/1 faqe | {current}/{total} faqe"
+  },
+  "input": {
+    "clear": "Pastro hyrjen",
+    "showPassword": "Shfaq fjalëkalimin",
+    "hidePassword": "Fshih fjalëkalimin"
+  },
+  "dialog": {
+    "close": "Mbyll dialogun"
+  },
+  "headline": {
+    "copyLink": "Kopjo lidhjen për këtë titull",
+    "copyLinkTo": "Kopjo lidhjen për titullin:"
+  },
+  "avatar": {
+    "ariaLabel": "Avatari i {fullName}"
+  },
+  "filterTag": {
+    "clickToAdd": "Shto filtrin \"{label}\"",
+    "clickToRemove": "Hiq filtrin \"{label}\""
+  },
+  "languageSelect": {
+    "label": "Gjuha",
+    "headline": "Ndrysho gjuhën",
+    "subtitle": "Zgjidhni gjuhën e aplikacionit:"
+  },
+  "resizeHandle": {
+    "label": "Tërhiqeni për të ndryshuar gjerësinë"
+  },
+  "fileUpload": {
+    "select": "Përzgjidh",
+    "clickToUpload": "Klikoni për të përzgjedhur",
+    "orDragAndDrop": "ose tërhiqni dhe lëshoni skedarin",
+    "maxFileSize": "Madhësia maksimale e skedarit",
+    "inTotal": "gjithsej",
+    "maxFileCount": "Mund të përzgjidhni deri në {n} skedarë gjithsej",
+    "allowedFileTypes": "Llojet e lejuara të skedarëve: {types}",
+    "hideFilesButton": "Fshih të gjithë skedarët",
+    "revealFilesButton": "Shfaq të gjithë skedarët",
+    "removeFile": "Hiq skedarin",
+    "requiredError": "Duhet të ngarkoni të paktën një skedar",
+    "status": {
+      "fileTypeError": "Skedari me prapashtesën '.{extension}' është i pavlefshëm",
+      "fileSizeError": "Skedari e tejkalon madhësinë maksimale të lejuar prej {size}",
+      "maxFileSizeError": "Madhësia totale e të gjithë skedarëve e tejkalon maksimumin e lejuar prej {size}",
+      "maxCountError": "Numri i skedarëve e tejkalon maksimumin e lejuar prej {count}"
+    }
+  },
+  "globalFAB": {
+    "label": "Veprime globale"
+  },
+  "calendar": {
+    "todayButton": {
+      "label": "Sot",
+      "tooltip": "Shko te dita e sotme"
+    },
+    "calendarWeek": "Java",
+    "calendarWeekButtonLabel": "Përzgjidh javën kalendarike {weekNumber}",
+    "previousMonthButton": "Muaji i mëparshëm",
+    "nextMonthButton": "Muaji tjetër",
+    "monthYearPicker": "Përzgjedhësi i muajit dhe vitit"
+  },
+  "flyoutMenu": {
+    "moreActions": "Më shumë veprime",
+    "toggleActions": {
+      "click": "Klikoni për të shfaqur/fshehur veprimet",
+      "hover": "Kaloni kursorin sipër ose fokusoni për të shfaqur/fshehur veprimet"
+    }
+  },
+  "slider": {
+    "decreaseValueBy": "Zvogëlo vlerën me {n}",
+    "increaseValueBy": "Rrit vlerën me {n}",
+    "changeValue": "Ndrysho vlerën",
+    "changeStartValue": "Ndrysho vlerën fillestare",
+    "changeEndValue": "Ndrysho vlerën përfundimtare"
+  },
+  "codeTabs": {
+    "label": "Fragmente kodi",
+    "copySnippet": "Kopjo kodin",
+    "copied": "U kopjua!",
+    "failed": "Dështoi!",
+    "tabLabel": "Kodi"
+  },
+  "search": {
+    "label": "Kërko",
+    "filterLabel": "Shfaq/fshih filtrat",
+    "selectFilter": "Përzgjidh filtrat",
+    "leadingShortcutPlaceholder": "Shtypni",
+    "trailingShortcutPlaceholder": "për të kërkuar"
+  },
+  "globalSearch": {
+    "label": "Kërkim global",
+    "searchResults": "Rezultatet e kërkimit",
+    "input": {
+      "label": "Kërko përmbajtje",
+      "placeholder": "Kërko..."
+    },
+    "shortcuts": {
+      "move": "Lundro",
+      "select": "Përzgjidh"
+    },
+    "system": "Sistemi"
+  },
+  "timePicker": {
+    "placeholder": {
+      "hour": "OO",
+      "minute": "MM",
+      "second": "SS"
+    },
+    "labels": {
+      "from": "nga",
+      "to": "deri",
+      "iconButton": "Hap përzgjedhësin e orës",
+      "popover": "Përzgjedhësi i orës",
+      "hour": "Ora",
+      "minute": "Minuta",
+      "second": "Sekonda",
+      "listLabel": "Opsionet e orës",
+      "am": "PD",
+      "pm": "MD",
+      "timeSuffix": "Zgjidhni PD ose MD"
+    },
+    "errors": {
+      "outsideRange": "Intervali kohor duhet të jetë ndërmjet {min} dhe {max}.",
+      "timeBeforeMin": "Intervali kohor duhet të fillojë pas {min}",
+      "timeAfterMax": "Intervali kohor duhet të përfundojë para {max}",
+      "endTimeAfterStartTime": "Ora e përfundimit duhet të jetë pas orës së fillimit."
+    }
+  },
+  "itemsPerPage": {
+    "label": "Elemente për faqe",
+    "select": {
+      "listLabel": "Zgjidhni numrin e elementeve për faqe"
+    }
+  },
+  "tableOfContents": {
+    "label": "Përmbajtja"
+  },
+  "key": {
+    "label": "Tasti \"{name}\""
+  },
+  "editor": {
+    "bold": "E trashë",
+    "italic": "E pjerrët",
+    "underline": "E nënvizuar",
+    "strike": "Me vizë në mes",
+    "alignments": {
+      "left": "Rreshtuar majtas",
+      "center": "Në qendër",
+      "right": "Rreshtuar djathtas",
+      "block": "Rreshtuar në të dyja anët"
+    },
+    "link": {
+      "edit": "Redakto lidhjen",
+      "link": "Lidhja",
+      "text": "Tekst"
+    },
+    "quote": "Citim",
+    "undo": "Zhbëj",
+    "redo": "Ribëj",
+    "headings": {
+      "headlines": "Titujt",
+      "level": "Titulli {n}",
+      "paragraph": "Tekst"
+    },
+    "lists": {
+      "lists": "Listat",
+      "orderedList": "Listë e numërtuar",
+      "unorderedList": "Listë me pika"
+    },
+    "blockquote": "Bllok citimi"
+  },
+  "datePicker": {
+    "popoverLabel": "Kalendari"
+  },
+  "accordion": {
+    "toggle": "Klikoni për të shfaqur/fshehur përmbajtjen"
+  },
+  "errors": {
+    "backToHome": "Kthehu te faqja kryesore",
+    "technicalDetails": "Detajet teknike të gabimit"
+  }
+}

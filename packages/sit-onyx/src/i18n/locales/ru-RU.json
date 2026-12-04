@@ -1,0 +1,378 @@
+{
+  "yes": "Да",
+  "no": "Нет",
+  "optional": "(необязательно)",
+  "cancel": "Отмена",
+  "apply": "Применить",
+  "back": "Назад",
+  "close": "Закрыть",
+  "now": "Сейчас",
+  "save": "Сохранить",
+  "breadcrumb": {
+    "label": "Навигационная цепочка",
+    "home": "Главная"
+  },
+  "dataGrid": {
+    "head": {
+      "selection": {
+        "selectAll": "Выбрать все строки",
+        "deselectAll": "Отменить выбор всех строк",
+        "select": "Добавить строку с ID '{id}' в выбранные.",
+        "deselect": "Удалить строку с ID '{id}' из выбранных."
+      },
+      "sorting": {
+        "action": {
+          "asc": "Сортировать таблицу по возрастанию по столбцу {field}.",
+          "desc": "Сортировать таблицу по убыванию по столбцу {field}.",
+          "none": "Сбросить сортировку."
+        },
+        "menu": {
+          "asc": "Сортировать по возрастанию",
+          "desc": "Сортировать по убыванию",
+          "none": "Без сортировки"
+        }
+      },
+      "filtering": {
+        "removeLabel": "Удалить поисковый запрос для столбца {column}",
+        "menu": {
+          "label": "Поиск по столбцу {column}",
+          "placeholder": "Поиск по столбцу"
+        }
+      },
+      "hideColumns": {
+        "revealFlyout": "Список скрытых столбцов",
+        "revealTrigger": "Показать скрытые столбцы",
+        "menu": {
+          "hideButton": "Скрыть столбец",
+          "lastColumnTooltip": "Последний столбец нельзя скрыть."
+        }
+      }
+    },
+    "editing": {
+      "label": "{column} с ID {id}"
+    },
+    "loadMore": "Загрузить ещё",
+    "rowRearrange": {
+      "rearrange": "Изменить порядок строк",
+      "reset": "Отменить изменения",
+      "dragToMove": "Перетащите, чтобы переместить строку"
+    },
+    "columnRearrange": {
+      "rearrange": "Изменить порядок столбцов",
+      "dragToMove": "Перетащите, чтобы переместить столбец"
+    }
+  },
+  "validations": {
+    "tooShort": {
+      "preview": "Слишком коротко, требуется не менее {minLength} символов",
+      "fullError": "Увеличьте длину ввода как минимум до {minLength} символов. Сейчас введено символов: {n}. Специальные символы могут занимать больше одного символа."
+    },
+    "tooLong": {
+      "preview": "Слишком длинно, допускается не более {maxLength} символов",
+      "fullError": "Сократите ввод до {maxLength} символов или меньше. Сейчас введено символов: {n}. Специальные символы могут занимать больше одного символа."
+    },
+    "rangeUnderflow": {
+      "preview": "Слишком мало",
+      "fullError": "Введённое значение должно быть больше или равно {min}."
+    },
+    "rangeOverflow": {
+      "preview": "Слишком много",
+      "fullError": "Введённое значение должно быть меньше или равно {max}."
+    },
+    "patternMismatch": {
+      "preview": "Неверный формат",
+      "fullError": "Введите данные в требуемом формате."
+    },
+    "valueMissing": {
+      "preview": "Обязательное поле",
+      "fullError": "Поле пустое. Оно обязательно для заполнения.",
+      "whitespaceError": "Введите корректный текст (текст только из пробелов не допускается)."
+    },
+    "stepMismatch": {
+      "preview": "Недопустимое число",
+      "fullError": "Введите корректное число, кратное {step}."
+    },
+    "badInput": {
+      "preview": "Недопустимый ввод",
+      "fullError": "\"{value}\" не соответствует ожидаемому типу."
+    },
+    "typeMismatch": {
+      "generic": {
+        "preview": "Недопустимый тип ввода",
+        "fullError": "\"{value}\" не соответствует ожидаемому типу."
+      },
+      "email": {
+        "preview": "Недопустимый адрес эл. почты",
+        "fullError": "\"{value}\" не является корректным адресом электронной почты. Адрес должен быть похож на \"ivanov{'@'}example.com\" (должен содержать один символ {'@'} и точку)."
+      },
+      "number": {
+        "preview": "Недопустимое число",
+        "fullError": "\"{value}\" не является корректным числом. Убедитесь, что значение содержит только цифры и, при необходимости, один десятичный разделитель."
+      },
+      "tel": {
+        "preview": "Недопустимый номер телефона",
+        "fullError": "\"{value}\" не является корректным номером телефона."
+      },
+      "url": {
+        "preview": "Недопустимый URL",
+        "fullError": "\"{value}\" не является корректным URL. URL обычно указывает на веб-сайт и должен быть похож на \"https://www.example.com\"."
+      }
+    }
+  },
+  "select": {
+    "toggleDropDown": "Открыть/закрыть список выбора",
+    "empty": "Нет данных",
+    "noMatch": "Нет элементов, соответствующих запросу",
+    "searchInputLabel": "Фильтровать элементы списка",
+    "clearSearch": "Очистить фильтр поиска",
+    "searchPlaceholder": "Поиск"
+  },
+  "selections": {
+    "selectAll": "Выбрать все",
+    "selectFiltered": "Выбрать отфильтрованные",
+    "selectGroup": "Выбранные",
+    "currentSelection": "Выбрано: {n}"
+  },
+  "stepper": {
+    "decrement": "Уменьшить на {stepSize}",
+    "increment": "Увеличить на {stepSize}"
+  },
+  "table": {
+    "empty": "Эта таблица пуста."
+  },
+  "link": {
+    "opensExternally": "(откроется в новой вкладке)"
+  },
+  "navItemOptionsLabel": "Подстраницы раздела {label}",
+  "navigation": {
+    "appLogo": "Логотип приложения {appName}",
+    "goToHome": "Перейти на главную страницу",
+    "goBack": "Назад",
+    "moreNavItems": "+{n} ещё",
+    "moreNavItemsLabel": "Другие элементы",
+    "showMoreNavItemsLabel": "Показать другие элементы",
+    "userMenuLabel": "Параметры пользователя",
+    "toggleBurgerMenu": "Открыть/закрыть меню",
+    "toggleContextMenu": "Открыть/закрыть контекстное меню",
+    "navigationHeadline": "Навигация",
+    "moreActionsFlyout": "Выберите действие для столбца \"{column}\"",
+    "moreActionsTrigger": "Открыть/закрыть действия столбца",
+    "collapse": "Свернуть",
+    "expand": "Развернуть"
+  },
+  "tooltip": {
+    "neutral": "Показать/скрыть информационную подсказку",
+    "danger": "Показать/скрыть подсказку об ошибке",
+    "success": "Показать/скрыть подсказку об успехе"
+  },
+  "colorScheme": {
+    "headline": "Изменить оформление",
+    "subtitle": "Выберите оформление приложения:",
+    "appearance": "Оформление",
+    "auto": {
+      "label": "Авто",
+      "description": "Приложение автоматически подстраивает оформление под настройки вашей системы."
+    },
+    "light": {
+      "label": "Светлое",
+      "description": "Светлый режим обеспечивает оптимальный контраст при ярком освещении."
+    },
+    "dark": {
+      "label": "Тёмное",
+      "description": "Этот цветовой режим оптимизирован для тёмного окружения."
+    }
+  },
+  "pagination": {
+    "label": "Постраничная навигация",
+    "ofPages": "из {pages} страницы | из {pages} страниц",
+    "previous": "предыдущая страница",
+    "next": "следующая страница",
+    "buttonLabel": "Страница {page}",
+    "morePages": "Другие страницы",
+    "select": {
+      "label": "Выбор страницы",
+      "listLabel": "Доступные страницы"
+    },
+    "currentOfTotalPages": "1/1 страница | {current}/{total} страниц"
+  },
+  "input": {
+    "clear": "Очистить поле",
+    "showPassword": "Показать пароль",
+    "hidePassword": "Скрыть пароль"
+  },
+  "dialog": {
+    "close": "Закрыть диалоговое окно"
+  },
+  "headline": {
+    "copyLink": "Копировать ссылку на этот заголовок",
+    "copyLinkTo": "Копировать ссылку на заголовок:"
+  },
+  "avatar": {
+    "ariaLabel": "Аватар пользователя {fullName}"
+  },
+  "filterTag": {
+    "clickToAdd": "Добавить фильтр \"{label}\"",
+    "clickToRemove": "Удалить фильтр \"{label}\""
+  },
+  "languageSelect": {
+    "label": "Язык",
+    "headline": "Изменить язык",
+    "subtitle": "Выберите язык приложения:"
+  },
+  "resizeHandle": {
+    "label": "Перетащите, чтобы изменить ширину"
+  },
+  "fileUpload": {
+    "select": "Выбрать",
+    "clickToUpload": "Нажмите, чтобы выбрать",
+    "orDragAndDrop": "или перетащите файл сюда",
+    "maxFileSize": "Максимальный размер файла",
+    "inTotal": "всего",
+    "maxFileCount": "Можно выбрать не более {n} файлов",
+    "allowedFileTypes": "Допустимые типы файлов: {types}",
+    "hideFilesButton": "Скрыть все файлы",
+    "revealFilesButton": "Показать все файлы",
+    "removeFile": "Удалить файл",
+    "requiredError": "Необходимо загрузить хотя бы один файл",
+    "status": {
+      "fileTypeError": "Файлы с расширением '.{extension}' не допускаются",
+      "fileSizeError": "Файл превышает максимально допустимый размер {size}",
+      "maxFileSizeError": "Общий размер всех файлов превышает максимально допустимый размер {size}",
+      "maxCountError": "Количество файлов превышает максимально допустимое ({count})"
+    }
+  },
+  "globalFAB": {
+    "label": "Глобальные действия"
+  },
+  "calendar": {
+    "todayButton": {
+      "label": "Сегодня",
+      "tooltip": "Перейти к сегодняшнему дню"
+    },
+    "calendarWeek": "Нед.",
+    "calendarWeekButtonLabel": "Выбрать календарную неделю {weekNumber}",
+    "previousMonthButton": "Предыдущий месяц",
+    "nextMonthButton": "Следующий месяц",
+    "monthYearPicker": "Выбор месяца и года"
+  },
+  "flyoutMenu": {
+    "moreActions": "Другие действия",
+    "toggleActions": {
+      "click": "Нажмите, чтобы показать или скрыть действия",
+      "hover": "Наведите указатель или установите фокус, чтобы показать или скрыть действия"
+    }
+  },
+  "slider": {
+    "decreaseValueBy": "Уменьшить значение на {n}",
+    "increaseValueBy": "Увеличить значение на {n}",
+    "changeValue": "Изменить значение",
+    "changeStartValue": "Изменить начальное значение",
+    "changeEndValue": "Изменить конечное значение"
+  },
+  "codeTabs": {
+    "label": "Фрагменты кода",
+    "copySnippet": "Копировать код",
+    "copied": "Скопировано!",
+    "failed": "Ошибка!",
+    "tabLabel": "Код"
+  },
+  "search": {
+    "label": "Поиск",
+    "filterLabel": "Показать/скрыть фильтры",
+    "selectFilter": "Выбрать фильтры",
+    "leadingShortcutPlaceholder": "Нажмите",
+    "trailingShortcutPlaceholder": "для поиска"
+  },
+  "globalSearch": {
+    "label": "Глобальный поиск",
+    "searchResults": "Результаты поиска",
+    "input": {
+      "label": "Поиск содержимого",
+      "placeholder": "Поиск..."
+    },
+    "shortcuts": {
+      "move": "Перемещение",
+      "select": "Выбор"
+    },
+    "system": "Система"
+  },
+  "timePicker": {
+    "placeholder": {
+      "hour": "ЧЧ",
+      "minute": "ММ",
+      "second": "СС"
+    },
+    "labels": {
+      "from": "с",
+      "to": "по",
+      "iconButton": "Открыть выбор времени",
+      "popover": "Выбор времени",
+      "hour": "Час",
+      "minute": "Минута",
+      "second": "Секунда",
+      "listLabel": "Варианты времени",
+      "am": "AM",
+      "pm": "PM",
+      "timeSuffix": "Выберите AM или PM"
+    },
+    "errors": {
+      "outsideRange": "Время должно быть в диапазоне от {min} до {max}.",
+      "timeBeforeMin": "Время должно начинаться после {min}.",
+      "timeAfterMax": "Время должно заканчиваться до {max}.",
+      "endTimeAfterStartTime": "Время окончания должно быть позже времени начала."
+    }
+  },
+  "itemsPerPage": {
+    "label": "Элементов на странице",
+    "select": {
+      "listLabel": "Выберите количество элементов на странице"
+    }
+  },
+  "tableOfContents": {
+    "label": "Содержание"
+  },
+  "key": {
+    "label": "Клавиша \"{name}\""
+  },
+  "editor": {
+    "bold": "Полужирный",
+    "italic": "Курсив",
+    "underline": "Подчёркнутый",
+    "strike": "Зачёркнутый",
+    "alignments": {
+      "left": "По левому краю",
+      "center": "По центру",
+      "right": "По правому краю",
+      "block": "По ширине"
+    },
+    "link": {
+      "edit": "Изменить ссылку",
+      "link": "Ссылка",
+      "text": "Текст"
+    },
+    "quote": "Цитата",
+    "undo": "Отменить",
+    "redo": "Повторить",
+    "headings": {
+      "headlines": "Заголовки",
+      "level": "Заголовок {n}",
+      "paragraph": "Текст"
+    },
+    "lists": {
+      "lists": "Списки",
+      "orderedList": "Нумерованный список",
+      "unorderedList": "Маркированный список"
+    },
+    "blockquote": "Блок цитаты"
+  },
+  "datePicker": {
+    "popoverLabel": "Календарь"
+  },
+  "accordion": {
+    "toggle": "Нажмите, чтобы показать или скрыть содержимое"
+  },
+  "errors": {
+    "backToHome": "Вернуться на главную",
+    "technicalDetails": "Технические сведения об ошибке"
+  }
+}

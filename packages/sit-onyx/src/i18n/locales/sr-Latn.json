@@ -1,0 +1,378 @@
+{
+  "yes": "Da",
+  "no": "Ne",
+  "optional": "(neobavezno)",
+  "cancel": "Otkaži",
+  "apply": "Primeni",
+  "back": "Nazad",
+  "close": "Zatvori",
+  "now": "Sada",
+  "save": "Sačuvaj",
+  "breadcrumb": {
+    "label": "Navigaciona putanja",
+    "home": "Početna"
+  },
+  "dataGrid": {
+    "head": {
+      "selection": {
+        "selectAll": "Izaberi sve redove",
+        "deselectAll": "Poništi izbor svih redova",
+        "select": "Dodaj red sa ID-om '{id}' u izbor.",
+        "deselect": "Ukloni red sa ID-om '{id}' iz izbora."
+      },
+      "sorting": {
+        "action": {
+          "asc": "Sortiraj tabelu rastuće po koloni {field}.",
+          "desc": "Sortiraj tabelu opadajuće po koloni {field}.",
+          "none": "Poništi sortiranje."
+        },
+        "menu": {
+          "asc": "Sortiraj rastuće",
+          "desc": "Sortiraj opadajuće",
+          "none": "Bez sortiranja"
+        }
+      },
+      "filtering": {
+        "removeLabel": "Ukloni termin pretrage za kolonu {column}",
+        "menu": {
+          "label": "Pretraži kolonu {column}",
+          "placeholder": "Pretraži kolonu"
+        }
+      },
+      "hideColumns": {
+        "revealFlyout": "Lista skrivenih kolona",
+        "revealTrigger": "Prikaži skrivene kolone",
+        "menu": {
+          "hideButton": "Sakrij kolonu",
+          "lastColumnTooltip": "Poslednja kolona ne može da se sakrije."
+        }
+      }
+    },
+    "editing": {
+      "label": "{column} sa ID-om {id}"
+    },
+    "loadMore": "Učitaj još",
+    "rowRearrange": {
+      "rearrange": "Promeni raspored redova",
+      "reset": "Poništi promene",
+      "dragToMove": "Prevucite da biste pomerili red"
+    },
+    "columnRearrange": {
+      "rearrange": "Promeni raspored kolona",
+      "dragToMove": "Prevucite da biste pomerili kolonu"
+    }
+  },
+  "validations": {
+    "tooShort": {
+      "preview": "Prekratko, potrebno je najmanje {minLength} znakova",
+      "fullError": "Unos mora da ima najmanje {minLength} znakova. Trenutno ima {n} znakova. Specijalni znakovi mogu da zauzmu više od jednog znaka."
+    },
+    "tooLong": {
+      "preview": "Predugačko, dozvoljeno je najviše {maxLength} znakova",
+      "fullError": "Skratite unos na najviše {maxLength} znakova. Trenutno ima {n} znakova. Specijalni znakovi mogu da zauzmu više od jednog znaka."
+    },
+    "rangeUnderflow": {
+      "preview": "Preniska vrednost",
+      "fullError": "Uneta vrednost mora biti veća od ili jednaka {min}."
+    },
+    "rangeOverflow": {
+      "preview": "Previsoka vrednost",
+      "fullError": "Uneta vrednost mora biti manja od ili jednaka {max}."
+    },
+    "patternMismatch": {
+      "preview": "Neispravan format",
+      "fullError": "Molimo vas da poštujete traženi format."
+    },
+    "valueMissing": {
+      "preview": "Obavezno",
+      "fullError": "Polje je prazno, a obavezno je i mora da se popuni.",
+      "whitespaceError": "Unesite ispravan tekst (samo razmaci nisu dozvoljeni)."
+    },
+    "stepMismatch": {
+      "preview": "Neispravan broj",
+      "fullError": "Unesite ispravan broj koji je deljiv sa {step}."
+    },
+    "badInput": {
+      "preview": "Neispravan unos",
+      "fullError": "\"{value}\" ne odgovara očekivanom tipu."
+    },
+    "typeMismatch": {
+      "generic": {
+        "preview": "Neispravan tip unosa",
+        "fullError": "\"{value}\" ne odgovara očekivanom tipu."
+      },
+      "email": {
+        "preview": "Neispravna imejl adresa",
+        "fullError": "\"{value}\" nije ispravna imejl adresa. Treba da bude slična \"ime.prezime{'@'}primer.com\" (mora da sadrži jedan znak {'@'} i tačku)."
+      },
+      "number": {
+        "preview": "Neispravan broj",
+        "fullError": "\"{value}\" nije ispravan broj. Proverite da li sadrži samo cifre i, opciono, jednu decimalnu tačku."
+      },
+      "tel": {
+        "preview": "Neispravan broj telefona",
+        "fullError": "\"{value}\" nije ispravan broj telefona."
+      },
+      "url": {
+        "preview": "Neispravan URL",
+        "fullError": "\"{value}\" nije ispravan URL. URL obično vodi na veb-sajt i treba da bude sličan \"https://www.primer.com\"."
+      }
+    }
+  },
+  "select": {
+    "toggleDropDown": "Otvori/zatvori iskačući prozor za izbor",
+    "empty": "Nema dostupnih podataka",
+    "noMatch": "Nijedna stavka ne odgovara vašoj pretrazi",
+    "searchInputLabel": "Filtriraj stavke liste",
+    "clearSearch": "Obriši filter pretrage",
+    "searchPlaceholder": "Pretraži"
+  },
+  "selections": {
+    "selectAll": "Izaberi sve",
+    "selectFiltered": "Izaberi filtrirano",
+    "selectGroup": "Izabrano",
+    "currentSelection": "Izabrano: {n}"
+  },
+  "stepper": {
+    "decrement": "Smanji za {stepSize}",
+    "increment": "Povećaj za {stepSize}"
+  },
+  "table": {
+    "empty": "Ova tabela je prazna."
+  },
+  "link": {
+    "opensExternally": "(otvara se u novoj kartici)"
+  },
+  "navItemOptionsLabel": "Podstranice za {label}",
+  "navigation": {
+    "appLogo": "Logo aplikacije {appName}",
+    "goToHome": "Idi na početnu stranicu",
+    "goBack": "Idi nazad",
+    "moreNavItems": "+{n} još",
+    "moreNavItemsLabel": "Još stavki",
+    "showMoreNavItemsLabel": "Prikaži još stavki",
+    "userMenuLabel": "Korisničke opcije",
+    "toggleBurgerMenu": "Otvori/zatvori meni",
+    "toggleContextMenu": "Otvori/zatvori kontekstualni meni",
+    "navigationHeadline": "Navigacija",
+    "moreActionsFlyout": "Izaberite radnju za kolonu \"{column}\"",
+    "moreActionsTrigger": "Otvori/zatvori radnje kolone",
+    "collapse": "Skupi",
+    "expand": "Proširi"
+  },
+  "tooltip": {
+    "neutral": "Otvori/zatvori informativni oblačić",
+    "danger": "Otvori/zatvori oblačić sa greškom",
+    "success": "Otvori/zatvori oblačić sa porukom o uspehu"
+  },
+  "colorScheme": {
+    "headline": "Promeni izgled",
+    "subtitle": "Izaberite izgled aplikacije:",
+    "appearance": "Izgled",
+    "auto": {
+      "label": "Automatski",
+      "description": "Aplikacija automatski prilagođava svoj izgled podešavanjima vašeg sistema."
+    },
+    "light": {
+      "label": "Svetlo",
+      "description": "Svetli režim pruža optimalan kontrast u svetlim okruženjima."
+    },
+    "dark": {
+      "label": "Tamno",
+      "description": "Ovaj režim boja je optimizovan za tamnija okruženja."
+    }
+  },
+  "pagination": {
+    "label": "Paginacija",
+    "ofPages": "od {pages} stranice | od {pages} stranica",
+    "previous": "prethodna stranica",
+    "next": "sledeća stranica",
+    "buttonLabel": "Stranica {page}",
+    "morePages": "Još stranica između",
+    "select": {
+      "label": "Izbor stranice",
+      "listLabel": "Dostupne stranice"
+    },
+    "currentOfTotalPages": "1/1 stranica | {current}/{total} stranica"
+  },
+  "input": {
+    "clear": "Obriši unos",
+    "showPassword": "Prikaži lozinku",
+    "hidePassword": "Sakrij lozinku"
+  },
+  "dialog": {
+    "close": "Zatvori dijalog"
+  },
+  "headline": {
+    "copyLink": "Kopiraj link do ovog naslova",
+    "copyLinkTo": "Kopiraj link do naslova:"
+  },
+  "avatar": {
+    "ariaLabel": "Avatar korisnika {fullName}"
+  },
+  "filterTag": {
+    "clickToAdd": "Dodaj filter \"{label}\"",
+    "clickToRemove": "Ukloni filter \"{label}\""
+  },
+  "languageSelect": {
+    "label": "Jezik",
+    "headline": "Promeni jezik",
+    "subtitle": "Izaberite jezik aplikacije:"
+  },
+  "resizeHandle": {
+    "label": "Prevucite da biste promenili širinu"
+  },
+  "fileUpload": {
+    "select": "Izaberi",
+    "clickToUpload": "Kliknite za izbor",
+    "orDragAndDrop": "ili prevucite i otpustite fajl",
+    "maxFileSize": "Maksimalna veličina fajla",
+    "inTotal": "ukupno",
+    "maxFileCount": "Najveći ukupni broj fajlova za izbor: {n}",
+    "allowedFileTypes": "Dozvoljeni tipovi fajlova: {types}",
+    "hideFilesButton": "Sakrij sve fajlove",
+    "revealFilesButton": "Prikaži sve fajlove",
+    "removeFile": "Ukloni fajl",
+    "requiredError": "Morate da otpremite najmanje jedan fajl",
+    "status": {
+      "fileTypeError": "Fajl sa ekstenzijom '.{extension}' nije ispravan",
+      "fileSizeError": "Fajl prekoračuje maksimalnu dozvoljenu veličinu od {size}",
+      "maxFileSizeError": "Ukupna veličina svih fajlova prekoračuje maksimalnu dozvoljenu veličinu od {size}",
+      "maxCountError": "Broj fajlova prekoračuje maksimalni dozvoljeni broj od {count}"
+    }
+  },
+  "globalFAB": {
+    "label": "Globalne radnje"
+  },
+  "calendar": {
+    "todayButton": {
+      "label": "Danas",
+      "tooltip": "Idi na današnji dan"
+    },
+    "calendarWeek": "Sed.",
+    "calendarWeekButtonLabel": "Izaberi kalendarsku sedmicu {weekNumber}",
+    "previousMonthButton": "Prethodni mesec",
+    "nextMonthButton": "Sledeći mesec",
+    "monthYearPicker": "Izbor meseca i godine"
+  },
+  "flyoutMenu": {
+    "moreActions": "Još radnji",
+    "toggleActions": {
+      "click": "Kliknite da biste prikazali/sakrili radnje",
+      "hover": "Zadržite pokazivač/fokus da biste prikazali/sakrili radnje"
+    }
+  },
+  "slider": {
+    "decreaseValueBy": "Smanji vrednost za {n}",
+    "increaseValueBy": "Povećaj vrednost za {n}",
+    "changeValue": "Promeni vrednost",
+    "changeStartValue": "Promeni početnu vrednost",
+    "changeEndValue": "Promeni krajnju vrednost"
+  },
+  "codeTabs": {
+    "label": "Isečci koda",
+    "copySnippet": "Kopiraj kod",
+    "copied": "Kopirano!",
+    "failed": "Neuspešno!",
+    "tabLabel": "Kod"
+  },
+  "search": {
+    "label": "Pretraga",
+    "filterLabel": "Prikaži/sakrij filtere",
+    "selectFilter": "Izaberi filtere",
+    "leadingShortcutPlaceholder": "Ukucajte",
+    "trailingShortcutPlaceholder": "za pretragu"
+  },
+  "globalSearch": {
+    "label": "Globalna pretraga",
+    "searchResults": "Rezultati pretrage",
+    "input": {
+      "label": "Pretraži sadržaj",
+      "placeholder": "Pretraži..."
+    },
+    "shortcuts": {
+      "move": "Kretanje",
+      "select": "Izbor"
+    },
+    "system": "Sistem"
+  },
+  "timePicker": {
+    "placeholder": {
+      "hour": "HH",
+      "minute": "MM",
+      "second": "SS"
+    },
+    "labels": {
+      "from": "od",
+      "to": "do",
+      "iconButton": "Otvori izbor vremena",
+      "popover": "Izbor vremena",
+      "hour": "Sat",
+      "minute": "Minut",
+      "second": "Sekund",
+      "listLabel": "Opcije vremena",
+      "am": "AM",
+      "pm": "PM",
+      "timeSuffix": "Izaberite AM ili PM"
+    },
+    "errors": {
+      "outsideRange": "Vremenski opseg mora biti između {min} i {max}.",
+      "timeBeforeMin": "Vremenski opseg mora da počne posle {min}.",
+      "timeAfterMax": "Vremenski opseg mora da se završi pre {max}.",
+      "endTimeAfterStartTime": "Vreme završetka mora biti posle vremena početka."
+    }
+  },
+  "itemsPerPage": {
+    "label": "Stavki po stranici",
+    "select": {
+      "listLabel": "Izaberite broj stavki po stranici"
+    }
+  },
+  "tableOfContents": {
+    "label": "Sadržaj"
+  },
+  "key": {
+    "label": "Taster \"{name}\""
+  },
+  "editor": {
+    "bold": "Podebljano",
+    "italic": "Kurziv",
+    "underline": "Podvučeno",
+    "strike": "Precrtano",
+    "alignments": {
+      "left": "Poravnato levo",
+      "center": "Centrirano",
+      "right": "Poravnato desno",
+      "block": "Obostrano poravnato"
+    },
+    "link": {
+      "edit": "Uredi link",
+      "link": "Link",
+      "text": "Tekst"
+    },
+    "quote": "Citat",
+    "undo": "Opozovi",
+    "redo": "Ponovi",
+    "headings": {
+      "headlines": "Naslovi",
+      "level": "Naslov {n}",
+      "paragraph": "Tekst"
+    },
+    "lists": {
+      "lists": "Liste",
+      "orderedList": "Numerisana lista",
+      "unorderedList": "Lista sa znakovima za nabrajanje"
+    },
+    "blockquote": "Blok citat"
+  },
+  "datePicker": {
+    "popoverLabel": "Kalendar"
+  },
+  "accordion": {
+    "toggle": "Kliknite da biste prikazali/sakrili sadržaj"
+  },
+  "errors": {
+    "backToHome": "Nazad na početnu stranicu",
+    "technicalDetails": "Tehnički detalji greške"
+  }
+}
