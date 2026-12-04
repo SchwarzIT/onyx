@@ -58,7 +58,7 @@ onMounted(() => (isMounted.value = true));
 .onyx-language-menu-item {
   @include layers.component() {
     &__value {
-      color: var(--onyx-color-text-icons-neutral-soft);
+      color: var(--onyx-color-text-icons-neutral-medium);
     }
   }
 }

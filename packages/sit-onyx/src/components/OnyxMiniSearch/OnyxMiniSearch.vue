@@ -115,7 +115,7 @@ defineExpose({
       color: inherit;
 
       &::placeholder {
-        color: var(--onyx-color-text-icons-neutral-soft);
+        color: var(--onyx-color-text-icons-neutral-medium);
       }
     }
 
@@ -132,7 +132,7 @@ defineExpose({
     &__icon {
       display: grid;
       align-self: center;
-      color: var(--onyx-color-text-icons-neutral-soft);
+      color: var(--onyx-color-text-icons-neutral-medium);
       --icon-size: var(--onyx-mini-search-icon-size);
     }
 

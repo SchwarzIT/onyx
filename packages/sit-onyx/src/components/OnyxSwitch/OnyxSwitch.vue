@@ -305,7 +305,7 @@ useAutofocus(input, props);
       --onyx-switch-toggle-border-color: transparent;
 
       .onyx-switch__display-label {
-        color: var(--onyx-color-text-icons-neutral-soft);
+        color: var(--onyx-color-text-icons-neutral-medium);
       }
     }
 
