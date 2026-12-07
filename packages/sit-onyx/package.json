@@ -55,7 +55,7 @@
     "@sit-onyx/shared": "workspace:^",
     "@sit-onyx/storybook-utils": "workspace:^",
     "@sit-onyx/vite-plugin-component-meta": "workspace:^",
-    "@storybook/addon-a11y": "^10.6.9",
+    "@storybook/addon-a11y": "^10.6.10",
     "@vue/compiler-dom": "catalog:",
     "@vue/test-utils": "^2.6.0",
     "axe-core": "^4.14.1",
@@ -66,7 +66,7 @@
     "unplugin-dts": "catalog:",
     "vite": "catalog:",
     "vue": "catalog:",
-    "vue-component-type-helpers": "^3.3.14",
+    "vue-component-type-helpers": "^3.4.0",
     "vue-i18n": "^11.4.25",
     "vue-router": "^5.6.1"
   },
