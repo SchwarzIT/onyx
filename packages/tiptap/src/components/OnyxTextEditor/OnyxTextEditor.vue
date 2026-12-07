@@ -69,6 +69,19 @@ const editor = useEditor({
       class: "onyx-form-element-v2__input onyx-text-editor__input",
       role: "textbox",
     },
+    handleDOMEvents: {
+      mousedown: (view, event) => {
+        if (props.disableManualResize) return false;
+        const rect = view.dom.getBoundingClientRect();
+        const resizeHandleSize = 16;
+        // Let the browser handle mousedown in the bottom-right resize handle area
+        // so ProseMirror (>= 1.43.0) does not call event.preventDefault() and block native CSS resizing.
+        return (
+          rect.right - event.clientX <= resizeHandleSize &&
+          rect.bottom - event.clientY <= resizeHandleSize
+        );
+      },
+    },
   },
   onUpdate: () => {
     if (!editor.value) return;
@@ -170,6 +183,7 @@ watch(
 
     editor.value?.setOptions({
       editorProps: {
+        ...editor.value.options.editorProps,
         attributes: (state) => {
           const currentAttributes =
             typeof attributes === "function" ? attributes(state) : (attributes ?? {});
