@@ -39,6 +39,12 @@ updates:
         update-types: [version-update:semver-major]
       - dependency-name: "eslint-plugin-storybook"
         update-types: [version-update:semver-minor]
+      # Storybook will be removed soon
+      # see: https://github.com/SchwarzIT/onyx/issues/6537
+      - dependency-name: "@storybook/*"
+        update-types: [version-update:semver-minor]
+      - dependency-name: "*storybook*"
+        update-types: [version-update:semver-minor]
       # Playwright component tests are deprecated so we ignore Playwright updates until we migrated to prevent version conflicts
       # see: https://github.com/SchwarzIT/onyx/issues/6195
       - dependency-name: "@playwright/*"
