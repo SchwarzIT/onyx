@@ -248,7 +248,7 @@ test.describe("extensions", () => {
       await expect(component).toHaveScreenshot("headlines.png");
 
       // ACT
-      await editor.getByRole("heading", { level: 1 }).selectText();
+      await editor.getByRole("heading", { level: 1 }).click();
       await hoverAction(page, "Headlines");
 
       // ASSERT
