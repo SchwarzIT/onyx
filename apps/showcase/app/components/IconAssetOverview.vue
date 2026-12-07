@@ -83,7 +83,11 @@ const filteredGroups = computed(() => {
 <template>
   <div class="overview">
     <div class="onyx-grid">
-      <OnyxUnstableSearch v-model="search" class="onyx-grid-span-8" with-shortcut />
+      <OnyxUnstableSearch
+        v-model="search"
+        class="onyx-grid-span-8"
+        placeholder="Type to search..."
+      />
     </div>
 
     <OnyxEmpty v-if="filteredGroups.every((group) => group.hidden)">
