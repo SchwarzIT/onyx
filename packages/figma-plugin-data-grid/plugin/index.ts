@@ -1,3 +1,6 @@
+import { generateDataGrid } from "./handlers/generate-data-grid.js";
+import { showToast } from "./utils/toast.js";
+
 // eslint-disable-next-line @typescript-eslint/no-explicit-any -- needed for typing
 const MESSAGE_HANDLERS: Record<string, (data?: any) => Promise<void>> = {
   "generate-data-grid": generateDataGrid,
@@ -19,23 +22,9 @@ async function runPlugin() {
       // eslint-disable-next-line no-console -- error should be logged
       console.error(e);
       showToast(e as Error);
-      figma.closePlugin();
+    } finally {
+      // always notify the UI when a message is handled (e.g. to stop loading indicators)
+      figma.ui.postMessage({ type: `${msg.type}-done` });
     }
   };
-}
-
-async function generateDataGrid(_message: unknown) {
-  throw new Error("Not implemented yet");
-}
-
-/**
- * Shows a Figma notification / toast.
- */
-function showToast(message: string | Error) {
-  const msg = typeof message === "string" ? message : message.message;
-
-  figma.notify(msg, {
-    timeout: 6_000,
-    error: message instanceof Error,
-  });
 }

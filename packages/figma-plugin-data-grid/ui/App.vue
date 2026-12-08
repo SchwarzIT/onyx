@@ -12,7 +12,7 @@ import { ref, watch } from "vue";
 import ColumnsDataGrid from "./components/ColumnsDataGrid.vue";
 import ExtraSection from "./components/sections/ExtraSection.vue";
 import RowSection from "./components/sections/RowSection.vue";
-import { postPluginMessage } from "./composables/usePluginMessage.js";
+import { postPluginMessage, usePluginMessage } from "./composables/usePluginMessage.js";
 import type { GenerateDataGridPayload } from "./types/index.js";
 import { getDefaultColumnDefinition } from "./utils/misc.js";
 
@@ -25,6 +25,9 @@ const handleGenerate = () => {
     data: data.value,
   });
 };
+
+// the plugin sends this message after generating, regardless of whether it succeeded or failed
+usePluginMessage({ type: "generate-data-grid-done", onMessage: () => (isLoading.value = false) });
 
 const data = ref<GenerateDataGridPayload>({
   mode: "basic",
