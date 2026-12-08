@@ -7,7 +7,6 @@ We have removed the unstable / experimental flag for several components and mark
 | Old name                        | New name                |
 | ------------------------------- | ----------------------- |
 | `OnyxUnstableNavButton`         | `OnyxNavButton`         |
-| `OnyxUnstableDatePickerV2`      | `OnyxDatePickerV2`      |
 | `OnyxUnstableTimePicker`        | `OnyxTimePicker`        |
 | `OnyxUnstableSearch`            | `OnyxSearch`            |
 | `OnyxUnstableFormElementAction` | `OnyxFormElementAction` |

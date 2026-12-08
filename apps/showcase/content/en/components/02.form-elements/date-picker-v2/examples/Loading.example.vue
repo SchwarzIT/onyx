@@ -1,8 +1,8 @@
 <script lang="ts" setup>
-import { OnyxDatePickerV2 } from "sit-onyx";
+import { OnyxUnstableDatePickerV2 } from "sit-onyx";
 </script>
 
 <template>
-  <OnyxDatePickerV2 label="Loading" loading />
-  <OnyxDatePickerV2 label="Skeleton" skeleton />
+  <OnyxUnstableDatePickerV2 label="Loading" loading />
+  <OnyxUnstableDatePickerV2 label="Skeleton" skeleton />
 </template>

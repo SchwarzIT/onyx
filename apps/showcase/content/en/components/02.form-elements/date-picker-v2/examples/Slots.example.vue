@@ -3,7 +3,7 @@ import { iconPlaceholder } from "@sit-onyx/icons";
 import {
   OnyxIcon,
   OnyxSelect,
-  OnyxDatePickerV2,
+  OnyxUnstableDatePickerV2,
   OnyxFormElementAction,
   type SelectOption,
 } from "sit-onyx";
@@ -24,7 +24,7 @@ const handleActionClick = () => {
 </script>
 
 <template>
-  <OnyxDatePickerV2 v-model="date" label="Date">
+  <OnyxUnstableDatePickerV2 v-model="date" label="Date">
     <template #leading>
       <OnyxFormElementAction
         label="Example action"
@@ -53,5 +53,5 @@ const handleActionClick = () => {
         hide-label
       />
     </template>
-  </OnyxDatePickerV2>
+  </OnyxUnstableDatePickerV2>
 </template>

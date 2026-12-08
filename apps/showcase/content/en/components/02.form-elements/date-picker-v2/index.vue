@@ -1,9 +1,9 @@
 <script lang="ts" setup>
-import { OnyxDatePickerV2 } from "sit-onyx";
+import { OnyxUnstableDatePickerV2 } from "sit-onyx";
 </script>
 
 <template>
-  <OnyxDatePickerV2 label="Date picker (v2)" placeholder="mm/dd/yyyy" />
+  <OnyxUnstableDatePickerV2 label="Date picker (v2)" placeholder="mm/dd/yyyy" />
 </template>
 
 <style scoped>
