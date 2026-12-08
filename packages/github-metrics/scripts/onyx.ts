@@ -6,7 +6,7 @@ const client = createClient({
   authToken: process.env.GITHUB_TOKEN ?? "",
   fields: {
     effort: "Effort (d)",
-    iteration: "Sprint",
+    iteration: "Iteration",
     status: {
       fieldName: "Status",
       options: {
