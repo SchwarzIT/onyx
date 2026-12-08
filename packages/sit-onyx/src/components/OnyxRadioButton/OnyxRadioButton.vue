@@ -125,6 +125,7 @@ useAutofocus(input, props);
     --onyx-radio-button-selector-outline-width: 0;
     --onyx-radio-button-label-color: var(--onyx-color-text-icons-neutral-intense);
 
+    position: relative;
     display: inline-flex;
     max-width: 100%;
     cursor: var(--onyx-radio-button-cursor);
@@ -184,6 +185,12 @@ useAutofocus(input, props);
         line-height: var(--onyx-font-line-height-md);
         label {
           cursor: inherit;
+          &::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+          }
         }
       }
     }
@@ -300,6 +307,7 @@ useAutofocus(input, props);
       --onyx-radio-button-selector-border-color: var(--onyx-color-base-neutral-300);
     }
     .onyx-form-element-v2__bottom {
+      z-index: 2;
       padding-left: var(--onyx-radio-button-selector-margin);
     }
   }

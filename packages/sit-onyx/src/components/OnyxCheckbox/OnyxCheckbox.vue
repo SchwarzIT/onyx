@@ -149,6 +149,7 @@ useAutofocus(input, props);
     --onyx-checkbox-cursor: pointer;
     --onyx-checkbox-label-color: var(--onyx-color-text-icons-neutral-intense);
 
+    position: relative;
     display: inline-flex;
     max-width: 100%;
     cursor: var(--onyx-checkbox-cursor);
@@ -212,6 +213,13 @@ useAutofocus(input, props);
 
         label {
           cursor: inherit;
+
+          &::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+          }
         }
       }
     }
@@ -286,6 +294,7 @@ useAutofocus(input, props);
     }
 
     .onyx-form-element-v2__bottom {
+      z-index: 2;
       padding-left: var(--onyx-checkbox-input-padding);
     }
   }
