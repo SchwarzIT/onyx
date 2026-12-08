@@ -313,7 +313,8 @@
       "listLabel": "Saat seçenekleri",
       "am": "ÖÖ",
       "pm": "ÖS",
-      "timeSuffix": "ÖÖ veya ÖS seçin"
+      "timeSuffix": "ÖÖ veya ÖS seçin",
+      "toggleDropDown": "Saat seçiciyi aç/kapat"
     },
     "errors": {
       "outsideRange": "Zaman aralığı {min} ile {max} arasında olmalıdır.",
@@ -366,7 +367,8 @@
     "blockquote": "Alıntı bloğu"
   },
   "datePicker": {
-    "popoverLabel": "Takvim"
+    "popoverLabel": "Takvim",
+    "toggleDropDown": "Takvimi aç/kapat"
   },
   "accordion": {
     "toggle": "İçeriği açmak/kapatmak için tıklayın"

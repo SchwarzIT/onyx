@@ -313,7 +313,8 @@
       "listLabel": "Επιλογές ώρας",
       "am": "π.μ.",
       "pm": "μ.μ.",
-      "timeSuffix": "Επιλογή π.μ. ή μ.μ."
+      "timeSuffix": "Επιλογή π.μ. ή μ.μ.",
+      "toggleDropDown": "Εναλλαγή επιλογέα ώρας"
     },
     "errors": {
       "outsideRange": "Το χρονικό διάστημα πρέπει να είναι μεταξύ {min} και {max}.",
@@ -366,7 +367,8 @@
     "blockquote": "Μπλοκ παράθεσης"
   },
   "datePicker": {
-    "popoverLabel": "Ημερολόγιο"
+    "popoverLabel": "Ημερολόγιο",
+    "toggleDropDown": "Εναλλαγή ημερολογίου"
   },
   "accordion": {
     "toggle": "Κάντε κλικ για εναλλαγή του περιεχομένου"

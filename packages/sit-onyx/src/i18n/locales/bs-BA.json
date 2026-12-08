@@ -313,7 +313,8 @@
       "listLabel": "Opcije vremena",
       "am": "AM",
       "pm": "PM",
-      "timeSuffix": "Odaberite AM ili PM"
+      "timeSuffix": "Odaberite AM ili PM",
+      "toggleDropDown": "Otvori/zatvori odabir vremena"
     },
     "errors": {
       "outsideRange": "Vremenski raspon mora biti između {min} i {max}.",
@@ -366,7 +367,8 @@
     "blockquote": "Blok citat"
   },
   "datePicker": {
-    "popoverLabel": "Kalendar"
+    "popoverLabel": "Kalendar",
+    "toggleDropDown": "Otvori/zatvori kalendar"
   },
   "accordion": {
     "toggle": "Kliknite za prikaz/skrivanje sadržaja"

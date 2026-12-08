@@ -313,7 +313,8 @@
       "listLabel": "Aikavaihtoehdot",
       "am": "ap.",
       "pm": "ip.",
-      "timeSuffix": "Valitse ap. tai ip."
+      "timeSuffix": "Valitse ap. tai ip.",
+      "toggleDropDown": "Näytä tai piilota ajanvalitsin"
     },
     "errors": {
       "outsideRange": "Ajan on oltava välillä {min}–{max}.",
@@ -366,7 +367,8 @@
     "blockquote": "Lainauslohko"
   },
   "datePicker": {
-    "popoverLabel": "Kalenteri"
+    "popoverLabel": "Kalenteri",
+    "toggleDropDown": "Näytä tai piilota kalenteri"
   },
   "accordion": {
     "toggle": "Näytä tai piilota sisältö napsauttamalla"

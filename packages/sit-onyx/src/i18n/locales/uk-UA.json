@@ -313,7 +313,8 @@
       "listLabel": "Варіанти часу",
       "am": "AM",
       "pm": "PM",
-      "timeSuffix": "Виберіть AM або PM"
+      "timeSuffix": "Виберіть AM або PM",
+      "toggleDropDown": "Відкрити/закрити вибір часу"
     },
     "errors": {
       "outsideRange": "Час має бути в діапазоні від {min} до {max}.",
@@ -366,7 +367,8 @@
     "blockquote": "Блок цитати"
   },
   "datePicker": {
-    "popoverLabel": "Календар"
+    "popoverLabel": "Календар",
+    "toggleDropDown": "Відкрити/закрити календар"
   },
   "accordion": {
     "toggle": "Натисніть, щоб показати або приховати вміст"

@@ -313,7 +313,8 @@
       "listLabel": "Laiko parinktys",
       "am": "AM",
       "pm": "PM",
-      "timeSuffix": "Pasirinkti AM arba PM"
+      "timeSuffix": "Pasirinkti AM arba PM",
+      "toggleDropDown": "Rodyti arba slėpti laiko pasirinkimą"
     },
     "errors": {
       "outsideRange": "Laikas turi būti tarp {min} ir {max}.",
@@ -366,7 +367,8 @@
     "blockquote": "Citatos blokas"
   },
   "datePicker": {
-    "popoverLabel": "Kalendorius"
+    "popoverLabel": "Kalendorius",
+    "toggleDropDown": "Rodyti arba slėpti kalendorių"
   },
   "accordion": {
     "toggle": "Spustelėkite, kad išskleistumėte arba sutrauktumėte turinį"

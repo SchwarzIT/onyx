@@ -313,7 +313,8 @@
       "listLabel": "Možnosti časa",
       "am": "AM",
       "pm": "PM",
-      "timeSuffix": "Izberite AM ali PM"
+      "timeSuffix": "Izberite AM ali PM",
+      "toggleDropDown": "Odpri/zapri izbirnik časa"
     },
     "errors": {
       "outsideRange": "Časovni razpon mora biti med {min} in {max}.",
@@ -366,7 +367,8 @@
     "blockquote": "Blokovni citat"
   },
   "datePicker": {
-    "popoverLabel": "Koledar"
+    "popoverLabel": "Koledar",
+    "toggleDropDown": "Odpri/zapri koledar"
   },
   "accordion": {
     "toggle": "Kliknite za prikaz/skritje vsebine"

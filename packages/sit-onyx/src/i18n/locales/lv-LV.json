@@ -313,7 +313,8 @@
       "listLabel": "Laika opcijas",
       "am": "AM",
       "pm": "PM",
-      "timeSuffix": "Atlasīt AM vai PM"
+      "timeSuffix": "Atlasīt AM vai PM",
+      "toggleDropDown": "Rādīt vai paslēpt laika atlasītāju"
     },
     "errors": {
       "outsideRange": "Laikam jābūt no {min} līdz {max}.",
@@ -366,7 +367,8 @@
     "blockquote": "Citāta bloks"
   },
   "datePicker": {
-    "popoverLabel": "Kalendārs"
+    "popoverLabel": "Kalendārs",
+    "toggleDropDown": "Rādīt vai paslēpt kalendāru"
   },
   "accordion": {
     "toggle": "Noklikšķiniet, lai izvērstu vai sakļautu saturu"

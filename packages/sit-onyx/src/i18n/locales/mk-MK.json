@@ -313,7 +313,8 @@
       "listLabel": "Опции за време",
       "am": "AM",
       "pm": "PM",
-      "timeSuffix": "Изберете AM или PM"
+      "timeSuffix": "Изберете AM или PM",
+      "toggleDropDown": "Отвори/затвори го изборот на време"
     },
     "errors": {
       "outsideRange": "Времето мора да биде помеѓу {min} и {max}.",
@@ -366,7 +367,8 @@
     "blockquote": "Блок-цитат"
   },
   "datePicker": {
-    "popoverLabel": "Календар"
+    "popoverLabel": "Календар",
+    "toggleDropDown": "Отвори/затвори го календарот"
   },
   "accordion": {
     "toggle": "Кликнете за да ја прикажете или скриете содржината"

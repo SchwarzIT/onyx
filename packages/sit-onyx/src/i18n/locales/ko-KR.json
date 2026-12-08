@@ -305,7 +305,8 @@
       "to": "종료",
       "am": "오전",
       "pm": "오후",
-      "timeSuffix": "오전 또는 오후 선택"
+      "timeSuffix": "오전 또는 오후 선택",
+      "toggleDropDown": "시간 선택기 토글"
     },
     "errors": {
       "outsideRange": "시간 범위는 {min}과 {max} 사이여야 합니다.",
@@ -358,7 +359,8 @@
     "blockquote": "인용 블록"
   },
   "datePicker": {
-    "popoverLabel": "캘린더"
+    "popoverLabel": "캘린더",
+    "toggleDropDown": "캘린더 토글"
   },
   "accordion": {
     "toggle": "클릭하여 콘텐츠 열기/닫기"

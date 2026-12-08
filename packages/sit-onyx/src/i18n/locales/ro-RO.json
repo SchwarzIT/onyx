@@ -305,7 +305,8 @@
       "to": "până la",
       "am": "AM",
       "pm": "PM",
-      "timeSuffix": "Selectați AM sau PM"
+      "timeSuffix": "Selectați AM sau PM",
+      "toggleDropDown": "Comutare selector de timp"
     },
     "errors": {
       "outsideRange": "Intervalul de timp trebuie să fie între {min} și {max}.",
@@ -358,7 +359,8 @@
     "blockquote": "Bloc de citat"
   },
   "datePicker": {
-    "popoverLabel": "Calendar"
+    "popoverLabel": "Calendar",
+    "toggleDropDown": "Comutare calendar"
   },
   "accordion": {
     "toggle": "Faceți clic pentru a comuta conținutul"

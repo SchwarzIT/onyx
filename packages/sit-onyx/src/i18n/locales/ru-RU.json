@@ -313,7 +313,8 @@
       "listLabel": "Варианты времени",
       "am": "AM",
       "pm": "PM",
-      "timeSuffix": "Выберите AM или PM"
+      "timeSuffix": "Выберите AM или PM",
+      "toggleDropDown": "Открыть/закрыть выбор времени"
     },
     "errors": {
       "outsideRange": "Время должно быть в диапазоне от {min} до {max}.",
@@ -366,7 +367,8 @@
     "blockquote": "Блок цитаты"
   },
   "datePicker": {
-    "popoverLabel": "Календарь"
+    "popoverLabel": "Календарь",
+    "toggleDropDown": "Открыть/закрыть календарь"
   },
   "accordion": {
     "toggle": "Нажмите, чтобы показать или скрыть содержимое"

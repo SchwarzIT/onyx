@@ -305,7 +305,8 @@
       "to": "a",
       "am": "AM",
       "pm": "PM",
-      "timeSuffix": "Seleziona AM o PM"
+      "timeSuffix": "Seleziona AM o PM",
+      "toggleDropDown": "Attiva/disattiva selettore orario"
     },
     "errors": {
       "outsideRange": "L'intervallo di tempo deve essere compreso tra {min} e {max}.",
@@ -358,7 +359,8 @@
     "blockquote": "Blocco di citazione"
   },
   "datePicker": {
-    "popoverLabel": "Calendario"
+    "popoverLabel": "Calendario",
+    "toggleDropDown": "Attiva/disattiva calendario"
   },
   "accordion": {
     "toggle": "Clicca per mostrare/nascondere il contenuto"

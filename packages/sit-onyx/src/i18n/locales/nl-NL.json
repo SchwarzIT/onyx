@@ -305,7 +305,8 @@
       "to": "tot",
       "am": "AM",
       "pm": "PM",
-      "timeSuffix": "Selecteer AM of PM"
+      "timeSuffix": "Selecteer AM of PM",
+      "toggleDropDown": "Tijdkiezer tonen/verbergen"
     },
     "errors": {
       "outsideRange": "Het tijdsbereik moet tussen {min} en {max} liggen.",
@@ -358,7 +359,8 @@
     "blockquote": "Citaatblok"
   },
   "datePicker": {
-    "popoverLabel": "Kalender"
+    "popoverLabel": "Kalender",
+    "toggleDropDown": "Kalender tonen/verbergen"
   },
   "accordion": {
     "toggle": "Klik om de inhoud te tonen/verbergen"

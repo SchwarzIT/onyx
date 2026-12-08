@@ -305,7 +305,8 @@
       "to": "do",
       "am": "AM",
       "pm": "PM",
-      "timeSuffix": "Vyberte AM alebo PM"
+      "timeSuffix": "Vyberte AM alebo PM",
+      "toggleDropDown": "Prepnúť výber času"
     },
     "errors": {
       "outsideRange": "Časový rozsah musí byť medzi {min} a {max}.",
@@ -358,7 +359,8 @@
     "blockquote": "Blok citátu"
   },
   "datePicker": {
-    "popoverLabel": "Kalendár"
+    "popoverLabel": "Kalendár",
+    "toggleDropDown": "Prepnúť kalendár"
   },
   "accordion": {
     "toggle": "Kliknutím prepnete obsah"

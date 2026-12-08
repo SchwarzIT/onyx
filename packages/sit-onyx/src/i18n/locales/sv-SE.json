@@ -313,7 +313,8 @@
       "listLabel": "Tidsalternativ",
       "am": "fm",
       "pm": "em",
-      "timeSuffix": "Välj fm eller em"
+      "timeSuffix": "Välj fm eller em",
+      "toggleDropDown": "Visa/dölj tidsväljaren"
     },
     "errors": {
       "outsideRange": "Tiden måste ligga mellan {min} och {max}.",
@@ -366,7 +367,8 @@
     "blockquote": "Blockcitat"
   },
   "datePicker": {
-    "popoverLabel": "Kalender"
+    "popoverLabel": "Kalender",
+    "toggleDropDown": "Visa/dölj kalender"
   },
   "accordion": {
     "toggle": "Klicka för att visa/dölja innehållet"

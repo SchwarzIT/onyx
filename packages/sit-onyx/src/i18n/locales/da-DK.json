@@ -313,7 +313,8 @@
       "listLabel": "Tidsmuligheder",
       "am": "AM",
       "pm": "PM",
-      "timeSuffix": "Vælg AM eller PM"
+      "timeSuffix": "Vælg AM eller PM",
+      "toggleDropDown": "Vis/skjul tidsvælger"
     },
     "errors": {
       "outsideRange": "Tidspunktet skal ligge mellem {min} og {max}.",
@@ -366,7 +367,8 @@
     "blockquote": "Blokcitat"
   },
   "datePicker": {
-    "popoverLabel": "Kalender"
+    "popoverLabel": "Kalender",
+    "toggleDropDown": "Vis/skjul kalender"
   },
   "accordion": {
     "toggle": "Klik for at vise/skjule indholdet"

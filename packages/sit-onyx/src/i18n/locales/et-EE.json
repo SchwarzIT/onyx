@@ -313,7 +313,8 @@
       "listLabel": "Kellaaja valikud",
       "am": "AM",
       "pm": "PM",
-      "timeSuffix": "Vali AM või PM"
+      "timeSuffix": "Vali AM või PM",
+      "toggleDropDown": "Ava/sulge kellaajavalija"
     },
     "errors": {
       "outsideRange": "Kellaaeg peab jääma vahemikku {min} kuni {max}.",
@@ -366,7 +367,8 @@
     "blockquote": "Plokktsitaat"
   },
   "datePicker": {
-    "popoverLabel": "Kalender"
+    "popoverLabel": "Kalender",
+    "toggleDropDown": "Ava/sulge kalender"
   },
   "accordion": {
     "toggle": "Klõpsake sisu laiendamiseks või ahendamiseks"

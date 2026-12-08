@@ -313,7 +313,8 @@
       "listLabel": "Opsionet e orës",
       "am": "PD",
       "pm": "MD",
-      "timeSuffix": "Zgjidhni PD ose MD"
+      "timeSuffix": "Zgjidhni PD ose MD",
+      "toggleDropDown": "Hap/mbyll përzgjedhësin e orës"
     },
     "errors": {
       "outsideRange": "Intervali kohor duhet të jetë ndërmjet {min} dhe {max}.",
@@ -366,7 +367,8 @@
     "blockquote": "Bllok citimi"
   },
   "datePicker": {
-    "popoverLabel": "Kalendari"
+    "popoverLabel": "Kalendari",
+    "toggleDropDown": "Hap/mbyll kalendarin"
   },
   "accordion": {
     "toggle": "Klikoni për të shfaqur/fshehur përmbajtjen"

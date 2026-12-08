@@ -313,7 +313,8 @@
       "listLabel": "Időpontok",
       "am": "de.",
       "pm": "du.",
-      "timeSuffix": "Válassza ki: de. vagy du."
+      "timeSuffix": "Válassza ki: de. vagy du.",
+      "toggleDropDown": "Időválasztó megnyitása/bezárása"
     },
     "errors": {
       "outsideRange": "Az időpontnak {min} és {max} között kell lennie.",
@@ -366,7 +367,8 @@
     "blockquote": "Idézetblokk"
   },
   "datePicker": {
-    "popoverLabel": "Naptár"
+    "popoverLabel": "Naptár",
+    "toggleDropDown": "Naptár megnyitása/bezárása"
   },
   "accordion": {
     "toggle": "Kattintson a tartalom megjelenítéséhez/elrejtéséhez"
