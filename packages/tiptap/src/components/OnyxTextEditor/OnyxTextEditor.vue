@@ -357,7 +357,7 @@ defineExpose({
     height: 0;
     pointer-events: none;
 
-    color: var(--onyx-color-text-icons-neutral-medium);
+    color: var(--onyx-color-text-icons-neutral-soft);
     font-weight: var(--onyx-font-weight-regular);
   }
 }
