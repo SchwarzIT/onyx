@@ -5,6 +5,7 @@
   "description": "Custom eslint rules that should be used for all packages of this monorepo",
   "license": "Apache-2.0",
   "author": "Schwarz Digits IT KG",
+  "files": [],
   "type": "commonjs",
   "main": "./src/index.cjs",
   "scripts": {
