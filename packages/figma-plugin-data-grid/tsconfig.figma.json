@@ -2,11 +2,12 @@
   "include": ["plugin"],
   "compilerOptions": {
     "rootDir": "./plugin",
-    "outDir": "./dist/plugin",
-    "target": "es6",
-    "lib": ["es6"],
+    "target": "es2017",
+    "lib": ["es2017"],
+    "module": "preserve",
+    "moduleResolution": "bundler",
     "strict": true,
-    "declaration": false,
+    "noEmit": true,
     "types": ["plugin-typings"],
     "typeRoots": ["./node_modules/@figma"]
   }

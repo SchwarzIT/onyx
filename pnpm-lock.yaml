@@ -660,6 +660,9 @@ importers:
       '@sit-onyx/shared':
         specifier: workspace:^
         version: link:../shared
+      rolldown:
+        specifier: ^1.3.4
+        version: 1.3.4
       typescript:
         specifier: 6.0.3
         version: 6.0.3

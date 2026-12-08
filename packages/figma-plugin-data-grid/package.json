@@ -10,7 +10,7 @@
     "dev": "vite",
     "build": "pnpm build:ui && pnpm build:figma",
     "build:ui": "vite build && vue-tsc -b",
-    "build:figma": "rimraf ./dist/plugin && pnpm tsc -p tsconfig.figma.json",
+    "build:figma": "tsc -p tsconfig.figma.json && rolldown -c rolldown.config.ts",
     "watch": "pnpm run build --watch"
   },
   "dependencies": {
@@ -24,6 +24,7 @@
     "@fontsource-variable/source-code-pro": "^5.3.1",
     "@fontsource-variable/source-sans-3": "^5.3.1",
     "@sit-onyx/shared": "workspace:^",
+    "rolldown": "^1.3.4",
     "typescript": "catalog:",
     "vite": "catalog:",
     "vite-plugin-singlefile": "^2.3.4"

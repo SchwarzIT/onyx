@@ -28,5 +28,15 @@ export const usePluginMessage = <T>(options: UsePluginMessageOptions<T>) => {
  * Sends a message to the Figma plugin.
  */
 export function postPluginMessage(options: PostPluginMessageOptions) {
-  parent.postMessage({ pluginMessage: { type: options.type, data: options.data } }, "*");
+  parent.postMessage(
+    {
+      pluginMessage: {
+        type: options.type,
+        // Convert potential (nested) reactive Vue proxies to plain objects.
+        // We use JSON instead of "structuredClone(toRaw())" because "toRaw" only unwraps the top level.
+        data: JSON.parse(JSON.stringify(options.data)),
+      },
+    },
+    "*",
+  );
 }

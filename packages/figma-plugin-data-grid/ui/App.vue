@@ -8,7 +8,7 @@ import {
   OnyxSegmentedControl,
   type OnyxSegmentedControlOption,
 } from "sit-onyx";
-import { ref } from "vue";
+import { ref, watch } from "vue";
 import ColumnsDataGrid from "./components/ColumnsDataGrid.vue";
 import ExtraSection from "./components/sections/ExtraSection.vue";
 import RowSection from "./components/sections/RowSection.vue";
@@ -22,7 +22,7 @@ const handleGenerate = () => {
   isLoading.value = true;
   postPluginMessage({
     type: "generate-data-grid",
-    data: {},
+    data: data.value,
   });
 };
 
@@ -35,6 +35,18 @@ const data = ref<GenerateDataGridPayload>({
     style: "striped",
   },
 });
+
+// the extra options are only available in the advanced mode so we reset them
+// when switching to the basic mode so the generated data grid matches what the user sees
+// (column widths are reset by the columns data grid itself)
+watch(
+  () => data.value.mode,
+  (mode) => {
+    if (mode !== "basic") return;
+    data.value.headline = undefined;
+    data.value.pagination = undefined;
+  },
+);
 
 const modeOptions: OnyxSegmentedControlOption<GenerateDataGridPayload["mode"]>[] = [
   { label: "Basic", value: "basic" },

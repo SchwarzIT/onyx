@@ -13,7 +13,7 @@ import {
 import { computed, h, ref, watch } from "vue";
 import type { ColumnDefinition, GenerateDataGridPayload } from "../types/index.js";
 import { useRowActions } from "../utils/data-grid/useRowActions/useRowActions.js";
-import { getDefaultColumnDefinition } from "../utils/misc.js";
+import { getDefaultColumnDefinition, getDefaultColumnWidth } from "../utils/misc.js";
 import ColumnWidthFormElement from "./ColumnWidthFormElement.vue";
 
 type CustomColumnTypes = ColumnTypesFromFeatures<[typeof withCustomTypes]>;
@@ -108,12 +108,36 @@ watch(
     Object.entries(editState.value).forEach(([id, editValue]) => {
       const row = rows.find((row) => row.id === id);
       if (!row || !editValue) return;
+
+      // when the type changes, also switch to the default width of the new type
+      // unless the user has already chosen a different width
+      const isTypeChanged = editValue.type && editValue.type !== row.type;
+      if (isTypeChanged && row.width === getDefaultColumnWidth(row.type)) {
+        editValue.width = getDefaultColumnWidth(editValue.type!);
+      }
+
       rows[rows.indexOf(row)] = { ...row, ...editValue };
     });
 
     emit("update:modelValue", rows);
   },
   { deep: true },
+);
+
+// the width can only be changed in the advanced mode so we reset it to the defaults
+// when switching to the basic mode so the generated data grid matches what the user sees
+watch(
+  () => props.mode,
+  (mode) => {
+    if (mode !== "basic") return;
+
+    props.modelValue.forEach((column) => {
+      const width = getDefaultColumnWidth(column.type);
+      if (column.width === width) return;
+      // must be set in the edit state since all edits are re-applied to the columns on every change
+      editState.value[column.id] = { ...editState.value[column.id], width };
+    });
+  },
 );
 
 const withEditing = DataGridFeatures.useEditing<ColumnDefinition>({
