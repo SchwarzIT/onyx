@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { OnyxTimePicker } from "sit-onyx";
+import { OnyxTimePicker, OnyxUnstableDatePickerV2 } from "sit-onyx";
 import { computed, ref } from "vue";
 
 const date = ref<Date>();
