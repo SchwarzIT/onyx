@@ -10,7 +10,7 @@
   "author": "Schwarz Digits IT KG",
   "repository": {
     "type": "git",
-    "url": "https://github.com/SchwarzIT/onyx",
+    "url": "git+https://github.com/SchwarzIT/onyx.git",
     "directory": "packages/figma-utils"
   },
   "bin": {

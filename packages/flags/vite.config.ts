@@ -25,7 +25,7 @@ export default defineConfig({
       },
     }),
     viteStaticCopy({
-      targets: [{ src: "src/assets", dest: "" }],
+      targets: [{ src: "src/assets", dest: "", rename: { stripBase: 1 } }],
     }),
   ],
   build: {
