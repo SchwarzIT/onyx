@@ -136,7 +136,7 @@ defineExpose({ input });
       />
 
       <OnyxFormElementAction
-        :label="t('select.toggleDropDown')"
+        :label="t('timePicker.toggleDropDown')"
         :icon="iconClock"
         :disabled="disabled || props.readonly || props.loading"
         highlighted="auto"

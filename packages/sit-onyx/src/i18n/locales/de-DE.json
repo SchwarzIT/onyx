@@ -120,7 +120,7 @@
     }
   },
   "select": {
-    "toggleDropDown": "Auswahlfenster umschalten",
+    "toggleDropDown": "Optionen ein-/ausblenden",
     "empty": "Keine Daten verfügbar",
     "noMatch": "Kein Element passt zum Suchtext",
     "searchInputLabel": "Liste durchsuchen",
@@ -310,7 +310,8 @@
       "listLabel": "Zeitoptionen",
       "am": "AM",
       "pm": "PM",
-      "timeSuffix": "Auswahl Vormittag/Nachmittag"
+      "timeSuffix": "Auswahl Vormittag/Nachmittag",
+      "toggleDropDown": "Zeitauswahl ein-/ausblenden"
     },
     "errors": {
       "outsideRange": "Der Zeitraum muss zwischen {min} und {max} liegen.",
@@ -363,7 +364,8 @@
     "blockquote": "Zitat"
   },
   "datePicker": {
-    "popoverLabel": "Kalender"
+    "popoverLabel": "Kalender",
+    "toggleDropDown": "Kalender ein-/ausblenden"
   },
   "accordion": {
     "toggle": "Klicke, um den Inhalt umzuschalten"
