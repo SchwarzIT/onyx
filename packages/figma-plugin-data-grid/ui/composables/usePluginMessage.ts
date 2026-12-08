@@ -34,7 +34,8 @@ export function postPluginMessage(options: PostPluginMessageOptions) {
         type: options.type,
         // Convert potential (nested) reactive Vue proxies to plain objects.
         // We use JSON instead of "structuredClone(toRaw())" because "toRaw" only unwraps the top level.
-        data: JSON.parse(JSON.stringify(options.data)),
+        // Messages without data must be skipped since "JSON.parse(undefined)" throws.
+        data: options.data === undefined ? undefined : JSON.parse(JSON.stringify(options.data)),
       },
     },
     "*",

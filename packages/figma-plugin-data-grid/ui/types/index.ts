@@ -22,3 +22,19 @@ export type RowDefinition = {
   style: "flat" | "striped";
   stroke: "horizontal" | "grid";
 };
+
+/**
+ * Payload for updating an existing (previously generated) data grid.
+ */
+export type UpdateDataGridPayload = {
+  /**
+   * Figma node ID of the data grid frame.
+   */
+  id: string;
+  config: GenerateDataGridPayload;
+};
+
+/**
+ * Data grid that is currently selected in Figma or `null` if no data grid is selected.
+ */
+export type SelectedDataGrid = UpdateDataGridPayload | null;
