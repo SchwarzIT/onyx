@@ -37,20 +37,18 @@ updates:
       # keep this in sync with .node-version file, if we e.g. use node 20, we do not want to update the types to latest 22
       - dependency-name: "@types/node"
         update-types: [version-update:semver-major]
-      - dependency-name: "eslint-plugin-storybook"
-        update-types: [version-update:semver-minor]
       # Storybook will be removed soon
       # see: https://github.com/SchwarzIT/onyx/issues/6537
       - dependency-name: "@storybook/*"
-        update-types: [version-update:semver-minor]
+        update-types: [version-update:semver-major]
       - dependency-name: "*storybook*"
-        update-types: [version-update:semver-minor]
+        update-types: [version-update:semver-major]
       # Playwright component tests are deprecated so we ignore Playwright updates until we migrated to prevent version conflicts
       # see: https://github.com/SchwarzIT/onyx/issues/6195
       - dependency-name: "@playwright/*"
-        update-types: [version-update:semver-minor]
+        update-types: [version-update:semver-major]
       - dependency-name: "playwright*"
-        update-types: [version-update:semver-minor]
+        update-types: [version-update:semver-major]
 
   - package-ecosystem: github-actions
     directories:
