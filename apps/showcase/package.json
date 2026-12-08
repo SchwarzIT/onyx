@@ -48,7 +48,7 @@
   },
   "devDependencies": {
     "@nuxt/test-utils": "catalog:",
-    "@octokit/types": "^18.0.0",
+    "@octokit/types": "^19.0.0",
     "@playwright/test": "catalog:",
     "@sit-onyx/shared": "workspace:^",
     "@types/node": "catalog:",
