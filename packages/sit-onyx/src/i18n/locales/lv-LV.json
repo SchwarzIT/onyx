@@ -320,7 +320,8 @@
       "timeBeforeMin": "Laikam jābūt pēc {min}.",
       "timeAfterMax": "Laikam jābūt pirms {max}.",
       "endTimeAfterStartTime": "Beigu laikam jābūt pēc sākuma laika."
-    }
+    },
+    "toggleDropDown": "Pārslēgt laika atlasītāju"
   },
   "itemsPerPage": {
     "label": "Vienumi lappusē",
@@ -366,7 +367,8 @@
     "blockquote": "Citāta bloks"
   },
   "datePicker": {
-    "popoverLabel": "Kalendārs"
+    "popoverLabel": "Kalendārs",
+    "toggleDropDown": "Pārslēgt kalendāru"
   },
   "accordion": {
     "toggle": "Noklikšķiniet, lai izvērstu vai sakļautu saturu"

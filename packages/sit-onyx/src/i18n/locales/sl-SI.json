@@ -320,7 +320,8 @@
       "timeBeforeMin": "Časovni razpon se mora začeti po {min}.",
       "timeAfterMax": "Časovni razpon se mora končati pred {max}.",
       "endTimeAfterStartTime": "Končni čas mora biti po začetnem času."
-    }
+    },
+    "toggleDropDown": "Preklopi izbirnik časa"
   },
   "itemsPerPage": {
     "label": "Elementov na stran",
@@ -366,7 +367,8 @@
     "blockquote": "Blokovni citat"
   },
   "datePicker": {
-    "popoverLabel": "Koledar"
+    "popoverLabel": "Koledar",
+    "toggleDropDown": "Preklopi koledar"
   },
   "accordion": {
     "toggle": "Kliknite za prikaz/skritje vsebine"

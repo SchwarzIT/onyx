@@ -320,7 +320,8 @@
       "timeBeforeMin": "Время должно начинаться после {min}.",
       "timeAfterMax": "Время должно заканчиваться до {max}.",
       "endTimeAfterStartTime": "Время окончания должно быть позже времени начала."
-    }
+    },
+    "toggleDropDown": "Переключить выбор времени"
   },
   "itemsPerPage": {
     "label": "Элементов на странице",
@@ -366,7 +367,8 @@
     "blockquote": "Блок цитаты"
   },
   "datePicker": {
-    "popoverLabel": "Календарь"
+    "popoverLabel": "Календарь",
+    "toggleDropDown": "Переключить календарь"
   },
   "accordion": {
     "toggle": "Нажмите, чтобы показать или скрыть содержимое"

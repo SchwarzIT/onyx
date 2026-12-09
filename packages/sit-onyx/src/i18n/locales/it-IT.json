@@ -312,7 +312,8 @@
       "timeBeforeMin": "L'intervallo di tempo deve iniziare dopo le {min}.",
       "timeAfterMax": "L'intervallo di tempo deve terminare prima delle {max}.",
       "endTimeAfterStartTime": "L'ora di fine deve essere successiva all'ora di inizio."
-    }
+    },
+    "toggleDropDown": "Attiva/disattiva selettore orario"
   },
   "itemsPerPage": {
     "label": "Elementi per pagina",
@@ -358,7 +359,8 @@
     "blockquote": "Blocco di citazione"
   },
   "datePicker": {
-    "popoverLabel": "Calendario"
+    "popoverLabel": "Calendario",
+    "toggleDropDown": "Attiva/disattiva calendario"
   },
   "accordion": {
     "toggle": "Clicca per mostrare/nascondere il contenuto"

@@ -320,7 +320,8 @@
       "timeBeforeMin": "Tiden måste börja efter {min}",
       "timeAfterMax": "Tiden måste sluta före {max}",
       "endTimeAfterStartTime": "Sluttiden måste vara efter starttiden."
-    }
+    },
+    "toggleDropDown": "Visa/dölj tidsväljare"
   },
   "itemsPerPage": {
     "label": "Objekt per sida",
@@ -366,7 +367,8 @@
     "blockquote": "Blockcitat"
   },
   "datePicker": {
-    "popoverLabel": "Kalender"
+    "popoverLabel": "Kalender",
+    "toggleDropDown": "Visa/dölj kalender"
   },
   "accordion": {
     "toggle": "Klicka för att visa/dölja innehållet"

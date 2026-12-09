@@ -312,7 +312,8 @@
       "timeBeforeMin": "La plage horaire doit commencer après {min}.",
       "timeAfterMax": "La plage horaire doit se terminer avant {max}.",
       "endTimeAfterStartTime": "L'heure de fin doit être postérieure à l'heure de début."
-    }
+    },
+    "toggleDropDown": "Afficher/masquer le sélecteur d'heure"
   },
   "itemsPerPage": {
     "label": "Éléments par page",
@@ -358,7 +359,8 @@
     "blockquote": "Bloc de citation"
   },
   "datePicker": {
-    "popoverLabel": "Calendrier"
+    "popoverLabel": "Calendrier",
+    "toggleDropDown": "Afficher/masquer le calendrier"
   },
   "accordion": {
     "toggle": "Cliquer pour afficher/masquer le contenu"

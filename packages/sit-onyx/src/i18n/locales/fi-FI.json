@@ -320,7 +320,8 @@
       "timeBeforeMin": "Aikavälin on alettava jälkeen {min}",
       "timeAfterMax": "Aikavälin on päätyttävä ennen {max}",
       "endTimeAfterStartTime": "Päättymisajan on oltava alkamisajan jälkeen."
-    }
+    },
+    "toggleDropDown": "Vaihda ajanvalitsin"
   },
   "itemsPerPage": {
     "label": "Kohteita sivulla",
@@ -366,7 +367,8 @@
     "blockquote": "Lainauslohko"
   },
   "datePicker": {
-    "popoverLabel": "Kalenteri"
+    "popoverLabel": "Kalenteri",
+    "toggleDropDown": "Vaihda kalenteri"
   },
   "accordion": {
     "toggle": "Näytä tai piilota sisältö napsauttamalla"

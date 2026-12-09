@@ -312,7 +312,8 @@
       "timeBeforeMin": "Периодът от време трябва да започва след {min}.",
       "timeAfterMax": "Периодът от време трябва да завършва преди {max}.",
       "endTimeAfterStartTime": "Крайното време трябва да е след началното."
-    }
+    },
+    "toggleDropDown": "Превключване на избор на час"
   },
   "itemsPerPage": {
     "label": "Елементи на страница",
@@ -358,7 +359,8 @@
     "blockquote": "Блок с цитат"
   },
   "datePicker": {
-    "popoverLabel": "Календар"
+    "popoverLabel": "Календар",
+    "toggleDropDown": "Превключване на календара"
   },
   "accordion": {
     "toggle": "Кликнете, за да превключите съдържанието"

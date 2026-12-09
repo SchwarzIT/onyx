@@ -320,7 +320,8 @@
       "timeBeforeMin": "Vremenski opseg mora da počne posle {min}.",
       "timeAfterMax": "Vremenski opseg mora da se završi pre {max}.",
       "endTimeAfterStartTime": "Vreme završetka mora biti posle vremena početka."
-    }
+    },
+    "toggleDropDown": "Uključi/isključi birač vremena"
   },
   "itemsPerPage": {
     "label": "Stavki po stranici",
@@ -366,7 +367,8 @@
     "blockquote": "Blok citat"
   },
   "datePicker": {
-    "popoverLabel": "Kalendar"
+    "popoverLabel": "Kalendar",
+    "toggleDropDown": "Uključi/isključi kalendar"
   },
   "accordion": {
     "toggle": "Kliknite da biste prikazali/sakrili sadržaj"
