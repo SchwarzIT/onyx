@@ -320,7 +320,8 @@
       "timeBeforeMin": "Tidsrummet skal begynde efter {min}",
       "timeAfterMax": "Tidsrummet skal slutte før {max}",
       "endTimeAfterStartTime": "Sluttidspunktet skal ligge efter starttidspunktet."
-    }
+    },
+    "toggleDropDown": "Vis/skjul tidsvælger"
   },
   "itemsPerPage": {
     "label": "Elementer pr. side",
@@ -366,7 +367,8 @@
     "blockquote": "Blokcitat"
   },
   "datePicker": {
-    "popoverLabel": "Kalender"
+    "popoverLabel": "Kalender",
+    "toggleDropDown": "Vis/skjul kalender"
   },
   "accordion": {
     "toggle": "Klik for at vise/skjule indholdet"

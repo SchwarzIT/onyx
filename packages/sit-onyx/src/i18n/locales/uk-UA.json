@@ -320,7 +320,8 @@
       "timeBeforeMin": "Час має починатися після {min}.",
       "timeAfterMax": "Час має закінчуватися до {max}.",
       "endTimeAfterStartTime": "Час завершення має бути пізнішим за час початку."
-    }
+    },
+    "toggleDropDown": "Перемкнути вибір часу"
   },
   "itemsPerPage": {
     "label": "Елементів на сторінці",
@@ -366,7 +367,8 @@
     "blockquote": "Блок цитати"
   },
   "datePicker": {
-    "popoverLabel": "Календар"
+    "popoverLabel": "Календар",
+    "toggleDropDown": "Перемкнути календар"
   },
   "accordion": {
     "toggle": "Натисніть, щоб показати або приховати вміст"

@@ -312,7 +312,8 @@
       "timeBeforeMin": "Het tijdsbereik moet na {min} beginnen.",
       "timeAfterMax": "Het tijdsbereik moet voor {max} eindigen.",
       "endTimeAfterStartTime": "De eindtijd moet na de starttijd liggen."
-    }
+    },
+    "toggleDropDown": "Tijdkiezer tonen/verbergen"
   },
   "itemsPerPage": {
     "label": "Items per pagina",
@@ -358,7 +359,8 @@
     "blockquote": "Citaatblok"
   },
   "datePicker": {
-    "popoverLabel": "Kalender"
+    "popoverLabel": "Kalender",
+    "toggleDropDown": "Kalender tonen/verbergen"
   },
   "accordion": {
     "toggle": "Klik om de inhoud te tonen/verbergen"

@@ -312,7 +312,8 @@
       "timeBeforeMin": "시간 범위는 {min} 이후에 시작해야 합니다.",
       "timeAfterMax": "시간 범위는 {max} 이전에 끝나야 합니다.",
       "endTimeAfterStartTime": "종료 시간은 시작 시간 이후여야 합니다."
-    }
+    },
+    "toggleDropDown": "시간 선택기 토글"
   },
   "itemsPerPage": {
     "label": "페이지당 항목 수",
@@ -358,7 +359,8 @@
     "blockquote": "인용 블록"
   },
   "datePicker": {
-    "popoverLabel": "캘린더"
+    "popoverLabel": "캘린더",
+    "toggleDropDown": "캘린더 토글"
   },
   "accordion": {
     "toggle": "클릭하여 콘텐츠 열기/닫기"

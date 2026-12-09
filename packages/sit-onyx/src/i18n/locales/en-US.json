@@ -120,7 +120,7 @@
     }
   },
   "select": {
-    "toggleDropDown": "Toggle selection popover",
+    "toggleDropDown": "Toggle options",
     "empty": "No data available",
     "noMatch": "No item matches your search",
     "searchInputLabel": "Filter the list items",
@@ -320,7 +320,8 @@
       "timeBeforeMin": "The time range must be start after {min}",
       "timeAfterMax": "The time range must be end before {max}",
       "endTimeAfterStartTime": "The end time must be after start time."
-    }
+    },
+    "toggleDropDown": "Toggle time picker"
   },
   "itemsPerPage": {
     "label": "Items per page",
@@ -366,7 +367,8 @@
     "blockquote": "Blockquote"
   },
   "datePicker": {
-    "popoverLabel": "Calendar"
+    "popoverLabel": "Calendar",
+    "toggleDropDown": "Toggle calendar"
   },
   "accordion": {
     "toggle": "Click to toggle content"

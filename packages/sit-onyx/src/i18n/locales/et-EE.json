@@ -320,7 +320,8 @@
       "timeBeforeMin": "Kellaaeg peab olema hilisem kui {min}.",
       "timeAfterMax": "Kellaaeg peab olema varasem kui {max}.",
       "endTimeAfterStartTime": "Lõppaeg peab olema hilisem kui algusaeg."
-    }
+    },
+    "toggleDropDown": "Lülita kellaaja valija sisse/välja"
   },
   "itemsPerPage": {
     "label": "Üksusi lehel",
@@ -366,7 +367,8 @@
     "blockquote": "Plokktsitaat"
   },
   "datePicker": {
-    "popoverLabel": "Kalender"
+    "popoverLabel": "Kalender",
+    "toggleDropDown": "Lülita kalender sisse/välja"
   },
   "accordion": {
     "toggle": "Klõpsake sisu laiendamiseks või ahendamiseks"

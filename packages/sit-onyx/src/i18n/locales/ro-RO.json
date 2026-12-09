@@ -312,7 +312,8 @@
       "timeBeforeMin": "Intervalul de timp trebuie să înceapă după {min}.",
       "timeAfterMax": "Intervalul de timp trebuie să se termine înainte de {max}.",
       "endTimeAfterStartTime": "Ora de sfârșit trebuie să fie după ora de început."
-    }
+    },
+    "toggleDropDown": "Comutare selector de timp"
   },
   "itemsPerPage": {
     "label": "Elemente pe pagină",
@@ -358,7 +359,8 @@
     "blockquote": "Bloc de citat"
   },
   "datePicker": {
-    "popoverLabel": "Calendar"
+    "popoverLabel": "Calendar",
+    "toggleDropDown": "Comutare calendar"
   },
   "accordion": {
     "toggle": "Faceți clic pentru a comuta conținutul"

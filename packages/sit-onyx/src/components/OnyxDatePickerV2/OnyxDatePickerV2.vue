@@ -286,7 +286,7 @@ defineExpose({ input });
       />
 
       <OnyxFormElementAction
-        :label="t('select.toggleDropDown')"
+        :label="t('datePicker.toggleDropDown')"
         :icon="iconCalendar"
         :disabled="disabled || props.readonly || props.loading"
         highlighted="auto"

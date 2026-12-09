@@ -320,7 +320,8 @@
       "timeBeforeMin": "Времето мора да започнува по {min}.",
       "timeAfterMax": "Времето мора да завршува пред {max}.",
       "endTimeAfterStartTime": "Времето на завршување мора да биде по времето на почеток."
-    }
+    },
+    "toggleDropDown": "Префрли го избирачот на време"
   },
   "itemsPerPage": {
     "label": "Ставки по страница",
@@ -366,7 +367,8 @@
     "blockquote": "Блок-цитат"
   },
   "datePicker": {
-    "popoverLabel": "Календар"
+    "popoverLabel": "Календар",
+    "toggleDropDown": "Префрли го календарот"
   },
   "accordion": {
     "toggle": "Кликнете за да ја прикажете или скриете содржината"
