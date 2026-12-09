@@ -320,7 +320,8 @@
       "timeBeforeMin": "Az időszaknak {min} után kell kezdődnie",
       "timeAfterMax": "Az időszaknak {max} előtt kell véget érnie",
       "endTimeAfterStartTime": "A befejezés időpontjának a kezdés után kell lennie."
-    }
+    },
+    "toggleDropDown": "Időválasztó megjelenítése/elrejtése"
   },
   "itemsPerPage": {
     "label": "Elemek oldalanként",
@@ -366,7 +367,8 @@
     "blockquote": "Idézetblokk"
   },
   "datePicker": {
-    "popoverLabel": "Naptár"
+    "popoverLabel": "Naptár",
+    "toggleDropDown": "Naptár megjelenítése/elrejtése"
   },
   "accordion": {
     "toggle": "Kattintson a tartalom megjelenítéséhez/elrejtéséhez"

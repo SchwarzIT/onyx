@@ -320,7 +320,8 @@
       "timeBeforeMin": "Laikas turi būti vėlesnis nei {min}.",
       "timeAfterMax": "Laikas turi būti ankstesnis nei {max}.",
       "endTimeAfterStartTime": "Pabaigos laikas turi būti vėlesnis nei pradžios laikas."
-    }
+    },
+    "toggleDropDown": "Perjungti laiko parinkiklį"
   },
   "itemsPerPage": {
     "label": "Elementų puslapyje",
@@ -366,7 +367,8 @@
     "blockquote": "Citatos blokas"
   },
   "datePicker": {
-    "popoverLabel": "Kalendorius"
+    "popoverLabel": "Kalendorius",
+    "toggleDropDown": "Perjungti kalendorių"
   },
   "accordion": {
     "toggle": "Spustelėkite, kad išskleistumėte arba sutrauktumėte turinį"

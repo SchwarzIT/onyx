@@ -320,7 +320,8 @@
       "timeBeforeMin": "Zaman aralığı {min} saatinden sonra başlamalıdır",
       "timeAfterMax": "Zaman aralığı {max} saatinden önce bitmelidir",
       "endTimeAfterStartTime": "Bitiş saati, başlangıç saatinden sonra olmalıdır."
-    }
+    },
+    "toggleDropDown": "Saat seçiciyi aç/kapat"
   },
   "itemsPerPage": {
     "label": "Sayfa başına öğe",
@@ -366,7 +367,8 @@
     "blockquote": "Alıntı bloğu"
   },
   "datePicker": {
-    "popoverLabel": "Takvim"
+    "popoverLabel": "Takvim",
+    "toggleDropDown": "Takvimi aç/kapat"
   },
   "accordion": {
     "toggle": "İçeriği açmak/kapatmak için tıklayın"

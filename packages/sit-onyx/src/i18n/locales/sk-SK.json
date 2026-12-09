@@ -312,7 +312,8 @@
       "timeBeforeMin": "Časový rozsah sa musí začať po {min}.",
       "timeAfterMax": "Časový rozsah sa musí skončiť pred {max}.",
       "endTimeAfterStartTime": "Koncový čas musí byť po začiatočnom čase."
-    }
+    },
+    "toggleDropDown": "Prepnúť výber času"
   },
   "itemsPerPage": {
     "label": "Položiek na stránku",
@@ -358,7 +359,8 @@
     "blockquote": "Blok citátu"
   },
   "datePicker": {
-    "popoverLabel": "Kalendár"
+    "popoverLabel": "Kalendár",
+    "toggleDropDown": "Prepnúť kalendár"
   },
   "accordion": {
     "toggle": "Kliknutím prepnete obsah"

@@ -312,7 +312,8 @@
       "timeBeforeMin": "Zakres czasu musi zaczynać się po {min}.",
       "timeAfterMax": "Zakres czasu musi kończyć się przed {max}.",
       "endTimeAfterStartTime": "Czas zakończenia musi być późniejszy niż czas rozpoczęcia."
-    }
+    },
+    "toggleDropDown": "Przełącz selektor czasu"
   },
   "itemsPerPage": {
     "label": "Elementów na stronę",
@@ -358,7 +359,8 @@
     "blockquote": "Blok cytatu"
   },
   "datePicker": {
-    "popoverLabel": "Kalendarz"
+    "popoverLabel": "Kalendarz",
+    "toggleDropDown": "Przełącz kalendarz"
   },
   "accordion": {
     "toggle": "Kliknij, aby przełączyć zawartość"

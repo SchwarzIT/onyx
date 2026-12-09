@@ -320,7 +320,8 @@
       "timeBeforeMin": "Intervali kohor duhet të fillojë pas {min}",
       "timeAfterMax": "Intervali kohor duhet të përfundojë para {max}",
       "endTimeAfterStartTime": "Ora e përfundimit duhet të jetë pas orës së fillimit."
-    }
+    },
+    "toggleDropDown": "Hap/mbyll përzgjedhësin e orës"
   },
   "itemsPerPage": {
     "label": "Elemente për faqe",
@@ -366,7 +367,8 @@
     "blockquote": "Bllok citimi"
   },
   "datePicker": {
-    "popoverLabel": "Kalendari"
+    "popoverLabel": "Kalendari",
+    "toggleDropDown": "Hap/mbyll kalendarin"
   },
   "accordion": {
     "toggle": "Klikoni për të shfaqur/fshehur përmbajtjen"
