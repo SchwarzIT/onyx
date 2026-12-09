@@ -310,15 +310,15 @@
       "listLabel": "Zeitoptionen",
       "am": "AM",
       "pm": "PM",
-      "timeSuffix": "Auswahl Vormittag/Nachmittag",
-      "toggleDropDown": "Zeitauswahl ein-/ausblenden"
+      "timeSuffix": "Auswahl Vormittag/Nachmittag"
     },
     "errors": {
       "outsideRange": "Der Zeitraum muss zwischen {min} und {max} liegen.",
       "timeBeforeMin": "Der Zeitraum darf nicht vor {min} liegen.",
       "timeAfterMax": "Der Zeitraum darf nicht nach {max} liegen.",
       "endTimeAfterStartTime": "Die Endzeit muss nach der Startzeit liegen."
-    }
+    },
+    "toggleDropDown": "Zeitauswahl ein-/ausblenden"
   },
   "itemsPerPage": {
     "label": "Elemente pro Seite",
