@@ -44,7 +44,7 @@
     "sit-onyx": "workspace:^",
     "vue": "catalog:",
     "vue-chartjs": "^5.3.7",
-    "vue-i18n": "^11.4.25",
+    "vue-i18n": "^11.4.26",
     "vue-router": "^5.6.1"
   },
   "devDependencies": {
