@@ -7,6 +7,9 @@ status: experimental
 
 Displays [markdown](https://www.markdownguide.org/) content using onyx components, especially useful when working on documentation applications or displaying responses from AI integrations. Common markdown elements such as headlines, links, tables and more will be replaced with corresponding onyx components and styles.
 
+This component is for runtime parsing and rendering of markdown.
+Use the [markdown](/components/docs/markdown-document) for server and build-time parsing with less client code required.
+
 ## Installation
 
 Our markdown component is based on [Comark](https://comark.dev). Follow the steps below to get started:
