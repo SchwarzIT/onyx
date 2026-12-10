@@ -1,4 +1,4 @@
-import shiki from "@comark/plugin-shiki/core";
+import shiki from "@comark/plugin-shiki";
 import javascript from "@shikijs/langs/javascript";
 import json from "@shikijs/langs/json";
 import mdc from "@shikijs/langs/mdc";
@@ -11,6 +11,8 @@ import dark from "@shikijs/themes/github-dark";
 import light from "@shikijs/themes/github-light";
 
 export const shikiPlugin = shiki({
+  registerDefaultLanguages: false,
+  registerDefaultThemes: false,
   languages: [javascript, typescript, vue, tsx, sh, json, yaml, mdc],
   themes: {
     light,

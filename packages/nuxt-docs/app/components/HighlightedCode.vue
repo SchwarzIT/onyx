@@ -1,9 +1,5 @@
 <script lang="ts" setup>
-import dark from "@shikijs/themes/github-dark";
-import light from "@shikijs/themes/github-light";
-import { OnyxMarkdownDocument } from "@sit-onyx/comark";
-import { parseMarkdown } from "comark";
-import shiki from "comark/plugins/shiki";
+import { OnyxMarkdownDocument, parseMarkdown } from "@sit-onyx/comark";
 
 const props = defineProps<{
   code: string;
@@ -18,11 +14,7 @@ ${props.code}
 `;
 });
 
-const { data: value } = await useAsyncData(snippet, () =>
-  parseMarkdown(snippet.value, {
-    plugins: [shiki({ themes: { light, dark } })],
-  }),
-);
+const { data: value } = await useAsyncData(snippet, () => parseMarkdown(snippet.value));
 </script>
 
 <!-- eslint-disable-next-line vue/no-root-v-if -->
