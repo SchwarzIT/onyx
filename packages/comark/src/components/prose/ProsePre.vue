@@ -50,8 +50,4 @@ const code = computed(() => (props.__node ? textContent(props.__node) : ""));
 .onyx-code-tabs {
   margin-block: var(--onyx-markdown-renderer-margin-block);
 }
-
-:global(.dark .onyx-code-tabs .shiki span) {
-  color: var(--shiki-dark) !important;
-}
 </style>

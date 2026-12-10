@@ -1,3 +1,4 @@
+import "./shiki.css";
 import shiki from "@comark/plugin-shiki";
 import javascript from "@shikijs/langs/javascript";
 import json from "@shikijs/langs/json";
