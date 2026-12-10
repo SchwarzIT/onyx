@@ -21,5 +21,13 @@ export { default as ProseTbody } from "./components/prose/ProseTbody.vue";
 export { default as ProseThead } from "./components/prose/ProseThead.vue";
 export { default as ProseUl } from "./components/prose/ProseUl.vue";
 
-export * from "./components/markdown.js";
-export * from "./components/markdown-document.js";
+export { OnyxMarkdown } from "./components/markdown.js";
+export { OnyxMarkdownDocument } from "./components/markdown-document.js";
+
+export {
+  createMarkdownParser,
+  createSerializedMarkdownParser,
+  parseMarkdown,
+} from "./components/comark.js";
+
+export { shikiPlugin } from "./components/shiki.js";

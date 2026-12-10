@@ -33,20 +33,30 @@
     "test:playwright": "playwright install && playwright test"
   },
   "devDependencies": {
+    "@comark/plugin-shiki": "^0.10.0",
     "@comark/vue": "^0.10.0",
     "@playwright/experimental-ct-vue": "catalog:",
     "@playwright/test": "catalog:",
+    "@shikijs/langs": "^4.6.0",
+    "@shikijs/themes": "^4.4.3",
     "@sit-onyx/playwright-utils": "workspace:^",
     "@sit-onyx/shared": "workspace:^",
     "@sit-onyx/vite-plugin-component-meta": "workspace:^",
     "@vue/compiler-dom": "catalog:",
+    "comark": "^0.10.0",
+    "shiki": "^4.6.0",
     "sit-onyx": "workspace:^",
     "unplugin-dts": "catalog:",
     "vite": "catalog:",
     "vue": "catalog:"
   },
   "peerDependencies": {
+    "@comark/plugin-shiki": "^0.10.0",
     "@comark/vue": ">= 0.6.0",
+    "@shikijs/langs": "^4.6.0",
+    "@shikijs/themes": "^4.4.3",
+    "comark": ">= 0.6.0",
+    "shiki": "^4.6.0",
     "sit-onyx": "workspace:^",
     "vue": ">= 3.5.0"
   },
