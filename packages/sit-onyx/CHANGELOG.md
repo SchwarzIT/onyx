@@ -4,17 +4,38 @@
 
 ### Minor Changes
 
-- 31e6345: feat(i18n): add translations for Albanian (sq-AL), Bosnian (bs-BA), Estonian (et-EE), Greek (el-GR), Latvian (lv-LV), Lithuanian (lt-LT), Macedonian (mk-MK), Russian (ru-RU), Serbian (sr-Latn), Slovenian (sl-SI), Turkish (tr-TR) and Ukrainian (uk-UA)
-- 26376db: feat(i18n): add translations for Danish (da-DK), Finnish (fi-FI), Hungarian (hu-HU) and Swedish (sv-SE)
+- 31e634, 26376db: feat(i18n): add translations for
+  - 🇦🇱 Albanian (`sq-AL`)
+  - 🇧🇦 Bosnian (`bs-BA`)
+  - 🇩🇰 Danish (`da-DK`)
+  - 🇪🇪 Estonian (`et-EE`)
+  - 🇫🇮 Finnish (`fi-FI`)
+  - 🇬🇷 Greek (`el-GR`)
+  - 🇭🇺 Hungarian (`hu-HU`)
+  - 🇱🇻 Latvian (`lv-LV`)
+  - 🇱🇹 Lithuanian (`lt-LT`)
+  - 🇲🇰 Macedonian (`mk-MK`)
+  - 🇷🇺 Russian (`ru-RU`)
+  - 🇷🇸 Serbian (`sr-Latn`)
+  - 🇸🇮 Slovenian (`sl-SI`)
+  - 🇸🇪 Swedish (`sv-SE`)
+  - 🇹🇷 Turkish (`tr-TR`)
+  - 🇺🇦 Ukrainian (`uk-UA`)
 - f4b834d: feat(OnyxDatePickerV2): support custom date formatting via `format` property
+- dddbbb9: feat(OnyxDataGrid.useResizing): fixed empty column gap when used together with hide columns feature and when the table is empty
+- 98a8583: feat(OnyxDataGrid.useHideColumns): the reveal column is now always sticky to the right if used together with the sticky Column feature
+- 9f31ec3: feat(OnyxHeadline): implement display typography styles (`d1` - `d4`) for `showAs` property
+- 8ef1024: feat(OnyxCheckbox): implement OnyxFormElementV2 internally. Its now supports: left and right aligned label, `message` and `success`
+  - Errors are now displayed beneath the `OnyxCheckboxGroup`
+- c6d1da6: feat(OnyxRadioButton): implement OnyxFormElementV2 internally. Its now supports: top, left and right aligned label, `message`, `success`
+  - Errors are now displayed beneath the `OnyxRadioButtonGroup`
 
 ### Patch Changes
 
-- 0923b5a: feat(OnyxButton): updated primary disabled background-color to `--onyx-color-component-cta-disabled`
-- 687b12e: bump `engines.node` definition from `>=20` to `>=22` since Node version 20 is end of life
+- 687b12e: chore: bump `engines.node` definition from `>=20` to `>=22` since Node version 20 is end of life
+- 0923b5a: fix(OnyxButton): updated primary disabled background-color to `--onyx-color-component-cta-disabled`
 - 6f9bc7e: fix(OnyxDataGrid): Fix "three-dot" action menu being pushed out of visible area by long column header label
 - 84f569a: fix: apply several visual adjustments
-
   - fix the skeleton border radius in several components to match the one of the regular component
   - OnyxPagination and OnyxSplitButton: fix border radius to use the correct component variable so they look correctly in different themes
   - OnyxNavItem: correctly truncate mobile nav item if label is too long
@@ -24,23 +45,11 @@
   - OnyxFilterTag: fix component height to match the regular OnyxTag
   - OnyxCalendar: fix text color for "Today" date when disabled
 
-- 33f6b39: feat(OnyxTimePicker,OnyxDatePicker, OnyxSelect): Update action tooltip texts
+- 33f6b39: fix(OnyxTimePicker,OnyxDatePicker, OnyxSelect): Update action tooltip texts
 - 5567699: fix(OnyxTimePicker): Fix dropdown icon of AM/PM picker in OnyxTimepicker not working
-- 9f31ec3: feat(OnyxHeadline): implement display typography styles (`d1` - `d4`) for `showAs` property
-- 8ef1024: feat(OnyxCheckbox): implement OnyxFormElementV2 internally. Its now supports: left and right aligned label, `message` and `success`
-
-  - Errors are now displayed beneath the `OnyxCheckboxGroup`
-
-- dddbbb9: feat(OnyxDataGrid:useResizing): fixed empty column gap when used together with hide columns feature and when the table is empty
-- 98a8583: feat(OnyxDataGrid.useHideColumns): the reveal column is now always sticky to the right if used together with the sticky Column feature
-- c6d1da6: feat(OnyxRadioButton): implement OnyxFormElementV2 internally. Its now supports: top, left and right aligned label, `message`, `success`
-
-  - Errors are now displayed beneath the `OnyxRadioButtonGroup`
-
 - 55a5ce6: fix(OnyxTabs, OnyxTab, OnyxCodeTabs, OnyxCodeTab): Fix SSR not working for active Tab content
 - bd0c544: fix(global.css): Set global font weight to `var(--onyx-font-weight-regular)`
-- e822660: update CSS variables
-- 6323a2e: fix(OnyxAccordion): update chevron alignment for `nested-large` and `nested-small` type
+- 6323a2e: fix(OnyxAccordion): Fix chevron alignment for `nested-large` and `nested-small` type
 
 ## 1.22.0
 
