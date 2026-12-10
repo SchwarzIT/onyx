@@ -29,7 +29,6 @@
     "test:playwright": "pnpm dev:prepare && cd playground && pnpm test:playwright"
   },
   "dependencies": {
-    "@shikijs/themes": "^4.4.3",
     "@sit-onyx/comark": "workspace:^"
   },
   "devDependencies": {
