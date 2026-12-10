@@ -1,5 +1,17 @@
 # @sit-onyx/nuxt-docs
 
+## 0.8.1
+
+### Patch Changes
+
+- 687b12e: bump `engines.node` definition from `>=20` to `>=22` since Node version 20 is end of life
+- 832dc6c: fix(content): Fix error page not displayed for missing content
+- ae0dd4d: - fix: prevent fetching the full global search index on the server to optimize hydration performance
+  - fix(useSidebarNavigation): dedupe multiple parallel requests for improve performance
+- Updated dependencies [ea18a60]
+- Updated dependencies [687b12e]
+  - @sit-onyx/mdc@0.3.2
+
 ## 0.8.0
 
 ### Minor Changes

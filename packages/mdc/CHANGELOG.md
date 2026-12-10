@@ -1,5 +1,12 @@
 # @sit-onyx/mdc
 
+## 0.3.2
+
+### Patch Changes
+
+- ea18a60: chore: Add deprecation notice
+- 687b12e: bump `engines.node` definition from `>=20` to `>=22` since Node version 20 is end of life
+
 ## 0.3.1
 
 ### Patch Changes

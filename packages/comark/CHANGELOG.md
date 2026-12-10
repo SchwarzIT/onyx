@@ -1,5 +1,12 @@
 # @sit-onyx/comark
 
+## 0.3.1
+
+### Patch Changes
+
+- b6e4c52: support comark 0.10
+- 687b12e: bump `engines.node` definition from `>=20` to `>=22` since Node version 20 is end of life
+
 ## 0.3.0
 
 ### Minor Changes

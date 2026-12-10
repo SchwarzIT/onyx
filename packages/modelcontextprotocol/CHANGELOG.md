@@ -1,5 +1,11 @@
 # @sit-onyx/modelcontextprotocol
 
+## 0.4.2
+
+### Patch Changes
+
+- 687b12e: bump `engines.node` definition from `>=20` to `>=22` since Node version 20 is end of life
+
 ## 0.4.1
 
 ### Patch Changes
