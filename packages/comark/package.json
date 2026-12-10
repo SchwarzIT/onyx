@@ -51,12 +51,7 @@
     "vue": "catalog:"
   },
   "peerDependencies": {
-    "@comark/plugin-shiki": "^0.10.0",
-    "@comark/vue": ">= 0.6.0",
-    "@shikijs/langs": "^4.6.0",
-    "@shikijs/themes": "^4.4.3",
     "comark": ">= 0.6.0",
-    "shiki": "^4.6.0",
     "sit-onyx": "workspace:^",
     "vue": ">= 3.5.0"
   },

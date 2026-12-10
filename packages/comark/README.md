@@ -79,15 +79,15 @@ export async function getContentDocument(slug: string) {
 
 ### 2. Render the parsed tree
 
-```html
+```vue
 <!-- ContentPage.vue -->
 <script setup lang="ts">
-  import { OnyxMarkdownDocument } from "@sit-onyx/comark";
+import { OnyxMarkdownDocument } from "@sit-onyx/comark";
 
-  const { slug } = defineProps<{ slug: string }>();
+const { slug } = defineProps<{ slug: string }>();
 
-  const res = await fetch(`/api/content/${slug}`);
-  const document = await res.json();
+const res = await fetch(`/api/content/${slug}`);
+const document = await res.json();
 </script>
 
 <template>

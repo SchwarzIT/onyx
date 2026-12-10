@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import {} from "@comark/vue";
 import type { ElementNode } from "comark";
 import { textContent } from "comark/utils";
 import { OnyxCodeTab, OnyxCodeTabs } from "sit-onyx";
