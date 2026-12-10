@@ -125,10 +125,8 @@ useAutofocus(input, props);
     --onyx-radio-button-selector-outline-width: 0;
     --onyx-radio-button-label-color: var(--onyx-color-text-icons-neutral-intense);
 
-    position: relative;
     display: inline-flex;
     max-width: 100%;
-    cursor: var(--onyx-radio-button-cursor);
 
     .onyx-form-element-v2 {
       --onyx-form-element-v2-padding-block: 0;
@@ -181,16 +179,12 @@ useAutofocus(input, props);
         min-width: 0;
         flex: 1 1 auto;
         color: var(--onyx-radio-button-label-color);
-        padding-block: var(--onyx-density-xs);
+        padding: 0;
         line-height: var(--onyx-font-line-height-md);
+
         label {
-          cursor: inherit;
-          &::after {
-            content: "";
-            position: absolute;
-            inset: 0;
-            z-index: 1;
-          }
+          padding-block: var(--onyx-density-xs);
+          cursor: var(--onyx-radio-button-cursor);
         }
       }
     }
@@ -201,7 +195,8 @@ useAutofocus(input, props);
       box-sizing: border-box;
       margin: var(--onyx-radio-button-selector-margin);
       padding: 0;
-      cursor: inherit;
+      cursor: var(--onyx-radio-button-cursor);
+
       transition:
         outline var(--onyx-duration-sm),
         border-color var(--onyx-duration-sm),
@@ -245,7 +240,7 @@ useAutofocus(input, props);
       --onyx-radio-button-selector-border-color: var(--onyx-radio-button-selector-background-color);
     }
 
-    &:has(.onyx-radio-button__selector:enabled):hover {
+    &:has(.onyx-radio-button__selector:enabled):has(.onyx-radio-button__selector:hover) {
       --onyx-radio-button-selector-border-color: var(--onyx-form-element-v2-border-color-hover);
 
       &:has(.onyx-radio-button__selector:checked) {
@@ -307,7 +302,6 @@ useAutofocus(input, props);
       --onyx-radio-button-selector-border-color: var(--onyx-color-base-neutral-300);
     }
     .onyx-form-element-v2__bottom {
-      z-index: 2;
       padding-left: var(--onyx-radio-button-selector-margin);
     }
   }

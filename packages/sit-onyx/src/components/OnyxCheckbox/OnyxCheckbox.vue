@@ -149,10 +149,8 @@ useAutofocus(input, props);
     --onyx-checkbox-cursor: pointer;
     --onyx-checkbox-label-color: var(--onyx-color-text-icons-neutral-intense);
 
-    position: relative;
     display: inline-flex;
     max-width: 100%;
-    cursor: var(--onyx-checkbox-cursor);
 
     .onyx-form-element-v2 {
       --onyx-form-element-v2-padding-block: 0;
@@ -207,19 +205,13 @@ useAutofocus(input, props);
         min-width: 0;
         flex: 1 1 auto;
         color: var(--onyx-checkbox-label-color);
-        padding-block: var(--onyx-density-xs);
-        padding-right: var(--onyx-density-xs);
+        padding: 0;
         line-height: var(--onyx-font-line-height-md);
 
         label {
           cursor: inherit;
-
-          &::after {
-            content: "";
-            position: absolute;
-            inset: 0;
-            z-index: 1;
-          }
+          padding-block: var(--onyx-density-xs);
+          cursor: var(--onyx-checkbox-cursor);
         }
       }
     }
@@ -244,7 +236,8 @@ useAutofocus(input, props);
       max-height: var(--onyx-checkbox-input-size);
       padding: 0;
       margin: 0;
-      cursor: inherit;
+      cursor: var(--onyx-checkbox-cursor);
+
       flex-shrink: 0;
     }
 
@@ -254,7 +247,7 @@ useAutofocus(input, props);
       flex-shrink: 0;
     }
 
-    &:hover {
+    &:has(.onyx-checkbox__input:hover) {
       @include define-hover-border($state: ":enabled", $color: primary-hover);
       @include define-hover-border($state: ":user-invalid", $color: danger-hover);
     }
@@ -294,7 +287,6 @@ useAutofocus(input, props);
     }
 
     .onyx-form-element-v2__bottom {
-      z-index: 2;
       padding-left: var(--onyx-checkbox-input-padding);
     }
   }
