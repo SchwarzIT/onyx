@@ -14,7 +14,7 @@
   "devDependencies": {
     "@eslint/core": "^1.2.1",
     "@types/eslint": "^9.6.1",
-    "@typescript-eslint/parser": "^8.74.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "eslint-vitest-rule-tester": "^3.2.0",
     "vue-eslint-parser": "^10.5.1"
   },

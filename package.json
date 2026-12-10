@@ -52,7 +52,7 @@
     "lightningcss": "^1.33.0",
     "lint-staged": "^17.7.0",
     "nuxt": "catalog:",
-    "oxfmt": "~0.81.0",
+    "oxfmt": "~0.82.0",
     "publint": "^0.3.25",
     "rimraf": "^6.1.4",
     "simple-git-hooks": "^2.14.0",
@@ -61,7 +61,7 @@
     "stylelint-no-unsupported-browser-features": "^8.1.2",
     "turbo": "^2.11.14",
     "typescript": "catalog:",
-    "typescript-eslint": "^8.74.0",
+    "typescript-eslint": "^8.75.0",
     "vitest": "^5.1.2",
     "vue-tsc": "catalog:"
   },
