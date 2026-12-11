@@ -37,17 +37,16 @@
     "@comark/vue": "^0.10.0",
     "@shikijs/langs": "^4.6.0",
     "@shikijs/themes": "^4.4.3",
-    "comark": "^0.10.0",
     "shiki": "^4.6.0"
   },
   "devDependencies": {
-    "@comark/vue": "^0.10.0",
     "@playwright/experimental-ct-vue": "catalog:",
     "@playwright/test": "catalog:",
     "@sit-onyx/playwright-utils": "workspace:^",
     "@sit-onyx/shared": "workspace:^",
     "@sit-onyx/vite-plugin-component-meta": "workspace:^",
     "@vue/compiler-dom": "catalog:",
+    "comark": "^0.10.0",
     "sit-onyx": "workspace:^",
     "unplugin-dts": "catalog:",
     "vite": "catalog:",
