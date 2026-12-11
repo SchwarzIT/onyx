@@ -295,9 +295,6 @@ provide(GLOBAL_SEARCH_INJECTION_KEY, { headless, activeValue });
     &__input {
       --onyx-form-element-v2-padding-block: var(--onyx-global-search-padding);
       --onyx-form-element-v2-border-radius: var(--onyx-basic-dialog-border-radius);
-      .onyx-form-element-v2__input::placeholder {
-        color: var(--onyx-color-text-icons-neutral-medium);
-      }
     }
   }
 }
