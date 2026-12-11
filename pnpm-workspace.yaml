@@ -15,10 +15,10 @@ catalog:
   nuxt: 4.7.1
   playwright: 1.62.1
   playwright-core: 1.62.1
-  sass-embedded: 1.108.2
+  sass-embedded: 1.109.0
   typescript: 6.0.3
   unplugin-dts: 1.1.2
-  vite: 8.4.1
+  vite: 8.4.2
   vue: 3.5.47
   vue-component-meta: 3.4.1
   vue-tsc: 3.4.1
