@@ -213,7 +213,7 @@ _unstableUseShortcut({
       padding: var(--onyx-form-element-v2-padding-block)
         var(--onyx-form-element-v2-padding-inline-icons);
       pointer-events: none;
-      color: var(--onyx-color-text-icons-neutral-medium);
+      color: var(--onyx-color-text-icons-neutral-soft);
       overflow: hidden;
       // 100% - icon-size - border
       width: calc(100% - 1.5rem - var(--onyx-form-element-v2-padding-inline));

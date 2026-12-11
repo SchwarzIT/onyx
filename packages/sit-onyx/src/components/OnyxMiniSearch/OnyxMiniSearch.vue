@@ -115,7 +115,7 @@ defineExpose({
       color: inherit;
 
       &::placeholder {
-        color: var(--onyx-color-text-icons-neutral-medium);
+        color: var(--onyx-color-text-icons-neutral-soft);
       }
     }
 
