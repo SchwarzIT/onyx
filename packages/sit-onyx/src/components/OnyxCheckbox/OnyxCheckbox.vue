@@ -189,8 +189,14 @@ useAutofocus(input, props);
 
       &__label-skeleton {
         height: var(--onyx-spacing-md);
+        padding-block: var(--onyx-density-xs);
+
         margin-top: calc(
-          (var(--onyx-form-element-v2-label-skeleton-height) - var(--onyx-spacing-md)) / 2
+          (
+              var(--onyx-form-element-v2-label-skeleton-height) + 2 * var(--onyx-density-xs) -
+                var(--onyx-spacing-md)
+            ) /
+            2
         );
         width: var(--onyx-spacing-3xl);
       }
