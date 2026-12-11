@@ -151,7 +151,6 @@ useAutofocus(input, props);
 
     display: inline-flex;
     max-width: 100%;
-    cursor: var(--onyx-checkbox-cursor);
 
     .onyx-form-element-v2 {
       --onyx-form-element-v2-padding-block: 0;
@@ -190,8 +189,14 @@ useAutofocus(input, props);
 
       &__label-skeleton {
         height: var(--onyx-spacing-md);
+        padding-block: var(--onyx-density-xs);
+
         margin-top: calc(
-          (var(--onyx-form-element-v2-label-skeleton-height) - var(--onyx-spacing-md)) / 2
+          (
+              var(--onyx-form-element-v2-label-skeleton-height) + 2 * var(--onyx-density-xs) -
+                var(--onyx-spacing-md)
+            ) /
+            2
         );
         width: var(--onyx-spacing-3xl);
       }
@@ -202,16 +207,27 @@ useAutofocus(input, props);
       gap: 0;
 
       > .onyx-form-element-v2__label {
+        position: relative;
         width: auto;
         min-width: 0;
         flex: 1 1 auto;
         color: var(--onyx-checkbox-label-color);
-        padding-block: var(--onyx-density-xs);
+        padding: 0;
         padding-right: var(--onyx-density-xs);
         line-height: var(--onyx-font-line-height-md);
-
         label {
-          cursor: inherit;
+          padding-block: var(--onyx-density-xs);
+          cursor: var(--onyx-checkbox-cursor);
+          &::before {
+            position: absolute;
+            content: "";
+            height: 100%;
+            width: calc((var(--onyx-checkbox-input-size) + 2 * var(--onyx-checkbox-input-padding)));
+            left: calc(
+              -1 * (var(--onyx-checkbox-input-size) + 2 * var(--onyx-checkbox-input-padding))
+            );
+            top: 0;
+          }
         }
       }
     }
@@ -236,7 +252,8 @@ useAutofocus(input, props);
       max-height: var(--onyx-checkbox-input-size);
       padding: 0;
       margin: 0;
-      cursor: inherit;
+      cursor: var(--onyx-checkbox-cursor);
+
       flex-shrink: 0;
     }
 
@@ -246,7 +263,7 @@ useAutofocus(input, props);
       flex-shrink: 0;
     }
 
-    &:hover {
+    &:has(.onyx-checkbox__input:hover) {
       @include define-hover-border($state: ":enabled", $color: primary-hover);
       @include define-hover-border($state: ":user-invalid", $color: danger-hover);
     }

@@ -127,7 +127,6 @@ useAutofocus(input, props);
 
     display: inline-flex;
     max-width: 100%;
-    cursor: var(--onyx-radio-button-cursor);
 
     .onyx-form-element-v2 {
       --onyx-form-element-v2-padding-block: 0;
@@ -166,7 +165,11 @@ useAutofocus(input, props);
       &__label-skeleton {
         height: var(--onyx-spacing-md);
         margin-top: calc(
-          (var(--onyx-form-element-v2-label-skeleton-height) - var(--onyx-spacing-md)) / 2
+          (
+              var(--onyx-form-element-v2-label-skeleton-height) + 2 * var(--onyx-density-xs) -
+                var(--onyx-spacing-md)
+            ) /
+            2
         );
         width: var(--onyx-spacing-3xl);
       }
@@ -176,14 +179,38 @@ useAutofocus(input, props);
     &.onyx-form-element-v2--label-left {
       gap: 0;
       > .onyx-form-element-v2__label {
+        position: relative;
         width: auto;
         min-width: 0;
         flex: 1 1 auto;
         color: var(--onyx-radio-button-label-color);
-        padding-block: var(--onyx-density-xs);
+        padding: 0;
+        padding-right: var(--onyx-density-xs);
         line-height: var(--onyx-font-line-height-md);
+
         label {
-          cursor: inherit;
+          padding-block: var(--onyx-density-xs);
+          cursor: var(--onyx-radio-button-cursor);
+          &::before {
+            position: absolute;
+            content: "";
+            height: 100%;
+            width: calc(
+              (
+                var(--onyx-radio-button-selector-size) + 2 *
+                  var(--onyx-radio-button-selector-margin)
+              )
+            );
+
+            left: calc(
+              -1 *
+                (
+                  var(--onyx-radio-button-selector-size) + 2 *
+                    var(--onyx-radio-button-selector-margin)
+                )
+            );
+            top: 0;
+          }
         }
       }
     }
@@ -194,7 +221,8 @@ useAutofocus(input, props);
       box-sizing: border-box;
       margin: var(--onyx-radio-button-selector-margin);
       padding: 0;
-      cursor: inherit;
+      cursor: var(--onyx-radio-button-cursor);
+
       transition:
         outline var(--onyx-duration-sm),
         border-color var(--onyx-duration-sm),
@@ -238,7 +266,7 @@ useAutofocus(input, props);
       --onyx-radio-button-selector-border-color: var(--onyx-radio-button-selector-background-color);
     }
 
-    &:has(.onyx-radio-button__selector:enabled):hover {
+    &:has(.onyx-radio-button__selector:enabled):has(.onyx-radio-button__selector:hover) {
       --onyx-radio-button-selector-border-color: var(--onyx-form-element-v2-border-color-hover);
 
       &:has(.onyx-radio-button__selector:checked) {
