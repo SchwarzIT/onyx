@@ -175,16 +175,38 @@ useAutofocus(input, props);
     &.onyx-form-element-v2--label-left {
       gap: 0;
       > .onyx-form-element-v2__label {
+        position: relative;
         width: auto;
         min-width: 0;
         flex: 1 1 auto;
         color: var(--onyx-radio-button-label-color);
         padding: 0;
+        padding-right: var(--onyx-density-xs);
         line-height: var(--onyx-font-line-height-md);
 
         label {
           padding-block: var(--onyx-density-xs);
           cursor: var(--onyx-radio-button-cursor);
+          &::before {
+            position: absolute;
+            content: "";
+            height: 100%;
+            width: calc(
+              (
+                var(--onyx-radio-button-selector-size) + 2 *
+                  var(--onyx-radio-button-selector-margin)
+              )
+            );
+
+            left: calc(
+              -1 *
+                (
+                  var(--onyx-radio-button-selector-size) + 2 *
+                    var(--onyx-radio-button-selector-margin)
+                )
+            );
+            top: 0;
+          }
         }
       }
     }

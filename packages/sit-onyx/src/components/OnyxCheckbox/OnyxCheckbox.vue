@@ -201,17 +201,27 @@ useAutofocus(input, props);
       gap: 0;
 
       > .onyx-form-element-v2__label {
+        position: relative;
         width: auto;
         min-width: 0;
         flex: 1 1 auto;
         color: var(--onyx-checkbox-label-color);
         padding: 0;
+        padding-right: var(--onyx-density-xs);
         line-height: var(--onyx-font-line-height-md);
-
         label {
-          cursor: inherit;
           padding-block: var(--onyx-density-xs);
           cursor: var(--onyx-checkbox-cursor);
+          &::before {
+            position: absolute;
+            content: "";
+            height: 100%;
+            width: calc((var(--onyx-checkbox-input-size) + 2 * var(--onyx-checkbox-input-padding)));
+            left: calc(
+              -1 * (var(--onyx-checkbox-input-size) + 2 * var(--onyx-checkbox-input-padding))
+            );
+            top: 0;
+          }
         }
       }
     }
