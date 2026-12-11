@@ -6,8 +6,6 @@ status: experimental
 
 The date picker allows users to select individual dates, multiple selections, or continuous date ranges.
 
-<!-- TODO: check why export name from vue-component-meta is not "OnyxUnstableDatePickerV2" -->
-
 ## Examples
 
 ### Selection modes
