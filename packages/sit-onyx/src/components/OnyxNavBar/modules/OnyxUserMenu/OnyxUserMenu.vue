@@ -170,7 +170,7 @@ const isMobile = inject(
     }
 
     &__description {
-      color: var(--onyx-color-text-icons-neutral-soft);
+      color: var(--onyx-color-text-icons-neutral-medium);
       font-weight: var(--onyx-font-weight-semibold);
     }
 
