@@ -1,3 +1,9 @@
+import {
+  parseMarkdown as _parseMarkdown,
+  createMarkdownParser as _createMarkdownParser,
+  createSerializedMarkdownParser as _createSerializedMarkdownParser,
+  type ComarkPlugin,
+} from "comark";
 import ProseA from "./prose/ProseA.vue";
 import ProseBr from "./prose/ProseBr.vue";
 import ProseCode from "./prose/ProseCode.vue";
@@ -18,6 +24,7 @@ import ProseTable from "./prose/ProseTable.vue";
 import ProseTbody from "./prose/ProseTbody.vue";
 import ProseThead from "./prose/ProseThead.vue";
 import ProseUl from "./prose/ProseUl.vue";
+import { shikiPlugin } from "./shiki.js";
 
 export const components = {
   a: ProseA,
@@ -41,3 +48,39 @@ export const components = {
   ul: ProseUl,
   img: ProseImg,
 };
+
+/**
+ * {@inheritDoc _createSerializedMarkdownParser}
+ */
+export const createSerializedMarkdownParser: typeof _createSerializedMarkdownParser<
+  // eslint-disable-next-line @typescript-eslint/no-empty-object-type -- Necessary to have correct typing
+  ComarkPlugin<{}, {}>[]
+> = (options) =>
+  _createSerializedMarkdownParser({
+    plugins: [shikiPlugin],
+    ...options,
+  });
+
+/**
+ * {@link https://comark.dev/reference/parse#createmarkdownparseroptions}
+ * {@inheritDoc _createMarkdownParser}
+ */
+// eslint-disable-next-line @typescript-eslint/no-empty-object-type -- Necessary to have correct typing
+export const createMarkdownParser: typeof _createMarkdownParser<ComarkPlugin<{}, {}>[]> = (
+  options,
+) =>
+  _createMarkdownParser({
+    plugins: [shikiPlugin],
+    ...options,
+  });
+
+/**
+ * {@link https://comark.dev/reference/parse#parsemarkdownsource-options}
+ * {@inheritdoc _parseMarkdown}
+ */
+// eslint-disable-next-line @typescript-eslint/no-empty-object-type -- Necessary to have correct typing
+export const parseMarkdown: typeof _parseMarkdown<ComarkPlugin<{}, {}>[]> = (markdown, options) =>
+  _parseMarkdown(markdown, {
+    plugins: [shikiPlugin],
+    ...options,
+  });

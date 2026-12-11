@@ -1,4 +1,6 @@
 <script lang="ts" setup>
+import { OnyxMarkdownDocument, parseMarkdown } from "@sit-onyx/comark";
+
 const props = defineProps<{
   code: string;
   language: string;
@@ -12,7 +14,7 @@ ${props.code}
 `;
 });
 
-const { data: ast } = await useAsyncData(snippet, () => parseMarkdown(snippet.value));
+const { data: value } = await useAsyncData(snippet, () => parseMarkdown(snippet.value));
 </script>
 
 <!-- eslint-disable-next-line vue/no-root-v-if -->
@@ -21,10 +23,12 @@ const { data: ast } = await useAsyncData(snippet, () => parseMarkdown(snippet.va
     We need to override the components here to force using the regular pre and code components.
     This way, the renderer does not use the globally defined ProsePre and ProseCode components which have their own styling, features etc.
      -->
-  <MDCRenderer
-    v-if="ast"
-    :body="ast.body"
-    :data="ast.data"
-    :components="{ pre: 'pre', code: 'code' }"
-  />
+  <OnyxMarkdownDocument v-if="value" :value :components="{ pre: 'pre', code: 'code' }" />
 </template>
+
+<style scoped>
+.onyx-markdown-document {
+  /* Overwrite font-family, because otherwise it will be reset to the non-mono font-family */
+  font-family: inherit;
+}
+</style>

@@ -29,7 +29,7 @@
     "test:playwright": "pnpm dev:prepare && cd playground && pnpm test:playwright"
   },
   "dependencies": {
-    "@sit-onyx/mdc": "workspace:^"
+    "@sit-onyx/comark": "workspace:^"
   },
   "devDependencies": {
     "@fontsource-variable/source-code-pro": "^5.3.2",
@@ -37,12 +37,12 @@
     "@nuxt/content": "^3.17.0",
     "@nuxt/test-utils": "catalog:",
     "@nuxtjs/color-mode": "^4.2.0",
-    "@nuxtjs/mdc": "~0.23.4",
     "@playwright/experimental-ct-vue": "catalog:",
     "@playwright/test": "catalog:",
     "@sit-onyx/icons": "workspace:^",
     "@sit-onyx/nuxt": "workspace:^",
     "@sit-onyx/shared": "workspace:^",
+    "comark": "^0.10.0",
     "nuxt": "catalog:",
     "sass-embedded": "catalog:",
     "sit-onyx": "workspace:^",
@@ -55,9 +55,9 @@
     "@nuxt/content": ">= 3",
     "@nuxtjs/color-mode": ">= 4",
     "@nuxtjs/i18n": ">= 10",
-    "@nuxtjs/mdc": ">= 0.20.2",
     "@sit-onyx/icons": "workspace:^",
     "@sit-onyx/nuxt": "workspace:^",
+    "comark": ">= 0.6.0",
     "sass-embedded": ">= 1",
     "sit-onyx": "workspace:^"
   },

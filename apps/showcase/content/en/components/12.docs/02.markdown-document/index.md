@@ -5,7 +5,9 @@ package: @sit-onyx/comark
 status: experimental
 ---
 
-Renders a pre-parsed markdown document without any parsing. Use it when you parse on the server, in a build step, or via an API, so no parser or plugin code is shipped to the browser. If you need to render raw markdown instead, use our [markdown](/components/docs/markdown) component.
+Renders a pre-parsed markdown document without any parsing.
+Use it when you parse on the server, in a build step, or via an API, so no parser or plugin code is shipped to the browser.
+If you need parse and render markdown at runtime instead, use our [OnyxMarkdown](/components/docs/markdown) component.
 
 ## Installation
 
@@ -31,7 +33,7 @@ Parse on the server
 Parse your raw markdown content on the server, API or during a build step. The actual content can be received from any custom source such as a file, database or more.
 
 ```ts [server.ts]
-import { createMarkdownParser } from 'comark'
+import { createMarkdownParser } from '@sit-onyx/comark'
 import { readFile } from 'node:fs/promises'
 
 const parse = createMarkdownParser()
@@ -68,3 +70,5 @@ const document = await res.json()
 ::
 
 </steps>
+
+For more details check the [comark documentation for the `MarkdownDocument` component](https://comark.dev/rendering/vue#markdowndocument).

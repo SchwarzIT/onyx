@@ -42,7 +42,10 @@ export default defineConfig({
     },
     rollupOptions: {
       // make sure to externalize dependencies that shouldn't be bundled into the library
-      external: Object.keys(packageJson.peerDependencies),
+      external: [
+        ...Object.keys(packageJson.peerDependencies),
+        ...Object.keys(packageJson.dependencies),
+      ],
     },
   },
   test: {
