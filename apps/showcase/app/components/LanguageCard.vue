@@ -14,7 +14,7 @@ const formatter = computed(() => new Intl.DisplayNames(locale.value, { type: "la
 const languageName = computed(() => formatter.value.of(intlLocale.value.language));
 
 const FLAG_IMPORTS = import.meta.glob<string>(
-  "../../node_modules/@sit-onyx/flags/dist/src/assets/*.svg",
+  "../../node_modules/@sit-onyx/flags/dist/assets/*.svg",
   {
     import: "default",
     query: "?raw",
