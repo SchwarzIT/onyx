@@ -253,7 +253,7 @@ useAutofocus(input, props);
       padding: 0;
       margin: 0;
       cursor: var(--onyx-checkbox-cursor);
-
+      z-index: 2;
       flex-shrink: 0;
     }
 

@@ -222,7 +222,7 @@ useAutofocus(input, props);
       margin: var(--onyx-radio-button-selector-margin);
       padding: 0;
       cursor: var(--onyx-radio-button-cursor);
-
+      z-index: 2;
       transition:
         outline var(--onyx-duration-sm),
         border-color var(--onyx-duration-sm),
