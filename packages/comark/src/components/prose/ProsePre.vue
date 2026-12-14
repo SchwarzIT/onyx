@@ -1,5 +1,8 @@
 <script setup lang="ts">
+import type { ElementNode } from "comark";
+import { textContent } from "comark/utils";
 import { OnyxCodeTab, OnyxCodeTabs } from "sit-onyx";
+import { computed } from "vue";
 
 const props = defineProps<{
   /**
@@ -19,6 +22,8 @@ const props = defineProps<{
   highlights?: number[];
   meta?: string;
   class?: string;
+  // eslint-disable-next-line vue/prop-name-casing -- prop defined by comark
+  __node?: ElementNode;
 }>();
 
 defineSlots<{
@@ -29,18 +34,20 @@ defineSlots<{
 }>();
 
 const value = "code";
+
+const code = computed(() => (props.__node ? textContent(props.__node) : ""));
 </script>
 
 <template>
-  <OnyxCodeTabs class="code" :model-value="value">
-    <OnyxCodeTab :value="value" code="" :language="props.language" :label="props.filename">
+  <OnyxCodeTabs :model-value="value">
+    <OnyxCodeTab :value :code :language="props.language" :label="props.filename">
       <pre :class="props.class"><slot></slot></pre>
     </OnyxCodeTab>
   </OnyxCodeTabs>
 </template>
 
-<style lang="scss" scoped>
-.code {
+<style scoped>
+.onyx-code-tabs {
   margin-block: var(--onyx-markdown-renderer-margin-block);
 }
 </style>
