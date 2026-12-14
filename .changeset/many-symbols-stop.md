@@ -2,4 +2,4 @@
 sit-onyx: patch
 ---
 
-feat(OnyxFAB): implemented new colors
+feat(OnyxFAB): use primary button color
