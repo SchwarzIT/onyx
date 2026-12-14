@@ -184,7 +184,6 @@ useAutofocus(input, props);
         height: var(--onyx-checkbox-input-size);
         width: var(--onyx-checkbox-input-size);
         margin: var(--onyx-checkbox-input-padding);
-        border-radius: var(--onyx-radius-xs);
       }
 
       &__label-skeleton {
