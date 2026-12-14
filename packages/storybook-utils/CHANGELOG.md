@@ -1,5 +1,11 @@
 # @sit-onyx/storybook-utils
 
+## 1.1.5
+
+### Patch Changes
+
+- 687b12e: bump `engines.node` definition from `>=20` to `>=22` since Node version 20 is end of life
+
 ## 1.1.4
 
 ### Patch Changes

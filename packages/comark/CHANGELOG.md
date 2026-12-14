@@ -1,5 +1,19 @@
 # @sit-onyx/comark
 
+## 0.4.0
+
+### Minor Changes
+
+- 5c60539: - docs: Fix misnamed component in README.md
+  - fix: Fix shiki dark-mode not working in some cases
+  - feat: Set-up and exposed `shikiPlugin`
+  - feat: `createSerializedMarkdownParser`, `createMarkdownParser` and `parseMarkdown` are pre-configured and exposed
+
+### Patch Changes
+
+- b6e4c52: support comark 0.10
+- 687b12e: bump `engines.node` definition from `>=20` to `>=22` since Node version 20 is end of life
+
 ## 0.3.0
 
 ### Minor Changes
