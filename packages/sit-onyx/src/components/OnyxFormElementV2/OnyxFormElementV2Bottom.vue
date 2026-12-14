@@ -85,7 +85,7 @@ const messages = computed(() =>
     --onyx-form-element-v2-bottom-height: 1lh;
 
     &__bottom {
-      color: var(--onyx-color-text-icons-neutral-soft);
+      color: var(--onyx-color-text-icons-neutral-medium);
       height: var(--onyx-form-element-v2-bottom-height);
       display: flex;
       align-items: center;

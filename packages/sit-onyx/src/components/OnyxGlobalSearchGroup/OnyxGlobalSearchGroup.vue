@@ -99,7 +99,7 @@ const skeletonCount = computed(() => {
     }
 
     &__headline {
-      color: var(--onyx-color-text-icons-neutral-soft);
+      color: var(--onyx-color-text-icons-neutral-medium);
     }
 
     &__content--row {

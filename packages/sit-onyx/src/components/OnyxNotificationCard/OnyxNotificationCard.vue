@@ -178,7 +178,7 @@ const { timeAgo } = useRelativeTimeFormat({
       justify-content: space-between;
       gap: var(--onyx-density-md);
       flex-wrap: wrap;
-      color: var(--onyx-color-text-icons-neutral-soft);
+      color: var(--onyx-color-text-icons-neutral-medium);
     }
     &:has(.onyx-notification-card-skeleton) {
       border: var(--onyx-1px-in-rem) solid var(--onyx-color-component-border-neutral);

@@ -66,7 +66,7 @@ defineExpose({
     max-width: 100%;
 
     &__label {
-      color: var(--onyx-color-text-icons-neutral-soft);
+      color: var(--onyx-color-text-icons-neutral-medium);
     }
 
     &__time {
