@@ -74,6 +74,7 @@ const classes = computed(() => [
     }
 
     &--active {
+      font-weight: var(--onyx-font-weight-semibold);
       background-color: var(--onyx-color-base-primary-100);
 
       &:hover {

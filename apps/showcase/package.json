@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "@nuxt/content": "^3.17.0",
-    "@nuxtjs/mdc": "~0.23.4",
+    "@nuxtjs/mdc": "~0.23.5",
     "@sit-onyx/assets": "workspace:^",
     "@sit-onyx/chartjs-plugin": "workspace:^",
     "@sit-onyx/comark": "workspace:^",
@@ -37,15 +37,15 @@
     "@vueuse/router": "^15.1.0",
     "browserslist": "^4.29.6",
     "chart.js": "catalog:",
-    "comark": "^0.10.0",
+    "comark": "^0.10.1",
     "nuxt": "catalog:",
-    "nuxt-auth-utils": "~0.6.2",
+    "nuxt-auth-utils": "~0.6.4",
     "nuxt-llms": "^0.3.2",
     "sit-onyx": "workspace:^",
     "vue": "catalog:",
     "vue-chartjs": "^5.3.7",
-    "vue-i18n": "^11.4.26",
-    "vue-router": "^5.6.1"
+    "vue-i18n": "^11.4.29",
+    "vue-router": "^5.7.1"
   },
   "devDependencies": {
     "@nuxt/test-utils": "catalog:",

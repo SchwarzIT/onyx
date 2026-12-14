@@ -299,7 +299,7 @@ const headlineId = computed(() => (slots.headline ? _headlineId : undefined));
         > td {
           font-family: var(--onyx-font-family-data);
           font-size: var(--onyx-font-size-md);
-          font-weight: var(--onyx-font-weight-400);
+          font-weight: var(--onyx-font-weight-regular);
           line-height: var(--onyx-font-line-height-md);
 
           // needed to correctly show row hover effect when table is nested in other components (e.g. OnyxCard)
