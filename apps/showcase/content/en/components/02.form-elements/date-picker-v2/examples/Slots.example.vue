@@ -4,7 +4,7 @@ import {
   OnyxIcon,
   OnyxSelect,
   OnyxUnstableDatePickerV2,
-  OnyxUnstableFormElementAction,
+  OnyxFormElementAction,
   type SelectOption,
 } from "sit-onyx";
 import { ref } from "vue";
@@ -26,7 +26,7 @@ const handleActionClick = () => {
 <template>
   <OnyxUnstableDatePickerV2 v-model="date" label="Date">
     <template #leading>
-      <OnyxUnstableFormElementAction
+      <OnyxFormElementAction
         label="Example action"
         :icon="iconPlaceholder"
         size="lg"
