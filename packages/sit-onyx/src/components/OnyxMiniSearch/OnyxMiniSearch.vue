@@ -132,7 +132,7 @@ defineExpose({
     &__icon {
       display: grid;
       align-self: center;
-      color: var(--onyx-color-text-icons-neutral-medium);
+      color: var(--onyx-color-text-icons-neutral-soft);
       --icon-size: var(--onyx-mini-search-icon-size);
     }
 

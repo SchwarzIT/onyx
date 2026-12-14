@@ -2,4 +2,4 @@
 "sit-onyx": patch
 ---
 
-feat(OnyxSearch, OnyxPagination): updated text colors from `--onyx-color-text-icons-neutral-soft` to `-onyx-color-text-icons-neutral-medium` for better readability
+feat: updated text colors in several components from `--onyx-color-text-icons-neutral-soft` to `-onyx-color-text-icons-neutral-medium` for better readability

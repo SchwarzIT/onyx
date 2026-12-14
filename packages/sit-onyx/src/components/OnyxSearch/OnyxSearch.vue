@@ -226,7 +226,7 @@ _unstableUseShortcut({
       .onyx-key {
         min-width: 1.25rem;
         height: 1.25rem;
-        color: var(--onyx-color-text-icons-neutral-medium);
+        color: var(--onyx-color-text-icons-neutral-soft);
         font-size: var(--onyx-font-size-sm);
       }
     }
