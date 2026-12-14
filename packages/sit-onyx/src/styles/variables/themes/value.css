@@ -1,7 +1,7 @@
 /**
  * Do not edit directly.
  * This file contains the specific variables for the "value" theme.
- * Imported from Figma API on Tue, 01 Dec 2026 07:44:30 GMT
+ * Imported from Figma API on Mon, 14 Dec 2026 14:46:40 GMT
  */
 :where(:root),
 .onyx-theme-default {
@@ -227,42 +227,6 @@
   --onyx-color-prezero-teal-1000: #233a2c;
   --onyx-color-prezero-teal-1100: #14241b;
   --onyx-color-prezero-teal-1200: #07100a;
-  --onyx-color-produktion-blue-100: #dfecfa;
-  --onyx-color-produktion-blue-200: #d6e0ee;
-  --onyx-color-produktion-blue-300: #c2cedf;
-  --onyx-color-produktion-blue-400: #a7b7cb;
-  --onyx-color-produktion-blue-500: #96a7bd;
-  --onyx-color-produktion-blue-600: #7f90a8;
-  --onyx-color-produktion-blue-700: #647895;
-  --onyx-color-produktion-blue-800: #486083;
-  --onyx-color-produktion-blue-900: #244c76;
-  --onyx-color-produktion-blue-1000: #003769;
-  --onyx-color-produktion-blue-1100: #072a4e;
-  --onyx-color-produktion-blue-1200: #0d1d32;
-  --onyx-color-produktion-coral-100: #fff3f7;
-  --onyx-color-produktion-coral-200: #ffe2eb;
-  --onyx-color-produktion-coral-300: #ffc4d5;
-  --onyx-color-produktion-coral-400: #ff9fb9;
-  --onyx-color-produktion-coral-500: #ff799f;
-  --onyx-color-produktion-coral-600: #ff5385;
-  --onyx-color-produktion-coral-700: #ff2e6b;
-  --onyx-color-produktion-coral-800: #ff0f55;
-  --onyx-color-produktion-coral-900: #d10c46;
-  --onyx-color-produktion-coral-1000: #a30a36;
-  --onyx-color-produktion-coral-1100: #750727;
-  --onyx-color-produktion-coral-1200: #470417;
-  --onyx-color-produktion-himbeerrot-100: #fdf2f5;
-  --onyx-color-produktion-himbeerrot-200: #fbe0e8;
-  --onyx-color-produktion-himbeerrot-300: #f6bdce;
-  --onyx-color-produktion-himbeerrot-400: #ef94ae;
-  --onyx-color-produktion-himbeerrot-500: #e96b8e;
-  --onyx-color-produktion-himbeerrot-600: #e2426e;
-  --onyx-color-produktion-himbeerrot-700: #da214e;
-  --onyx-color-produktion-himbeerrot-800: #d2003c;
-  --onyx-color-produktion-himbeerrot-900: #ac0031;
-  --onyx-color-produktion-himbeerrot-1000: #860026;
-  --onyx-color-produktion-himbeerrot-1100: #61001c;
-  --onyx-color-produktion-himbeerrot-1200: #3b0011;
   --onyx-color-quantitatives-100: #005795;
   --onyx-color-quantitatives-150: #004475;
   --onyx-color-quantitatives-200: #ff8a25;
