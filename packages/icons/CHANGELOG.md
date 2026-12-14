@@ -1,5 +1,20 @@
 # @sit-onyx/icons
 
+## 1.14.0
+
+### Minor Changes
+
+- 3403cd0: feat: update icons
+
+  #### New
+  - container-applications
+  - directory-roles
+  - file-server
+
+### Patch Changes
+
+- 687b12e: bump `engines.node` definition from `>=20` to `>=22` since Node version 20 is end of life
+
 ## 1.13.0
 
 ### Minor Changes
