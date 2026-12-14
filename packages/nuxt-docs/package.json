@@ -37,6 +37,7 @@
     "@nuxt/content": "^3.17.0",
     "@nuxt/test-utils": "catalog:",
     "@nuxtjs/color-mode": "^4.2.0",
+    "@nuxtjs/mdc": "~0.23.5",
     "@playwright/experimental-ct-vue": "catalog:",
     "@playwright/test": "catalog:",
     "@sit-onyx/icons": "workspace:^",

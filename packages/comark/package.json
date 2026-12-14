@@ -34,7 +34,7 @@
   },
   "dependencies": {
     "@comark/plugin-shiki": "^0.10.0",
-    "@comark/vue": "^0.10.0",
+    "@comark/vue": "^0.10.1",
     "@shikijs/langs": "^4.6.0",
     "@shikijs/themes": "^4.4.3",
     "shiki": "^4.6.0"
