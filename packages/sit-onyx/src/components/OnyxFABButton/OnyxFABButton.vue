@@ -38,8 +38,8 @@ const skeleton = useSkeletonContext(props);
 .onyx-fab-button,
 .onyx-fab-button-skeleton {
   @include layers.component() {
-    --onyx-fab-button-background: var(--onyx-color-base-neutral-800);
-    --onyx-fab-button-background-hover: var(--onyx-color-base-neutral-500);
+    --onyx-fab-button-background: var(--onyx-color-component-cta-default);
+    --onyx-fab-button-background-hover: var(--onyx-color-component-cta-default-hover);
     --onyx-fab-button-padding: var(--onyx-density-md);
     --onyx-fab-button-gap: var(--onyx-density-xs);
     box-shadow: var(--onyx-shadow-soft-bottom);
@@ -60,7 +60,7 @@ const skeleton = useSkeletonContext(props);
     background: var(--onyx-fab-button-background);
     border: none;
     cursor: pointer;
-    color: var(--onyx-color-text-icons-neutral-inverted);
+    color: var(--onyx-color-text-icons-neutral-button);
 
     display: inline-flex;
     justify-content: center;
