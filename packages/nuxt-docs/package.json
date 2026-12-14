@@ -43,7 +43,7 @@
     "@sit-onyx/icons": "workspace:^",
     "@sit-onyx/nuxt": "workspace:^",
     "@sit-onyx/shared": "workspace:^",
-    "comark": "^0.10.0",
+    "comark": "^0.10.1",
     "nuxt": "catalog:",
     "sass-embedded": "catalog:",
     "sit-onyx": "workspace:^",

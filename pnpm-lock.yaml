@@ -289,7 +289,7 @@ importers:
         version: 5.1.2(@vitejs/devtools@0.8.3)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.2)(vitest@5.1.2)
       '@vitest/eslint-plugin':
         specifier: ^1.6.28
-        version: 1.6.28(@typescript-eslint/eslint-plugin@8.75.0(@typescript-eslint/parser@8.75.0(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@vitest/coverage-v8@5.1.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.1.2)
+        version: 1.6.28(@typescript-eslint/eslint-plugin@8.75.0(@typescript-eslint/parser@8.75.0(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@vitejs/devtools@0.8.3)(@vitest/coverage-v8@5.1.2)(crossws@0.4.17(srvx@1.0.8))(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(srvx@1.0.8)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.2)(vitest@5.1.2)
       '@vue/eslint-config-prettier':
         specifier: ^10.2.0
         version: 10.2.0(@types/eslint@9.6.1)(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(prettier@3.10.2)
@@ -594,8 +594,8 @@ importers:
   packages/comark:
     dependencies:
       '@comark/plugin-shiki':
-        specifier: ^0.10.0
-        version: 0.10.0
+        specifier: ^0.10.1
+        version: 0.10.1
       '@comark/vue':
         specifier: ^0.10.1
         version: 0.10.1(@nuxt/kit@4.7.1(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.2)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.159.0)(rolldown@1.3.4)(unplugin@3.7.0(@vitejs/devtools@0.8.3)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.70.2)(srvx@1.0.8)(vite@8.4.2)))(@nuxt/schema@4.7.1)(vue@3.5.47(typescript@6.0.3))
@@ -628,7 +628,7 @@ importers:
         specifier: 3.5.47
         version: 3.5.47
       comark:
-        specifier: ^0.10.0
+        specifier: ^0.10.1
         version: 0.10.1
       sit-onyx:
         specifier: workspace:^
@@ -1008,7 +1008,7 @@ importers:
         specifier: workspace:^
         version: link:../shared
       comark:
-        specifier: ^0.10.0
+        specifier: ^0.10.1
         version: 0.10.1
       nuxt:
         specifier: 4.7.1
@@ -1641,8 +1641,8 @@ packages:
     resolution: {integrity: sha512-RikRlLV2j5QR6Jj5NrJn/CxqZzuWgfya/OuDLng7ZG/ZYQ73drvDGjE0ad8oNk/02/E3W8kQv0hL5LjIK2H0/g==}
     engines: {node: '>=18'}
 
-  '@comark/plugin-shiki@0.10.0':
-    resolution: {integrity: sha512-bq0HLZDkDKKex3zfq8srTCWOVzDA3IPWghBVAuFBPCNq77uKUggwLY8MkZyMPBGiYh26w6hzdBn2Vc6iBxPHIg==}
+  '@comark/plugin-shiki@0.10.1':
+    resolution: {integrity: sha512-XKwOvCTGnxHVjDYC5o+9Ha9/hBJ7RgwoyySJSk9eEekVs9E2hlvINESSBr8/aEgxNn0owWhFnvWFVR2CfGLRLw==}
 
   '@comark/vue@0.10.1':
     resolution: {integrity: sha512-ttvKo8Jr5GkrwhlRuMUTu1BBr9ze2RbnNB/elkN3FWf+4rBPtEwMMX9eRdqbN4WgoPUSyJBOpxSZV/M/+u2TvA==}
@@ -5615,9 +5615,6 @@ packages:
 
   colorjs.io@0.7.1:
     resolution: {integrity: sha512-LY7OHnJZxHwT5UlzNa9bbhHHDbzB6yE5+3MIPwJEQKRvSCt/T4G7epsj+9j2BExUIIfXFIJGsIXUKdfrK9Q5tA==}
-
-  comark@0.10.0:
-    resolution: {integrity: sha512-VFA/gKrkBQRDO2cuG4z5a7VtT5Mqi2pHQgXBSGxMYOLOdvbfD6Iitl8St6RfC/rwyXTxfWA/fk6gHlVq2PsQYQ==}
 
   comark@0.10.1:
     resolution: {integrity: sha512-ucT8aeGi4E/NmxOw1BRQIoTCO3WocOT2PHg13/uiIrr8kU7sDyd1OroAs5dYWA8acDj3kbk0qNlSBEA3Guaz7Q==}
@@ -10361,9 +10358,9 @@ snapshots:
 
   '@colordx/core@7.5.0': {}
 
-  '@comark/plugin-shiki@0.10.0':
+  '@comark/plugin-shiki@0.10.1':
     dependencies:
-      comark: 0.10.0
+      comark: 0.10.1
       shiki: 4.6.1
 
   '@comark/vue@0.10.1(@nuxt/kit@4.7.1(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.2)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.159.0)(rolldown@1.3.4)(unplugin@3.7.0(@vitejs/devtools@0.8.3)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.70.2)(srvx@1.0.8)(vite@8.4.2)))(@nuxt/schema@4.7.1)(vue@3.5.47(typescript@6.0.3))':
@@ -16363,7 +16360,7 @@ snapshots:
       - srvx
       - vite
 
-  '@vitest/eslint-plugin@1.6.28(@typescript-eslint/eslint-plugin@8.75.0(@typescript-eslint/parser@8.75.0(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@vitest/coverage-v8@5.1.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.1.2)':
+  '@vitest/eslint-plugin@1.6.28(@typescript-eslint/eslint-plugin@8.75.0(@typescript-eslint/parser@8.75.0(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@vitejs/devtools@0.8.3)(@vitest/coverage-v8@5.1.2)(crossws@0.4.17(srvx@1.0.8))(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(srvx@1.0.8)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.2)(vitest@5.1.2)':
     dependencies:
       '@typescript-eslint/scope-manager': 8.75.0
       '@typescript-eslint/utils': 8.75.0(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
@@ -16374,8 +16371,12 @@ snapshots:
       vitest: 5.1.2(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(@vitejs/devtools@0.8.3)(@vitest/coverage-v8@5.1.2)(crossws@0.4.17(srvx@1.0.8))(jsdom@31.2.0)(srvx@1.0.8)(vite@8.4.2)
     transitivePeerDependencies:
       - '@typescript/native'
+      - '@vitejs/devtools'
       - '@vitest/coverage-v8'
+      - crossws
+      - srvx
       - supports-color
+      - vite
 
   '@vitest/expect@3.2.4':
     dependencies:
@@ -17187,14 +17188,6 @@ snapshots:
   colord@2.14.1: {}
 
   colorjs.io@0.7.1: {}
-
-  comark@0.10.0:
-    dependencies:
-      character-entities: 2.0.2
-      character-entities-legacy: 3.0.0
-      js-yaml: 5.6.0
-      linkify-it: 6.1.0
-      markdown-exit: 2.1.3
 
   comark@0.10.1:
     dependencies:
