@@ -1,10 +1,11 @@
 import {
   computed,
+  h,
   inject,
   onBeforeUnmount,
   provide,
   reactive,
-  toValue,
+  toRef,
   watchEffect,
   type Component,
   type InjectionKey,
@@ -34,14 +35,28 @@ export type PortalOutletOptions = {
  * Exposes a component to render the active content.
  * Depends on `usePortal` to provide content to render.
  */
-export const usePortalOutlet = ({ activeKey }: PortalOutletOptions) => {
+export const usePortalOutlet = ({ activeKey: _activeKey }: PortalOutletOptions) => {
   const renderMap: RenderMap = reactive(new Map());
-  const currentlyActive = computed(() => renderMap.get(toValue(activeKey))?.value);
+  const activeKey = toRef(_activeKey);
+  const currentlyActive = computed(() => renderMap.get(activeKey.value)?.value);
 
   const PortalOutlet: Component = {
     name: "PortalOutlet",
     setup() {
-      return () => currentlyActive.value?.();
+      return () => {
+        if (!currentlyActive.value) {
+          userConsole?.error(
+            "Error: No matching tab content for activeKey value",
+            activeKey,
+            "exists!",
+          );
+          return h(
+            "span",
+            `Error: No matching tab content for activeKey value "${activeKey.value.toString()}" exists!`,
+          );
+        }
+        return h(currentlyActive.value);
+      };
     },
   };
 

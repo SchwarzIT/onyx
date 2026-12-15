@@ -105,7 +105,9 @@ describe("usePortal", () => {
     await nextTick();
 
     // ASSERT
-    expect(outlet.text()).toBe("");
+    expect(outlet.text()).toBe(
+      'Error: No matching tab content for activeKey value "unknown" exists!',
+    );
   });
 
   test("should remove portal content when portal component is unmounted", async () => {
@@ -146,6 +148,8 @@ describe("usePortal", () => {
     await nextTick();
 
     // ASSERT
-    expect(outlet.text()).toBe("");
+    expect(outlet.text()).toBe(
+      'Error: No matching tab content for activeKey value "tab-2" exists!',
+    );
   });
 });
