@@ -24,6 +24,7 @@ const getNestedTabLabels = (wrapper: VueWrapper) => {
 };
 
 describe("OnyxTabs", () => {
+  // Checks against regression of https://github.com/SchwarzIT/onyx/issues/6628
   test("should render the correct nested content when switching the parent tab", async () => {
     // ARRANGE
     const wrapper = mount(NestedTabs);
