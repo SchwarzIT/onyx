@@ -54,7 +54,7 @@
     "nuxt": "catalog:",
     "oxfmt": "~0.82.0",
     "publint": "^0.3.25",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "simple-git-hooks": "^2.14.0",
     "storybook": "^10.6.10",
     "stylelint": "^18.2.0",
