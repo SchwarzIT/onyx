@@ -1,5 +1,6 @@
 import {
   computed,
+  h,
   inject,
   onBeforeUnmount,
   provide,
@@ -41,7 +42,7 @@ export const usePortalOutlet = ({ activeKey }: PortalOutletOptions) => {
   const PortalOutlet: Component = {
     name: "PortalOutlet",
     setup() {
-      return () => currentlyActive.value?.();
+      return () => h(currentlyActive.value || "");
     },
   };
 
