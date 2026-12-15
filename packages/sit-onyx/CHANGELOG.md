@@ -1,5 +1,11 @@
 # sit-onyx
 
+## 1.23.1
+
+### Patch Changes
+
+- 14aa2b6: fix(OnyxTabs): Nested OnyxTab content not correctly updated in some cases
+
 ## 1.23.0
 
 ### Minor Changes
