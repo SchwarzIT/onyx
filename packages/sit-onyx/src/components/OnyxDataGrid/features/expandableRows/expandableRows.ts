@@ -1,5 +1,5 @@
 import { iconChevronDown, iconChevronUp } from "@sit-onyx/icons";
-import { h, toRef } from "vue";
+import { computed, h, toRef, toValue } from "vue";
 import OnyxSystemButton from "../../../OnyxSystemButton/OnyxSystemButton.vue";
 import {
   DataGridRowOptionsSymbol,
@@ -20,6 +20,26 @@ export const useExpandableRows = <TEntry extends DataGridEntry>(
   options: UseExpandableRowsOptions<TEntry>,
 ) =>
   createFeature((ctx) => {
+    /**
+     * Whether the feature is enabled in general.
+     */
+    const isFeatureEnabled = computed(() => {
+      if (typeof options.enabled == "function") return true;
+      return toValue(options.enabled) ?? true;
+    });
+
+    /**
+     * Whether a specific cell is enabled.
+     */
+    const isCellEnabled = computed(() => {
+      return (row: TEntry, column: keyof TEntry) => {
+        if (typeof options.enabled === "function") {
+          return options.enabled(row, column) ?? isFeatureEnabled.value;
+        }
+        return isFeatureEnabled.value;
+      };
+    });
+
     const expandedRows = toRef(options?.expandedState ?? new Set<PropertyKey>());
 
     const toggleExpanded = (rowId: TEntry["id"]) => {
@@ -47,6 +67,8 @@ export const useExpandableRows = <TEntry extends DataGridEntry>(
       mutation: {
         order: Number.MIN_SAFE_INTEGER,
         func: (rows) => {
+          if (!isFeatureEnabled.value) return rows;
+
           return rows.flatMap((row) => {
             const isExpanded = expandedRows.value.has(row.id);
             if (!isExpanded) return row;
@@ -81,7 +103,9 @@ export const useExpandableRows = <TEntry extends DataGridEntry>(
             tdAttributes: {
               class: "onyx-data-grid-expand-cell",
             },
-            component: ({ row }) => {
+            component: ({ row, column }) => {
+              if (isCellEnabled.value(row, column)) return null;
+
               const isExpanded = expandedRows.value.has(row.id);
 
               return h(OnyxSystemButton, {

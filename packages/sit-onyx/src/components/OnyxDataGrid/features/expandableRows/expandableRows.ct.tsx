@@ -80,3 +80,50 @@ test("should not render header actions from other features", async ({ mount }) =
     "should show header actions for regular columns",
   ).toBeVisible();
 });
+
+test("should not render button if feature is disabled", async ({ mount }) => {
+  // ARRANGE
+  const component = await mount(
+    <TestCase
+      columns={[
+        { key: "a", label: "A" },
+        { key: "b", label: "B" },
+        { key: "c", label: "C" },
+      ]}
+      data={[
+        { id: 1, a: "A1", b: "B1", c: "C1" },
+        { id: 2, a: "A2", b: "B2", c: "C2" },
+        { id: 3, a: "A3", b: "B3", c: "C3" },
+      ]}
+    />,
+  );
+
+  const expectRowIsEnabled = (rowIndex: number) => {
+    return expect(component.getByRole("row").nth(rowIndex)).toBeVisible();
+  };
+
+  const expectRowIsDisabled = (rowIndex: number) => {
+    return expect(component.getByRole("row").nth(rowIndex)).toBeHidden();
+  };
+
+  // ASSERT
+  await expectRowIsEnabled(1);
+  await expectRowIsEnabled(2);
+  await expectRowIsEnabled(3);
+
+  // ACT
+  await component.update({ props: { enabled: false } });
+
+  // ASSERT
+  await expectRowIsDisabled(1);
+  await expectRowIsDisabled(2);
+  await expectRowIsDisabled(3);
+
+  // ACT
+  await component.update({ props: { enabled: true, disabledRows: [1] } });
+
+  // ASSERT
+  await expectRowIsDisabled(1);
+  await expectRowIsEnabled(2);
+  await expectRowIsEnabled(3);
+});
