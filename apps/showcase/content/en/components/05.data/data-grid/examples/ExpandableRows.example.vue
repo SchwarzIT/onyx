@@ -30,6 +30,8 @@ const withExpandableRows = DataGridFeatures.useExpandableRows<Entry>({
       { headline: `Slot content for "${row.name}"` },
       () => "Place any components here that fit your needs.",
     ),
+  // if needed, you can disable specific rows, columns or cells here:
+  // enabled: (row, column) => {},
 });
 
 const features = [withExpandableRows];

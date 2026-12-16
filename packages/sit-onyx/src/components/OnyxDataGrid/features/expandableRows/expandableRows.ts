@@ -49,7 +49,7 @@ export const useExpandableRows = <TEntry extends DataGridEntry>(
 
     return {
       name: EXPANDABLE_ROWS_FEATURE_NAME,
-      watch: [expandedRows],
+      watch: [expandedRows, isCellEnabled],
       modifyColumns: {
         order: Number.MAX_SAFE_INTEGER,
         func: (columns) => {
@@ -104,7 +104,7 @@ export const useExpandableRows = <TEntry extends DataGridEntry>(
               class: "onyx-data-grid-expand-cell",
             },
             component: ({ row, column }) => {
-              if (isCellEnabled.value(row, column)) return null;
+              if (!isCellEnabled.value(row, column)) return null;
 
               const isExpanded = expandedRows.value.has(row.id);
 
