@@ -14306,8 +14306,8 @@ snapshots:
     dependencies:
       '@intlify/core': 11.4.29
       '@intlify/h3': 1.0.0
-      '@intlify/message-compiler': 11.4.29
-      '@intlify/shared': 11.4.29
+      '@intlify/message-compiler': 11.5.0
+      '@intlify/shared': 11.5.0
       '@intlify/unplugin-vue-i18n': 11.2.9(@vitejs/devtools@0.8.3)(crossws@0.4.17(srvx@1.0.8))(rollup@4.70.2)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.4.2)(vue-i18n@11.5.0(vue@3.5.47(typescript@6.0.3)))(vue@3.5.47(typescript@6.0.3))
       '@intlify/utils': 0.14.1
       '@miyaneee/rollup-plugin-json5': 1.2.0(rollup@4.70.2)
