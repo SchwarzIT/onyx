@@ -28,8 +28,6 @@ const {
     list-style: none;
 
     .onyx-fab-button {
-      --onyx-fab-button-background: var(--onyx-color-component-cta-default);
-      --onyx-fab-button-background-hover: var(--onyx-color-component-cta-default-hover);
       --onyx-fab-button-padding: var(--onyx-density-xs);
       --onyx-fab-button-gap: var(--onyx-density-2xs);
     }
