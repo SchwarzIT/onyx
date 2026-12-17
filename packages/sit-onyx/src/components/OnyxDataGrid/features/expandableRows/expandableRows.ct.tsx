@@ -35,7 +35,9 @@ test("should expand rows", async ({ mount, makeAxeBuilder }) => {
 
   // ACT
   const firstRow = component.getByRole("row").nth(1);
-  const toggleButton = firstRow.getByRole("button", { name: "Click to toggle content" });
+  const toggleButton = firstRow.getByRole("button", {
+    name: "Click to toggle content",
+  });
   await toggleButton.click();
 
   // ASSERT
@@ -79,4 +81,59 @@ test("should not render header actions from other features", async ({ mount }) =
     component.getByRole("columnheader").nth(1).getByRole("button"),
     "should show header actions for regular columns",
   ).toBeVisible();
+});
+
+test("should not render button if feature is disabled", async ({ mount }) => {
+  // ARRANGE
+  const component = await mount(TestCase, {
+    props: {
+      columns: [
+        { key: "a", label: "A" },
+        { key: "b", label: "B" },
+        { key: "c", label: "C" },
+      ],
+      data: [
+        { id: 1, a: "A1", b: "B1", c: "C1" },
+        { id: 2, a: "A2", b: "B2", c: "C2" },
+        { id: 3, a: "A3", b: "B3", c: "C3" },
+      ],
+    },
+  });
+
+  const expectRowIsExpandable = (rowIndex: number) => {
+    return expect(
+      component.getByRole("row").nth(rowIndex).getByRole("button", {
+        name: "Click to toggle content",
+      }),
+    ).toBeVisible();
+  };
+
+  const expectRowIsNotExpandable = (rowIndex: number) => {
+    return expect(
+      component.getByRole("row").nth(rowIndex).getByRole("button", {
+        name: "Click to toggle content",
+      }),
+    ).toBeHidden();
+  };
+
+  // ASSERT
+  await expectRowIsExpandable(1);
+  await expectRowIsExpandable(2);
+  await expectRowIsExpandable(3);
+
+  // ACT
+  await component.update({ props: { enabled: false } });
+
+  // ASSERT
+  await expectRowIsNotExpandable(1);
+  await expectRowIsNotExpandable(2);
+  await expectRowIsNotExpandable(3);
+
+  // ACT
+  await component.update({ props: { enabled: true, disabledRows: [1] } });
+
+  // ASSERT
+  await expectRowIsNotExpandable(1);
+  await expectRowIsExpandable(2);
+  await expectRowIsExpandable(3);
 });
