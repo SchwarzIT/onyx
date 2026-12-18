@@ -59,7 +59,7 @@
     "storybook": "^10.6.10",
     "stylelint": "^18.2.0",
     "stylelint-no-unsupported-browser-features": "^8.1.2",
-    "turbo": "^2.11.14",
+    "turbo": "^2.11.15",
     "typescript": "catalog:",
     "typescript-eslint": "^8.76.0",
     "vitest": "^5.1.2",
