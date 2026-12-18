@@ -10,6 +10,8 @@ import type {
 } from "../types.js";
 import { findIterationByDate } from "./github.js";
 
+const cache = new Map<string, unknown>();
+
 /**
  * Creates a new client that can be used to collect metrics from a GitHub project / interact with
  * the GitHub GraphQL API.
@@ -21,9 +23,15 @@ export function createClient(options: CreateClientOptions) {
   async function runQuery<T>(runOptions: RunQueryOptions) {
     const fetch = options.fetch ?? global.fetch;
 
+    const body = JSON.stringify({ query: runOptions.query, variables: runOptions.variables });
+
+    if (cache.has(body)) {
+      return cache.get(body) as T;
+    }
+
     const response = await fetch("https://api.github.com/graphql", {
       method: "POST",
-      body: JSON.stringify({ query: runOptions.query, variables: runOptions.variables }),
+      body,
       headers: {
         "Content-Type": "application/json",
         Authorization: `Bearer ${options.authToken}`,
@@ -34,13 +42,15 @@ export function createClient(options: CreateClientOptions) {
       throw new Error(`Error fetching data from GitHub: ${await response.text()}`);
     }
 
-    const body = (await response.json()) as { data: T; errors?: unknown[] };
+    const json = (await response.json()) as { data: T; errors?: unknown[] };
 
-    if (body.errors?.length) {
-      throw new Error(`GraphQL query failed: ${JSON.stringify(body.errors, null, 2)}`);
+    if (json.errors?.length) {
+      throw new Error(`GraphQL query failed: ${JSON.stringify(json.errors, null, 2)}`);
     }
 
-    return body.data;
+    cache.set(body, json.data);
+
+    return json.data;
   }
 
   /**
