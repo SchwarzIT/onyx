@@ -523,6 +523,17 @@ const toggleIconProps = computed<OnyxFormElementActionProps>(() => ({
 }));
 
 defineExpose({ input: inputRef });
+
+const flyout = useTemplateRef("flyout");
+
+watch(open, (isOpen) => {
+  if (!isOpen) return;
+  requestAnimationFrame(() => {
+    const selected = flyout.value?.querySelector<HTMLElement>('[aria-selected="true"]');
+    if (!selected) return;
+    selected.scrollIntoView({ block: "center" });
+  });
+});
 </script>
 
 <template>
@@ -620,7 +631,7 @@ defineExpose({ input: inputRef });
     </template>
 
     <template #popover>
-      <div v-scroll-end class="onyx-select__flyout" tabindex="-1">
+      <div ref="flyout" v-scroll-end class="onyx-select__flyout" tabindex="-1">
         <!-- model-value is set here, as it is written by the onAutocomplete callback -->
         <OnyxMiniSearch
           v-if="props.withSearch"
