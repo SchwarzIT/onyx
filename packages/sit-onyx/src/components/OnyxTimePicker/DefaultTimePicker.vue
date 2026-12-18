@@ -171,3 +171,20 @@ defineExpose({ input });
     </template>
   </OnyxFormElementV2>
 </template>
+
+<style lang="scss">
+@use "../../styles/mixins/layers.scss";
+
+.onyx-time-picker {
+  @include layers.component() {
+    // Firefox does not expose a pseudo-element to hide or style the native time icon yet, so this workaround is currently required.
+    //TODO: check if this is still necessary
+    input[type="time"] {
+      @supports (-moz-appearance: none) {
+        clip-path: inset(0 30px 0 0);
+        margin-right: -30px;
+      }
+    }
+  }
+}
+</style>
