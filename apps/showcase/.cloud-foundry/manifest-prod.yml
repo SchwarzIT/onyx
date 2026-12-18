@@ -9,3 +9,8 @@ applications:
     command: node dist/server/index.mjs
     routes:
       - route: onyx.schwarz
+    env:
+      NUXT_APP_SECRET: ((NUXT_APP_SECRET))
+      NUXT_OAUTH_OIDC_CLIENT_ID: ((NUXT_OAUTH_OIDC_CLIENT_ID))
+      NUXT_OAUTH_OIDC_CLIENT_SECRET: ((NUXT_OAUTH_OIDC_CLIENT_SECRET))
+      NUXT_OAUTH_OIDC_OPENID_CONFIG: ((NUXT_OAUTH_OIDC_OPENID_CONFIG))
