@@ -138,6 +138,12 @@ export { default as OnyxListItem } from "./components/OnyxListItem/OnyxListItem.
 export { default as OnyxLoadingIndicator } from "./components/OnyxLoadingIndicator/OnyxLoadingIndicator.vue";
 export * from "./components/OnyxLoadingIndicator/types.js";
 
+export { default as OnyxMap } from "./components/OnyxMap/OnyxMap.vue";
+export * from "./components/OnyxMap/types.js";
+
+export { default as OnyxMapCountry } from "./components/OnyxMapCountry/OnyxMapCountry.vue";
+export * from "./components/OnyxMapCountry/types.js";
+
 export { default as OnyxMiniSearch } from "./components/OnyxMiniSearch/OnyxMiniSearch.vue";
 export * from "./components/OnyxMiniSearch/types.js";
 

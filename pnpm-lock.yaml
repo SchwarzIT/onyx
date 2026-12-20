@@ -828,6 +828,8 @@ importers:
         specifier: ^4.1.1
         version: 4.1.1(@vitejs/devtools@0.8.3)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.3)
 
+  packages/map-data: {}
+
   packages/mdc:
     dependencies:
       vue:

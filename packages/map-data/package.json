@@ -1,0 +1,29 @@
+{
+  "name": "@sit-onyx/map-data",
+  "version": "0.0.0",
+  "description": "Country outline data (SVG paths) for the OnyxMap component of the onyx design system",
+  "homepage": "https://onyx.schwarz",
+  "bugs": {
+    "url": "https://github.com/SchwarzIT/onyx/issues"
+  },
+  "license": "Apache-2.0",
+  "author": "Schwarz Digits IT KG",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SchwarzIT/onyx.git",
+    "directory": "packages/map-data"
+  },
+  "files": [
+    "src/"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts"
+    },
+    "./default.json": "./src/default.json",
+    "./lidl.json": "./src/lidl.json",
+    "./single.json": "./src/single.json"
+  }
+}
