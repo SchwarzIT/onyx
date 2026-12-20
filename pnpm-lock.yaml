@@ -482,6 +482,9 @@ importers:
       '@sit-onyx/icons':
         specifier: workspace:^
         version: link:../../packages/icons
+      '@sit-onyx/map-data':
+        specifier: workspace:^
+        version: link:../../packages/map-data
       '@sit-onyx/mdc':
         specifier: workspace:^
         version: link:../../packages/mdc

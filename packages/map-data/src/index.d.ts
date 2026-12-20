@@ -20,9 +20,9 @@ export type MapDataCountry = {
    */
   polylabel: MapDataCoordinates;
   /**
-   * Geometric center of the country.
+   * Geometric center of the country. Not set for `single.json`.
    */
-  centroid: MapDataCoordinates;
+  centroid?: MapDataCoordinates;
   /**
    * View box (`x y width height`) that frames exactly this country. Only set for `single.json`.
    */
