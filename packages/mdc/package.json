@@ -32,7 +32,7 @@
     "test:playwright": "playwright install && playwright test"
   },
   "devDependencies": {
-    "@nuxtjs/mdc": "~0.23.5",
+    "@nuxtjs/mdc": "~0.23.7",
     "@playwright/experimental-ct-vue": "catalog:",
     "@playwright/test": "catalog:",
     "@sit-onyx/playwright-utils": "workspace:^",

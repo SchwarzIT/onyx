@@ -30,11 +30,11 @@
     "build": "vite build --ssr"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2"
+    "@modelcontextprotocol/sdk": "^1.32.3"
   },
   "devDependencies": {
     "@adobe/css-tools": "^5.0.0",
-    "@modelcontextprotocol/inspector": "^2.19.0",
+    "@modelcontextprotocol/inspector": "^2.20.0",
     "@sit-onyx/shared": "workspace:^",
     "@types/mdast": "^4.0.4",
     "@types/node": "catalog:",

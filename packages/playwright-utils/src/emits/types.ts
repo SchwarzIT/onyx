@@ -32,6 +32,4 @@ export type PickEmitsFromProps<T> = {
 /**
  * Unwraps the declared emits from a Vue component.
  */
-export type ComponentEmitProps<C extends Component> = PickEmitsFromProps<
-  ComponentExposed<C>["$props"]
->;
+export type ComponentEmitProps<C extends Component> = PickEmitsFromProps<ComponentExposed<C>>;
