@@ -112,6 +112,12 @@ const COMPONENTS: Components = {
         },
       ),
   },
+  OnyxMapCountry: {
+    render: () =>
+      h(ALL_EXPORTS.OnyxMap, null, {
+        default: () => h(ALL_EXPORTS.OnyxMapCountry, { code: "DE", path: "M0 0h10v10z" }),
+      }),
+  },
   OnyxSelectDialog: {
     props: {
       label: "Select dialog",
