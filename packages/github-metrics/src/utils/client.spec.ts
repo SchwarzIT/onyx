@@ -6,6 +6,7 @@ const mockOptions: CreateClientOptions = {
   organization: "test-org",
   projectId: 1,
   authToken: "test-token",
+  iteration: new Date(2025, 7, 27),
   fields: {
     effort: "test-effort",
     iteration: "test-iteration",
@@ -184,6 +185,27 @@ describe("createClient", () => {
         },
       ]);
     });
+
+    test("should throw descriptive error when projectV2 is null", async () => {
+      // ARRANGE
+      const client = createTestClient();
+
+      client.options.fetch = vi.fn().mockResolvedValue({
+        ok: true,
+        json: vi.fn().mockResolvedValue({
+          data: {
+            organization: {
+              projectV2: null,
+            },
+          },
+        }),
+      });
+
+      // ACT & ASSERT
+      await expect(client.getAllIterations()).rejects.toThrowError(
+        /could not be found or is not accessible/,
+      );
+    });
   });
 
   describe("getAllItems", () => {
@@ -313,6 +335,88 @@ describe("createClient", () => {
         { iteration: "#1", effort: 1.5, type: "Bug", status: "finished" },
         { iteration: "#2", effort: 42 },
       ]);
+    });
+
+    test("should map timestamp and archive fields when present", async () => {
+      // ARRANGE
+      const client = createTestClient();
+
+      const fetchSpy = vi.fn().mockResolvedValue({
+        ok: true,
+        json: vi.fn().mockResolvedValue({
+          data: {
+            organization: {
+              projectV2: {
+                items: {
+                  nodes: [
+                    {
+                      createdAt: "2025-08-01T10:00:00Z",
+                      updatedAt: "2025-08-05T12:00:00Z",
+                      isArchived: true,
+                      content: {
+                        issueType: { name: "Feature" },
+                        closedAt: "2025-08-05T12:00:00Z",
+                        stateReason: "COMPLETED",
+                      },
+                      fieldValues: {
+                        nodes: [
+                          {
+                            title: "#1",
+                            createdAt: "2025-08-02T10:00:00Z",
+                            __typename: "ProjectV2ItemFieldIterationValue",
+                            field: { name: mockOptions.fields.iteration },
+                          },
+                        ],
+                      },
+                    },
+                  ],
+                  pageInfo: { hasNextPage: false },
+                },
+              },
+            },
+          },
+        }),
+      });
+
+      client.options.fetch = fetchSpy;
+
+      // ACT
+      const items = await client.getAllItems();
+
+      // ASSERT
+      expect(items).toStrictEqual([
+        {
+          iteration: "#1",
+          type: "Feature",
+          iterationCreatedAt: "2025-08-02T10:00:00Z",
+          createdAt: "2025-08-01T10:00:00Z",
+          updatedAt: "2025-08-05T12:00:00Z",
+          closedAt: "2025-08-05T12:00:00Z",
+          stateReason: "COMPLETED",
+          isArchived: true,
+        },
+      ]);
+    });
+
+    test("should throw descriptive error when projectV2 is null", async () => {
+      // ARRANGE
+      const client = createTestClient();
+
+      client.options.fetch = vi.fn().mockResolvedValue({
+        ok: true,
+        json: vi.fn().mockResolvedValue({
+          data: {
+            organization: {
+              projectV2: null,
+            },
+          },
+        }),
+      });
+
+      // ACT & ASSERT
+      await expect(client.getAllItems()).rejects.toThrowError(
+        /could not be found or is not accessible/,
+      );
     });
   });
 });

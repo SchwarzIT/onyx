@@ -7,8 +7,9 @@ import type {
   Iteration,
   ProjectItem,
   RunQueryOptions,
+  IterationBasedMetricOptions,
 } from "../types.js";
-import { findIterationByDate } from "./github.js";
+import { findIterationByDate, getSprintDates } from "./github.js";
 
 const cache = new Map<string, unknown>();
 
@@ -124,6 +125,7 @@ export function createClient(options: CreateClientOptions) {
     type IterationField = {
       __typename: "ProjectV2ItemFieldIterationValue";
       title: string;
+      createdAt?: string;
       field: {
         name: string;
       };
@@ -150,8 +152,13 @@ export function createClient(options: CreateClientOptions) {
         projectV2: {
           items: {
             nodes: {
-              content: {
+              createdAt?: string;
+              updatedAt?: string;
+              isArchived?: boolean;
+              content?: {
                 issueType?: { name: IssueType };
+                closedAt?: string;
+                stateReason?: string;
               };
               fieldValues: {
                 nodes: (
@@ -178,17 +185,23 @@ query GetAllIssues(
     projectV2(number: $projectId) {
       items(first: 100, after: $after) {
         nodes {
+          createdAt
+          updatedAt
+          isArchived
           content {
             ... on Issue {
               issueType {
                 name
               }
+              closedAt
+              stateReason
             }
           }
            fieldValues(first: 100) {
             nodes {
               ... on ProjectV2ItemFieldIterationValue {
                 title
+                createdAt
                 __typename
                 field {
                   ... on ProjectV2FieldCommon {
@@ -278,8 +291,14 @@ query GetAllIssues(
         const item: ProjectItem = {
           iteration: iterationField?.title,
           effort: effortField?.number,
-          type: node.content.issueType?.name,
+          type: node.content?.issueType?.name,
           status,
+          iterationCreatedAt: iterationField?.createdAt,
+          createdAt: node.createdAt,
+          updatedAt: node.updatedAt,
+          closedAt: node.content?.closedAt,
+          stateReason: node.content?.stateReason,
+          isArchived: node.isArchived,
         };
 
         // remove "undefined" values
@@ -308,14 +327,18 @@ query GetAllIssues(
  * Fetches all items and iterations and returns only the items that are part of the iteration
  * that the given date is in.
  */
-export async function getAllItemsByIterationDate(client: Client, date: Date) {
+export async function getAllItemsByIterationDate(
+  client: Client,
+  metricOptions?: Pick<IterationBasedMetricOptions, "startDate" | "endDate">,
+) {
   // fetch iterations and items in parallel to speed up the process
   const [allIterations, allItems] = await Promise.all([
     client.getAllIterations(),
     client.getAllItems(),
   ]);
 
-  const iteration = findIterationByDate(allIterations, date);
+  const iteration = findIterationByDate(allIterations, client.options.iteration);
+  const sprintDates = getSprintDates(iteration, metricOptions);
   const items = allItems.filter((item) => item.iteration === iteration.title);
-  return { items, iteration };
+  return { items, iteration, sprintDates };
 }

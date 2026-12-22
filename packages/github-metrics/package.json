@@ -26,12 +26,13 @@
   "scripts": {
     "dev": "pnpm run '/^dev:/'",
     "dev:build": "pnpm run build --watch",
-    "dev:run": "node --env-file-if-exists=.env --watch --experimental-strip-types ./scripts/onyx.ts",
+    "dev:run": "node --env-file-if-exists=.env ./scripts/onyx.ts",
     "build": "rm -rf ./dist && tsc",
     "test": "vitest"
   },
   "devDependencies": {
-    "@sit-onyx/shared": "workspace:^"
+    "@sit-onyx/shared": "workspace:^",
+    "@types/node": "catalog:"
   },
   "engines": {
     "node": ">=22"

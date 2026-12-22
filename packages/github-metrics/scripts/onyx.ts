@@ -1,8 +1,19 @@
-import { createClient, getBugFixingRatio, getMeanStorySize, getThroughput } from "../dist/index.js";
+import {
+  createClient,
+  getBugFixingRatio,
+  getDevelopmentRatio,
+  getMeanStorySize,
+  getMeanStorySizeAtStart,
+  getPlanningReliability,
+  getStoriesAddedAfterStart,
+  getStoriesRemovedAfterStart,
+  getThroughput,
+} from "@sit-onyx/github-metrics";
 
 const client = createClient({
   organization: "SchwarzIT",
   projectId: 5,
+  iteration: new Date("2026-12-12"),
   authToken: process.env.GITHUB_TOKEN ?? "",
   fields: {
     effort: "Effort (d)",
@@ -23,6 +34,11 @@ await Promise.all([
   getMeanStorySize({ client }).then((value) => (data.meanStorySize = value)),
   getBugFixingRatio({ client }).then((value) => (data.bugFixingRatio = value)),
   getThroughput({ client }).then((value) => (data.throughput = value)),
+  getDevelopmentRatio({ client }).then((value) => (data.developmentRatio = value)),
+  getPlanningReliability({ client }).then((value) => (data.planningReliability = value)),
+  getMeanStorySizeAtStart({ client }).then((value) => (data.meanStorySizeAtStart = value)),
+  getStoriesAddedAfterStart({ client }).then((value) => (data.storiesAddedAfterStart = value)),
+  getStoriesRemovedAfterStart({ client }).then((value) => (data.storiesRemovedAfterStart = value)),
 ]);
 
 console.log(JSON.stringify(data, null, 2));
