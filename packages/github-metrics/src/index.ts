@@ -5,7 +5,6 @@ export * from "./metrics/meanStorySize.js";
 export * from "./metrics/meanStorySizeAtStart.js";
 export * from "./metrics/planningReliability.js";
 export * from "./metrics/storiesAddedAfterStart.js";
-export * from "./metrics/storiesRemovedAfterStart.js";
 export * from "./metrics/throughput.js";
 export * from "./types.js";
 export * from "./utils/client.js";

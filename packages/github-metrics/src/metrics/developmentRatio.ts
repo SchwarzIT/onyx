@@ -5,9 +5,9 @@ export type DevelopmentRatioOptions = IterationBasedMetricOptions & {
   /**
    * The issue type(s) that represent development activities.
    *
-   * @default "Feature"
+   * @default ["Feature"]
    */
-  type?: IssueType | IssueType[];
+  type?: IssueType[];
 };
 
 /**
@@ -22,11 +22,7 @@ export async function getDevelopmentRatio(options: DevelopmentRatioOptions) {
       item.iteration === iteration.title && item.effort != undefined,
   );
 
-  const devTypes = options.type
-    ? Array.isArray(options.type)
-      ? options.type
-      : [options.type]
-    : ["Feature"];
+  const devTypes = options.type || ["Feature"];
 
   const devItems = items.filter((item) => item.type && devTypes.includes(item.type));
 
