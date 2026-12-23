@@ -150,6 +150,8 @@ test("grid playground", async ({ page, goto }) => {
     await expect(columnCountStepper).toHaveAttribute("min", "1");
     await expect(columnCountStepper).toHaveAttribute("max", "20");
 
+    await expect(dialog).toHaveScreenshot("modal.png");
+
     const mdBreakpointStepper = dialog.getByLabel("Number of columns for breakpoint md");
     await expect(
       mdBreakpointStepper,
@@ -187,7 +189,7 @@ test("grid playground", async ({ page, goto }) => {
     await lgBreakpointStepper.fill("4");
 
     // ASSERT
-    await expect(dialog).toHaveScreenshot("element-options.png");
+    await expect(dialog).toHaveScreenshot("modal-filled.png");
 
     // ACT
     await dialog.getByRole("button", { name: "Apply" }).click();
