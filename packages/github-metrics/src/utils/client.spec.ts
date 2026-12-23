@@ -395,7 +395,7 @@ describe("createClient", () => {
       ]);
     });
 
-    test("should map timestamp and archive fields when present", async () => {
+    test("should map the timestamp of when the item was assigned to the iteration", async () => {
       // ARRANGE
       const client = createTestClient();
 
@@ -408,8 +408,6 @@ describe("createClient", () => {
                 items: {
                   nodes: [
                     {
-                      createdAt: "2025-08-01T10:00:00Z",
-                      updatedAt: "2025-08-05T12:00:00Z",
                       content: {
                         issueType: { name: "Feature" },
                       },
@@ -444,10 +442,124 @@ describe("createClient", () => {
           iteration: "#1",
           type: "Feature",
           iterationCreatedAt: "2025-08-02T10:00:00Z",
-          createdAt: "2025-08-01T10:00:00Z",
-          updatedAt: "2025-08-05T12:00:00Z",
         },
       ]);
+    });
+
+    test("should request the next page with the end cursor of the previous page", async () => {
+      // ARRANGE
+      const client = createTestClient();
+
+      const page = (hasNextPage: boolean) => ({
+        data: {
+          organization: {
+            projectV2: {
+              items: {
+                nodes: [],
+                pageInfo: { hasNextPage, endCursor: "test-cursor" },
+              },
+            },
+          },
+        },
+      });
+
+      const fetchSpy = vi.fn().mockResolvedValue({
+        ok: true,
+        json: vi.fn().mockResolvedValueOnce(page(true)).mockResolvedValueOnce(page(false)),
+      });
+
+      client.options.fetch = fetchSpy;
+
+      // ACT
+      await client.getAllItems();
+
+      // ASSERT
+      expect(fetchSpy).toHaveBeenCalledTimes(2);
+
+      const getCursor = (call: number) =>
+        JSON.parse(fetchSpy.mock.calls[call]![1].body).variables.after;
+
+      expect(getCursor(0)).toBeUndefined();
+      expect(getCursor(1)).toBe("test-cursor");
+    });
+
+    test("should map an effort of zero", async () => {
+      // ARRANGE
+      const client = createTestClient();
+
+      client.options.fetch = vi.fn().mockResolvedValue({
+        ok: true,
+        json: vi.fn().mockResolvedValue({
+          data: {
+            organization: {
+              projectV2: {
+                items: {
+                  nodes: [
+                    {
+                      fieldValues: {
+                        nodes: [
+                          {
+                            number: 0,
+                            __typename: "ProjectV2ItemFieldNumberValue",
+                            field: { name: mockOptions.fields.effort },
+                          },
+                        ],
+                      },
+                    },
+                  ],
+                  pageInfo: { hasNextPage: false },
+                },
+              },
+            },
+          },
+        }),
+      });
+
+      // ACT
+      const items = await client.getAllItems();
+
+      // ASSERT
+      expect(items).toStrictEqual([{ effort: 0 }]);
+    });
+
+    test("should map the removed status", async () => {
+      // ARRANGE
+      const client = createTestClient();
+      client.options.fields.status.options.removed = "test-removed";
+
+      client.options.fetch = vi.fn().mockResolvedValue({
+        ok: true,
+        json: vi.fn().mockResolvedValue({
+          data: {
+            organization: {
+              projectV2: {
+                items: {
+                  nodes: [
+                    {
+                      fieldValues: {
+                        nodes: [
+                          {
+                            __typename: "ProjectV2ItemFieldSingleSelectValue",
+                            name: "test-removed",
+                            field: { name: mockOptions.fields.status.fieldName },
+                          },
+                        ],
+                      },
+                    },
+                  ],
+                  pageInfo: { hasNextPage: false },
+                },
+              },
+            },
+          },
+        }),
+      });
+
+      // ACT
+      const items = await client.getAllItems();
+
+      // ASSERT
+      expect(items).toStrictEqual([{ status: "removed" }]);
     });
 
     test("should map actual effort when field is configured", async () => {

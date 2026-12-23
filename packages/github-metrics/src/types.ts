@@ -128,14 +128,6 @@ export type ProjectItem = {
    * Timestamp when the item was assigned to the iteration.
    */
   iterationCreatedAt?: string;
-  /**
-   * Timestamp when the project item was created.
-   */
-  createdAt?: string;
-  /**
-   * Timestamp when the project item was last updated.
-   */
-  updatedAt?: string;
 };
 
 export type IssueType = "Task" | "Feature" | "Bug";
@@ -143,13 +135,7 @@ export type IssueType = "Task" | "Feature" | "Bug";
 export type IterationBasedMetricOptions = {
   client: Client;
   /**
-   * Custom start date of the sprint. If not provided, client options or the iteration start date
-   * will be used.
+   * Custom start date of the sprint. If not provided, the iteration start date will be used.
    */
   startDate?: Date;
-  /**
-   * Custom end date of the sprint. If not provided, client options or the iteration end date will
-   * be used.
-   */
-  endDate?: Date;
 };

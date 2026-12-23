@@ -40,16 +40,12 @@ export function findIterationByDate(iterations: Iteration[], date: Date) {
 }
 
 /**
- * Calculates the start and end dates for a sprint based on the iteration and optional
- * configurations.
+ * Gets the start date of the sprint, either the custom one from the given options or the start
+ * date of the iteration.
  */
-export function getSprintDates(
+export function getSprintStartDate(
   iteration: Iteration,
-  options?: Pick<IterationBasedMetricOptions, "startDate" | "endDate">,
-): { startDate: Date; endDate: Date } {
-  const startDate = options?.startDate ? new Date(options.startDate) : getIterationStart(iteration);
-
-  const endDate = options?.endDate ? new Date(options.endDate) : getIterationEnd(iteration);
-
-  return { startDate, endDate };
+  options?: Pick<IterationBasedMetricOptions, "startDate">,
+): Date {
+  return options?.startDate ? new Date(options.startDate) : getIterationStart(iteration);
 }

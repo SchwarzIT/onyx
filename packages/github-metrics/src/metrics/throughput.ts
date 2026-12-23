@@ -5,7 +5,7 @@ import { getAllItemsByIterationDate } from "../utils/client.js";
  * Calculates the throughput in the given iteration (amount of items with status "finished").
  */
 export async function getThroughput(options: IterationBasedMetricOptions) {
-  const { items, iteration } = await getAllItemsByIterationDate(options.client);
+  const { items, iteration } = await getAllItemsByIterationDate(options);
 
   const finishedItems = items.filter((item) => item.status === "finished");
 

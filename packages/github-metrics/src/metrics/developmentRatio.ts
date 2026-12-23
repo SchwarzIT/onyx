@@ -15,7 +15,7 @@ export type DevelopmentRatioOptions = IterationBasedMetricOptions & {
  * development activities). Items without an assigned size will be ignored.
  */
 export async function getDevelopmentRatio(options: DevelopmentRatioOptions) {
-  const { items: allItems, iteration } = await getAllItemsByIterationDate(options.client, options);
+  const { items: allItems, iteration } = await getAllItemsByIterationDate(options);
 
   const items = allItems.filter(
     (item): item is typeof item & Required<Pick<typeof item, "effort">> =>
@@ -31,7 +31,6 @@ export async function getDevelopmentRatio(options: DevelopmentRatioOptions) {
 
   return {
     ratio: totalSize ? totalDevSize / totalSize : 0,
-    development: devItems.length,
     developmentItems: devItems.length,
     items: items.length,
     iteration: iteration.title,

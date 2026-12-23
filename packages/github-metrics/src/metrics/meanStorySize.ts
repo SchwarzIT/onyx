@@ -6,7 +6,7 @@ import { getAllItemsByIterationDate } from "../utils/client.js";
  * Items without an assigned size will be ignored.
  */
 export async function getMeanStorySize(options: IterationBasedMetricOptions) {
-  const { items, iteration } = await getAllItemsByIterationDate(options.client);
+  const { items, iteration } = await getAllItemsByIterationDate(options);
 
   const storySizes = items.map((item) => item.effort).filter((size) => size != undefined);
   const totalCount = storySizes.length;

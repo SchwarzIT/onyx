@@ -31,7 +31,6 @@ describe("developmentRatio.ts", () => {
     // ASSERT
     expect(data).toStrictEqual({
       ratio: 0.5,
-      development: 1,
       developmentItems: 1,
       items: 3,
       iteration: "#1",
@@ -60,7 +59,6 @@ describe("developmentRatio.ts", () => {
     // ASSERT
     expect(data).toStrictEqual({
       ratio: 0.5,
-      development: 2,
       developmentItems: 2,
       items: 3,
       iteration: "#1",
@@ -82,7 +80,6 @@ describe("developmentRatio.ts", () => {
     // ASSERT
     expect(data).toStrictEqual({
       ratio: 0,
-      development: 0,
       developmentItems: 0,
       items: 0,
       iteration: "#1",

@@ -17,7 +17,7 @@ export async function getEstimationDeviation(options: IterationBasedMetricOption
     );
   }
 
-  const { items: allItems, iteration } = await getAllItemsByIterationDate(options.client, options);
+  const { items: allItems, iteration } = await getAllItemsByIterationDate(options);
 
   const items = allItems.filter(
     (item): item is typeof item & Required<Pick<typeof item, "effort" | "actualEffort">> =>

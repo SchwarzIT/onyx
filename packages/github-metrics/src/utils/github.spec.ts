@@ -1,6 +1,6 @@
 import { describe, expect, test } from "vitest";
 import { Iteration } from "../types.js";
-import { findIterationByDate, getSprintDates } from "./github.js";
+import { findIterationByDate, getSprintStartDate } from "./github.js";
 
 describe("findIterationByDate", () => {
   test.each<{
@@ -37,32 +37,29 @@ describe("findIterationByDate", () => {
   });
 });
 
-describe("getSprintDates", () => {
+describe("getSprintStartDate", () => {
   const iteration: Iteration = {
     title: "#1",
     duration: 14,
     startDate: "2025-08-13",
   };
 
-  test("should calculate default sprint start and end dates from iteration", () => {
+  test("should use the start date of the iteration by default", () => {
     // ACT
-    const dates = getSprintDates(iteration);
+    const startDate = getSprintStartDate(iteration);
 
     // ASSERT
-    expect(dates.startDate).toStrictEqual(new Date("2025-08-13T00:00:00.000Z"));
-    expect(dates.endDate).toStrictEqual(new Date("2025-08-26T23:59:59.999Z"));
+    expect(startDate).toStrictEqual(new Date("2025-08-13T00:00:00.000Z"));
   });
 
-  test("should prefer custom sprint dates over the iteration dates", () => {
+  test("should prefer a custom start date over the iteration start date", () => {
     // ARRANGE
     const customStart = new Date("2025-08-15T00:00:00.000Z");
-    const customEnd = new Date("2025-08-28T00:00:00.000Z");
 
     // ACT
-    const dates = getSprintDates(iteration, { startDate: customStart, endDate: customEnd });
+    const startDate = getSprintStartDate(iteration, { startDate: customStart });
 
     // ASSERT
-    expect(dates.startDate).toStrictEqual(customStart);
-    expect(dates.endDate).toStrictEqual(customEnd);
+    expect(startDate).toStrictEqual(customStart);
   });
 });

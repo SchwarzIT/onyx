@@ -33,7 +33,6 @@ describe("storiesAddedAfterStart.ts", () => {
 
     // ASSERT
     expect(data).toStrictEqual({
-      stories: 2,
       addedStories: 2,
       items: 4,
       iteration: "#1",
@@ -62,7 +61,6 @@ describe("storiesAddedAfterStart.ts", () => {
 
     // ASSERT
     expect(data).toStrictEqual({
-      stories: 1,
       addedStories: 1,
       items: 2,
       iteration: "#1",
@@ -85,7 +83,6 @@ describe("storiesAddedAfterStart.ts", () => {
 
     // ASSERT
     expect(data).toStrictEqual({
-      stories: 0,
       addedStories: 0,
       items: 1,
       iteration: "#1",

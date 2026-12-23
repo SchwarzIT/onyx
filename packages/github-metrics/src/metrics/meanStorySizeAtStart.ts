@@ -7,14 +7,10 @@ import { getAllItemsByIterationDate } from "../utils/client.js";
  * Items without an assigned size will be ignored.
  */
 export async function getMeanStorySizeAtStart(options: IterationBasedMetricOptions) {
-  const { items, iteration, sprintDates } = await getAllItemsByIterationDate(
-    options.client,
-    options,
-  );
+  const { items, iteration, startDate } = await getAllItemsByIterationDate(options);
 
   const startItems = items.filter(
-    (item) =>
-      !item.iterationCreatedAt || new Date(item.iterationCreatedAt) <= sprintDates.startDate,
+    (item) => !item.iterationCreatedAt || new Date(item.iterationCreatedAt) <= startDate,
   );
 
   const storySizes = startItems.map((item) => item.effort).filter((size) => size != undefined);

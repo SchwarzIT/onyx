@@ -1,5 +1,4 @@
 import type {
-  Client,
   CreateClientOptions,
   GraphQLPageInfo,
   IssueType,
@@ -9,7 +8,7 @@ import type {
   RunQueryOptions,
   IterationBasedMetricOptions,
 } from "../types.js";
-import { findIterationByDate, getSprintDates } from "./github.js";
+import { findIterationByDate, getSprintStartDate } from "./github.js";
 
 /**
  * Creates a new client that can be used to collect metrics from a GitHub project / interact with
@@ -18,9 +17,14 @@ import { findIterationByDate, getSprintDates } from "./github.js";
 export function createClient(options: CreateClientOptions) {
   const cache = new Map<string, Promise<unknown>>();
 
+  const projectNotFoundError = () =>
+    new Error(
+      `GitHub project #${options.projectId} in organization "${options.organization}" could not be found or is not accessible with the provided authToken. Ensure the token has the "read:project" scope (classic PAT) or organization "Projects: Read" access.`,
+    );
+
   /**
    * Runs the given GraphQL query on the GitHub API.
-   * Caches the fetch promises to ensure performance and avoid parallel reqeusts.
+   * Caches the fetch promises to ensure performance and avoid parallel requests.
    */
   async function runQuery<T>(runOptions: RunQueryOptions) {
     const cacheKey = JSON.stringify(runOptions);
@@ -112,11 +116,7 @@ export function createClient(options: CreateClientOptions) {
     });
 
     const project = data.organization?.projectV2;
-    if (!project) {
-      throw new Error(
-        `GitHub project #${options.projectId} in organization "${options.organization}" could not be found or is not accessible with the provided authToken. Ensure the token has the "read:project" scope (classic PAT) or organization "Projects: Read" access.`,
-      );
-    }
+    if (!project) throw projectNotFoundError();
 
     if (!project.field?.configuration) {
       throw new Error(
@@ -167,8 +167,6 @@ export function createClient(options: CreateClientOptions) {
     type ProjectItemsResult = {
       items: {
         nodes: {
-          createdAt?: string;
-          updatedAt?: string;
           content?: {
             issueType?: { name: IssueType };
           };
@@ -194,15 +192,13 @@ query GetAllIssues(
 ) {
   organization(login: $org) {
     projectV2(number: $projectId) {
-      items(first: 100, after: $after, archivedStates: [ARCHIVED, NOT_ARCHIVED]) {
+      items(first: 100, after: $after) {
         nodes {
-          createdAt
-          updatedAt
           content {
             ... on Issue {
               issueType {
                 name
-              }              
+              }
             }
           }
           fieldValues(first: 100) {
@@ -262,11 +258,7 @@ query GetAllIssues(
       });
 
       const project = data.organization?.projectV2;
-      if (!project) {
-        throw new Error(
-          `GitHub project #${options.projectId} in organization "${options.organization}" could not be found or is not accessible with the provided authToken. Ensure the token has the "read:project" scope (classic PAT) or organization "Projects: Read" access.`,
-        );
-      }
+      if (!project) throw projectNotFoundError();
 
       results.push(project);
 
@@ -319,8 +311,6 @@ query GetAllIssues(
           type: node.content?.issueType?.name,
           status,
           iterationCreatedAt: iterationField?.createdAt,
-          createdAt: node.createdAt,
-          updatedAt: node.updatedAt,
         };
 
         // remove "undefined" values
@@ -349,10 +339,9 @@ query GetAllIssues(
  * Fetches all items and iterations and returns only the items that are part of the iteration
  * that the given date is in.
  */
-export async function getAllItemsByIterationDate(
-  client: Client,
-  metricOptions?: Pick<IterationBasedMetricOptions, "startDate" | "endDate">,
-) {
+export async function getAllItemsByIterationDate(options: IterationBasedMetricOptions) {
+  const { client } = options;
+
   // fetch iterations and items in parallel to speed up the process
   const [allIterations, allItems] = await Promise.all([
     client.getAllIterations(),
@@ -360,7 +349,7 @@ export async function getAllItemsByIterationDate(
   ]);
 
   const iteration = findIterationByDate(allIterations, client.options.iteration);
-  const sprintDates = getSprintDates(iteration, metricOptions);
+  const startDate = getSprintStartDate(iteration, options);
   const items = allItems.filter((item) => item.iteration === iteration.title);
-  return { items, iteration, sprintDates };
+  return { items, iteration, startDate };
 }
