@@ -11,7 +11,7 @@ import type {
 } from "../types.js";
 import { findIterationByDate, getSprintDates } from "./github.js";
 
-const cache = new Map<string, unknown>();
+const cache = new Map<string, Promise<unknown>>();
 
 /**
  * Creates a new client that can be used to collect metrics from a GitHub project / interact with
@@ -20,17 +20,22 @@ const cache = new Map<string, unknown>();
 export function createClient(options: CreateClientOptions) {
   /**
    * Runs the given GraphQL query on the GitHub API.
+   * Caches the fetch promises to ensure performance and avoid parallel reqeusts.
    */
   async function runQuery<T>(runOptions: RunQueryOptions) {
-    const fetch = options.fetch ?? global.fetch;
-
-    const body = JSON.stringify({ query: runOptions.query, variables: runOptions.variables });
-
-    if (cache.has(body)) {
-      return cache.get(body) as T;
+    const cacheKey = JSON.stringify(runOptions);
+    if (!cache.has(cacheKey)) {
+      const promise = queryGraphQl<T>(runOptions);
+      cache.set(cacheKey, promise);
     }
+    return cache.get(cacheKey) as Promise<T>;
+  }
 
-    const response = await fetch("https://api.github.com/graphql", {
+  async function queryGraphQl<T>(runOptions: RunQueryOptions) {
+    const _fetch = options.fetch ?? global.fetch;
+
+    const body = JSON.stringify(runOptions);
+    const response = await _fetch("https://api.github.com/graphql", {
       method: "POST",
       body,
       headers: {
@@ -48,8 +53,6 @@ export function createClient(options: CreateClientOptions) {
     if (json.errors?.length) {
       throw new Error(`GraphQL query failed: ${JSON.stringify(json.errors, null, 2)}`);
     }
-
-    cache.set(body, json.data);
 
     return json.data;
   }
