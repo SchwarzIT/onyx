@@ -169,11 +169,8 @@ export function createClient(options: CreateClientOptions) {
         nodes: {
           createdAt?: string;
           updatedAt?: string;
-          isArchived?: boolean;
           content?: {
             issueType?: { name: IssueType };
-            closedAt?: string;
-            stateReason?: string;
           };
           fieldValues: {
             nodes: (IterationField | NumberField | SingleSelectField | { __typename?: never })[];
@@ -201,14 +198,11 @@ query GetAllIssues(
         nodes {
           createdAt
           updatedAt
-          isArchived
           content {
             ... on Issue {
               issueType {
                 name
-              }
-              closedAt
-              stateReason
+              }              
             }
           }
           fieldValues(first: 100) {
@@ -327,9 +321,6 @@ query GetAllIssues(
           iterationCreatedAt: iterationField?.createdAt,
           createdAt: node.createdAt,
           updatedAt: node.updatedAt,
-          closedAt: node.content?.closedAt,
-          stateReason: node.content?.stateReason,
-          isArchived: node.isArchived,
         };
 
         // remove "undefined" values

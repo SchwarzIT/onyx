@@ -410,11 +410,8 @@ describe("createClient", () => {
                     {
                       createdAt: "2025-08-01T10:00:00Z",
                       updatedAt: "2025-08-05T12:00:00Z",
-                      isArchived: true,
                       content: {
                         issueType: { name: "Feature" },
-                        closedAt: "2025-08-05T12:00:00Z",
-                        stateReason: "COMPLETED",
                       },
                       fieldValues: {
                         nodes: [
@@ -449,9 +446,6 @@ describe("createClient", () => {
           iterationCreatedAt: "2025-08-02T10:00:00Z",
           createdAt: "2025-08-01T10:00:00Z",
           updatedAt: "2025-08-05T12:00:00Z",
-          closedAt: "2025-08-05T12:00:00Z",
-          stateReason: "COMPLETED",
-          isArchived: true,
         },
       ]);
     });

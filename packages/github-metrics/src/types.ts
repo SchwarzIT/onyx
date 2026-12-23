@@ -136,18 +136,6 @@ export type ProjectItem = {
    * Timestamp when the project item was last updated.
    */
   updatedAt?: string;
-  /**
-   * Timestamp when the content (issue) was closed.
-   */
-  closedAt?: string;
-  /**
-   * State reason when the issue was closed (e.g. "NOT_PLANNED" or "COMPLETED").
-   */
-  stateReason?: string;
-  /**
-   * Whether the project item is archived.
-   */
-  isArchived?: boolean;
 };
 
 export type IssueType = "Task" | "Feature" | "Bug";
