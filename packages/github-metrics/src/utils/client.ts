@@ -1,5 +1,4 @@
 import type {
-  Client,
   CreateClientOptions,
   GraphQLPageInfo,
   IssueType,
@@ -7,23 +6,41 @@ import type {
   Iteration,
   ProjectItem,
   RunQueryOptions,
+  IterationBasedMetricOptions,
 } from "../types.js";
-import { findIterationByDate } from "./github.js";
+import { findIterationByDate, getSprintStartDate } from "./github.js";
 
 /**
  * Creates a new client that can be used to collect metrics from a GitHub project / interact with
  * the GitHub GraphQL API.
  */
 export function createClient(options: CreateClientOptions) {
+  const cache = new Map<string, Promise<unknown>>();
+
+  const projectNotFoundError = () =>
+    new Error(
+      `GitHub project #${options.projectId} in organization "${options.organization}" could not be found or is not accessible with the provided authToken. Ensure the token has the "read:project" scope (classic PAT) or organization "Projects: Read" access.`,
+    );
+
   /**
    * Runs the given GraphQL query on the GitHub API.
+   * Caches the fetch promises to ensure performance and avoid parallel requests.
    */
   async function runQuery<T>(runOptions: RunQueryOptions) {
-    const fetch = options.fetch ?? global.fetch;
+    const cacheKey = JSON.stringify(runOptions);
+    if (!cache.has(cacheKey)) {
+      const promise = queryGraphQl<T>(runOptions);
+      cache.set(cacheKey, promise);
+    }
+    return cache.get(cacheKey) as Promise<T>;
+  }
 
-    const response = await fetch("https://api.github.com/graphql", {
+  async function queryGraphQl<T>(runOptions: RunQueryOptions) {
+    const _fetch = options.fetch ?? global.fetch;
+
+    const response = await _fetch("https://api.github.com/graphql", {
       method: "POST",
-      body: JSON.stringify({ query: runOptions.query, variables: runOptions.variables }),
+      body: JSON.stringify(runOptions),
       headers: {
         "Content-Type": "application/json",
         Authorization: `Bearer ${options.authToken}`,
@@ -34,13 +51,13 @@ export function createClient(options: CreateClientOptions) {
       throw new Error(`Error fetching data from GitHub: ${await response.text()}`);
     }
 
-    const body = (await response.json()) as { data: T; errors?: unknown[] };
+    const json = (await response.json()) as { data: T; errors?: unknown[] };
 
-    if (body.errors?.length) {
-      throw new Error(`GraphQL query failed: ${JSON.stringify(body.errors, null, 2)}`);
+    if (json.errors?.length) {
+      throw new Error(`GraphQL query failed: ${JSON.stringify(json.errors, null, 2)}`);
     }
 
-    return body.data;
+    return json.data;
   }
 
   /**
@@ -51,13 +68,13 @@ export function createClient(options: CreateClientOptions) {
       organization: {
         projectV2: {
           field: {
-            configuration: {
+            configuration?: {
               completedIterations: Iteration[];
               iterations: Iteration[];
             };
-          };
-        };
-      };
+          } | null;
+        } | null;
+      } | null;
     };
 
     const query = `
@@ -97,14 +114,24 @@ export function createClient(options: CreateClientOptions) {
       },
     });
 
-    const iterations = [
-      // in completedIterations, the latest iteration is the first item so we reverse
-      // here to have all iterations be started from first to last.
-      ...data.organization.projectV2.field.configuration.completedIterations.reverse(),
-      ...data.organization.projectV2.field.configuration.iterations,
-    ];
+    const project = data.organization?.projectV2;
+    if (!project) throw projectNotFoundError();
 
-    return iterations;
+    if (!project.field?.configuration) {
+      throw new Error(
+        `Iteration field "${options.fields.iteration}" was not found on GitHub project #${options.projectId} in organization "${options.organization}".`,
+      );
+    }
+
+    const { completedIterations, iterations } = project.field.configuration;
+
+    return [
+      // in completedIterations, the latest iteration is the first item so we reverse here to have
+      // all iterations be sorted from first to last. the array is copied before reversing so the
+      // cached query result is not mutated.
+      ...[...completedIterations].reverse(),
+      ...iterations,
+    ];
   }
 
   /**
@@ -114,6 +141,7 @@ export function createClient(options: CreateClientOptions) {
     type IterationField = {
       __typename: "ProjectV2ItemFieldIterationValue";
       title: string;
+      createdAt?: string;
       field: {
         name: string;
       };
@@ -135,27 +163,24 @@ export function createClient(options: CreateClientOptions) {
       };
     };
 
+    type ProjectItemsResult = {
+      items: {
+        nodes: {
+          content?: {
+            issueType?: { name: IssueType };
+          };
+          fieldValues: {
+            nodes: (IterationField | NumberField | SingleSelectField | { __typename?: never })[];
+          };
+        }[];
+        pageInfo: GraphQLPageInfo;
+      };
+    };
+
     type QueryResult = {
       organization: {
-        projectV2: {
-          items: {
-            nodes: {
-              content: {
-                issueType?: { name: IssueType };
-              };
-              fieldValues: {
-                nodes: (
-                  | IterationField
-                  | NumberField
-                  | SingleSelectField
-                  | { __typename?: never }
-                )[];
-              };
-            }[];
-            pageInfo: GraphQLPageInfo;
-          };
-        };
-      };
+        projectV2: ProjectItemsResult | null;
+      } | null;
     };
 
     const query = `
@@ -175,10 +200,11 @@ query GetAllIssues(
               }
             }
           }
-           fieldValues(first: 100) {
+          fieldValues(first: 100) {
             nodes {
               ... on ProjectV2ItemFieldIterationValue {
                 title
+                createdAt
                 __typename
                 field {
                   ... on ProjectV2FieldCommon {
@@ -216,7 +242,7 @@ query GetAllIssues(
   }
 }`;
 
-    const results: QueryResult[] = [];
+    const results: ProjectItemsResult[] = [];
     let endCursor: string | undefined;
 
     // fetch all items
@@ -229,10 +255,14 @@ query GetAllIssues(
         },
         query,
       });
-      results.push(data);
 
-      if (data.organization.projectV2.items.pageInfo.hasNextPage) {
-        endCursor = data.organization.projectV2.items.pageInfo.endCursor;
+      const project = data.organization?.projectV2;
+      if (!project) throw projectNotFoundError();
+
+      results.push(project);
+
+      if (project.items.pageInfo.hasNextPage) {
+        endCursor = project.items.pageInfo.endCursor;
       } else {
         break;
       }
@@ -240,7 +270,7 @@ query GetAllIssues(
 
     // map data to fit our unified type
     return results.flatMap((result) => {
-      return result.organization.projectV2.items.nodes.map<ProjectItem>((node) => {
+      return result.items.nodes.map<ProjectItem>((node) => {
         const iterationField = node.fieldValues.nodes.find(
           (field): field is IterationField =>
             field.__typename === "ProjectV2ItemFieldIterationValue" &&
@@ -253,23 +283,30 @@ query GetAllIssues(
             field.field.name === options.fields.effort,
         );
 
+        const actualEffortField = options.fields.actualEffort
+          ? node.fieldValues.nodes.find(
+              (field): field is NumberField =>
+                field.__typename === "ProjectV2ItemFieldNumberValue" &&
+                field.field.name === options.fields.actualEffort,
+            )
+          : undefined;
+
         const statusField = node.fieldValues.nodes.find(
           (field): field is SingleSelectField =>
             field.__typename === "ProjectV2ItemFieldSingleSelectValue" &&
             field.field.name === options.fields.status.fieldName,
         );
 
-        const status = Object.entries(options.fields.status.options).find(
-          ([_status, optionName]) => {
-            return statusField?.name === optionName;
-          },
-        )?.[0] as ItemStatus | undefined;
+        const status = (Object.entries(options.fields.status.options) as [ItemStatus, string][]) //
+          .find(([, optionName]) => statusField?.name === optionName)?.[0];
 
         const item: ProjectItem = {
           iteration: iterationField?.title,
           effort: effortField?.number,
-          type: node.content.issueType?.name,
+          actualEffort: actualEffortField?.number,
+          type: node.content?.issueType?.name,
           status,
+          iterationCreatedAt: iterationField?.createdAt,
         };
 
         // remove "undefined" values
@@ -298,14 +335,17 @@ query GetAllIssues(
  * Fetches all items and iterations and returns only the items that are part of the iteration
  * that the given date is in.
  */
-export async function getAllItemsByIterationDate(client: Client, date: Date) {
+export async function getAllItemsByIterationDate(options: IterationBasedMetricOptions) {
+  const { client } = options;
+
   // fetch iterations and items in parallel to speed up the process
   const [allIterations, allItems] = await Promise.all([
     client.getAllIterations(),
     client.getAllItems(),
   ]);
 
-  const iteration = findIterationByDate(allIterations, date);
+  const iteration = findIterationByDate(allIterations, client.options.iteration);
+  const startDate = getSprintStartDate(iteration, options);
   const items = allItems.filter((item) => item.iteration === iteration.title);
-  return { items, iteration };
+  return { items, iteration, startDate };
 }

@@ -24,6 +24,11 @@ export type CreateClientOptions = {
    */
   authToken: string;
   /**
+   * Only items that are assigned to this iteration will be considered.
+   * Any date can be passed, the matching iteration will be determined automatically.
+   */
+  iteration: Date;
+  /**
    * Maps your custom project field names to functional names used by this client.
    */
   fields: ClientProjectFields;
@@ -45,10 +50,18 @@ export type ClientProjectFields = {
    */
   effort: string;
   /**
+   * Name of the numeric field that represents the actual effort spent on a Story.
+   * Required for the `getEstimationDeviation` metric.
+   *
+   * @example
+   *   "Actual effort (d)";
+   */
+  actualEffort?: string;
+  /**
    * Name of the iteration field that represents your iteration/sprint.
    *
    * @example
-   *   "Sprint";
+   *   "Iteration";
    */
   iteration: string;
   /**
@@ -66,11 +79,11 @@ export type ClientProjectStatusFields = {
    * Maps your custom select option values to functional values used by this client.
    */
   options: {
-    [key in ItemStatus]: string;
+    [key in ItemStatus]?: string;
   };
 };
 
-export const ITEM_STATUS = ["finished"] as const;
+export const ITEM_STATUS = ["finished", "removed"] as const;
 export type ItemStatus = (typeof ITEM_STATUS)[number];
 
 export type RunQueryOptions = {
@@ -103,10 +116,18 @@ export type ProjectItem = {
    */
   effort?: number;
   /**
+   * Actual effort spent on the item.
+   */
+  actualEffort?: number;
+  /**
    * Type of the issue.
    */
   type?: IssueType;
   status?: ItemStatus;
+  /**
+   * Timestamp when the item was assigned to the iteration.
+   */
+  iterationCreatedAt?: string;
 };
 
 export type IssueType = "Task" | "Feature" | "Bug";
@@ -114,10 +135,7 @@ export type IssueType = "Task" | "Feature" | "Bug";
 export type IterationBasedMetricOptions = {
   client: Client;
   /**
-   * Only items that are assigned to this iteration will be considered.
-   * Any date can be passed, the matching iteration will be determined automatically.
-   *
-   * @default `new Date()`
+   * Custom start date of the sprint. If not provided, the iteration start date will be used.
    */
-  iteration?: Date;
+  startDate?: Date;
 };
