@@ -199,6 +199,7 @@ const isLargeBreakpoint = computed(() => {
       </div>
     </section>
 
+    <!-- since the showcase has grid settings itself, we need to set "initial" here if the playground settings is default. Otherwise, it would use the showcase value instead of the grid's default -->
     <section
       :class="[
         'playground__main',
