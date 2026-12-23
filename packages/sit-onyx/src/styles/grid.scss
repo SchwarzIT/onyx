@@ -44,35 +44,41 @@ $sidebar-breakpoints: (
     gap: var(--onyx-grid-gutter);
   }
 
+  @mixin define-grid-columns-setting() {
+    // supporting applied the styles either directly on the grid elements (same element) or on parent elements (such as once on app root)
+    .onyx-grid,
+    &.onyx-grid,
+    .onyx-grid-layout,
+    &.onyx-grid-layout,
+    .onyx-grid-container,
+    &.onyx-grid-container {
+      @content ();
+    }
+  }
+
   /**
   * Grid container classes for "xl" and "lg" breakpoint variants with 16 or 20 columns
   *
   * Needs onyx-grid-* to override the --onyx-grid-columns
   */
   @include container(min, lg) {
-    .onyx-grid,
-    .onyx-grid-layout,
-    .onyx-grid-container {
-      &.onyx-grid-xl-20,
-      &.onyx-grid-lg-16 {
+    .onyx-grid-xl-20,
+    .onyx-grid-lg-16 {
+      @include define-grid-columns-setting() {
         --onyx-grid-columns: 16;
       }
     }
   }
 
   @include container(min, xl) {
-    .onyx-grid,
-    .onyx-grid-layout,
-    .onyx-grid-container {
-      &.onyx-grid-xl-20 {
+    .onyx-grid-xl-20 {
+      @include define-grid-columns-setting() {
         --onyx-grid-columns: 20;
       }
     }
 
-    .onyx-grid,
-    .onyx-grid-layout,
-    .onyx-grid-container {
-      &.onyx-grid-xl-16 {
+    .onyx-grid-xl-16 {
+      @include define-grid-columns-setting() {
         --onyx-grid-columns: 16;
       }
     }

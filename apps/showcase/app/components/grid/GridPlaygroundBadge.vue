@@ -1,12 +1,11 @@
 <script lang="ts" setup>
-import type { OnyxColor } from "../../../../types/index.js";
-import OnyxBadge from "../../../OnyxBadge/OnyxBadge.vue";
+import type { OnyxColor } from "sit-onyx";
 
 const props = defineProps<{
   /**
    * Value shown on the badge itself.
    */
-  value: string | number;
+  value?: string | number;
   /**
    * Label shown after the value.
    */
@@ -20,7 +19,8 @@ const props = defineProps<{
 
 <template>
   <div class="grid-badge" :aria-label="props.label">
-    <OnyxBadge :color="props.color">{{ props.value }}</OnyxBadge>
+    <OnyxSkeleton v-if="props.value == undefined" class="grid-badge__skeleton"></OnyxSkeleton>
+    <OnyxBadge v-else :color="props.color">{{ props.value }}</OnyxBadge>
     <span>{{ props.label }}</span>
   </div>
 </template>
@@ -31,6 +31,12 @@ const props = defineProps<{
   display: flex;
   align-items: center;
   gap: var(--onyx-spacing-2xs);
+
+  &__skeleton {
+    border-radius: var(--onyx-radius-component-badge);
+    height: calc(1lh + 2 * var(--onyx-density-3xs));
+    width: 3.5rem;
+  }
 
   .onyx-badge {
     font-family: inherit;

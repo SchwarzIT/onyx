@@ -6,14 +6,16 @@ type DetailsItem = {
 };
 
 const props = defineProps<{
-  name: string;
+  name: string | number;
   items: DetailsItem[];
 }>();
+
+const name = computed(() => props.name.toString());
 </script>
 
 <template>
   <OnyxCard class="card onyx-grid-span-4">
-    <OnyxAvatar class="card__avatar" :full-name="props.name" :initials="props.name" />
+    <OnyxAvatar class="card__avatar" :full-name="name" :initials="name" />
 
     <OnyxSeparator class="card__separator" />
 

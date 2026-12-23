@@ -1,11 +1,5 @@
 <script lang="ts" setup>
-import { ref, toRaw, watch } from "vue";
-import { type OnyxBreakpoint, ONYX_BREAKPOINTS } from "../../../../utils/breakpoints.js";
-import OnyxBasicDialog from "../../../OnyxBasicDialog/OnyxBasicDialog.vue";
-import OnyxButton from "../../../OnyxButton/OnyxButton.vue";
-import OnyxCheckbox from "../../../OnyxCheckbox/OnyxCheckbox.vue";
-import OnyxHeadline from "../../../OnyxHeadline/OnyxHeadline.vue";
-import OnyxStepper from "../../../OnyxStepper/OnyxStepper.vue";
+import { type OnyxBreakpoint, ONYX_BREAKPOINTS } from "sit-onyx";
 
 export type GridElementConfig = {
   isFullWidth?: boolean;
