@@ -79,8 +79,7 @@ export type ClientProjectStatusFields = {
    * Maps your custom select option values to functional values used by this client.
    */
   options: {
-    finished: string;
-    removed?: string;
+    [key in ItemStatus]?: string;
   };
 };
 

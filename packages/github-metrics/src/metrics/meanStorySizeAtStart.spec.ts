@@ -1,4 +1,4 @@
-import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
+import { beforeEach, describe, expect, test, vi } from "vitest";
 import { createTestClient } from "../utils/client.spec.js";
 import { getMeanStorySizeAtStart } from "./meanStorySizeAtStart.js";
 
@@ -7,18 +7,11 @@ describe("meanStorySizeAtStart.ts", () => {
 
   beforeEach(() => {
     vi.resetAllMocks();
-    vi.useFakeTimers();
-  });
-
-  afterEach(() => {
-    // restoring date after each test run
-    vi.useRealTimers();
   });
 
   test("should calculate mean story size at sprint start", async () => {
     // ARRANGE
-    const mockDate = new Date(2025, 7, 20);
-    vi.setSystemTime(mockDate);
+    mockClient.options.iteration = new Date("2025-08-20T00:00:00.000Z");
 
     vi.spyOn(mockClient, "getAllIterations").mockResolvedValue([
       { title: "#1", duration: 14, startDate: "2025-08-13" },
@@ -50,8 +43,7 @@ describe("meanStorySizeAtStart.ts", () => {
 
   test("should support custom sprint start date", async () => {
     // ARRANGE
-    const mockDate = new Date(2025, 7, 20);
-    vi.setSystemTime(mockDate);
+    mockClient.options.iteration = new Date("2025-08-20T00:00:00.000Z");
 
     vi.spyOn(mockClient, "getAllIterations").mockResolvedValue([
       { title: "#1", duration: 14, startDate: "2025-08-13" },
@@ -81,8 +73,7 @@ describe("meanStorySizeAtStart.ts", () => {
 
   test("should calculate mean story size at start when items have no iterationCreatedAt", async () => {
     // ARRANGE
-    const mockDate = new Date(2025, 7, 20);
-    vi.setSystemTime(mockDate);
+    mockClient.options.iteration = new Date("2025-08-20T00:00:00.000Z");
 
     vi.spyOn(mockClient, "getAllIterations").mockResolvedValue([
       { title: "#1", duration: 14, startDate: "2025-08-13" },
@@ -105,8 +96,7 @@ describe("meanStorySizeAtStart.ts", () => {
 
   test("should return 0 when data is empty", async () => {
     // ARRANGE
-    const mockDate = new Date(2025, 7, 20);
-    vi.setSystemTime(mockDate);
+    mockClient.options.iteration = new Date("2025-08-20T00:00:00.000Z");
 
     vi.spyOn(mockClient, "getAllIterations").mockResolvedValue([
       { title: "#1", duration: 14, startDate: "2025-08-13" },

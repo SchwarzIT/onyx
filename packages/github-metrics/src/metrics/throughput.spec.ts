@@ -1,4 +1,4 @@
-import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
+import { beforeEach, describe, expect, test, vi } from "vitest";
 import { createTestClient } from "../utils/client.spec.js";
 import { getThroughput } from "./throughput.js";
 
@@ -7,18 +7,11 @@ describe("throughput.ts", () => {
 
   beforeEach(() => {
     vi.resetAllMocks();
-    vi.useFakeTimers();
-  });
-
-  afterEach(() => {
-    // restoring date after each test run
-    vi.useRealTimers();
   });
 
   test("should calculate the throughput for the current sprint", async () => {
     // ARRANGE
-    const mockDate = new Date(2025, 7, 20);
-    vi.setSystemTime(mockDate);
+    mockClient.options.iteration = new Date("2025-08-20T00:00:00.000Z");
 
     vi.spyOn(mockClient, "getAllIterations").mockResolvedValue([
       { title: "#1", duration: 14, startDate: "2025-08-13" },
@@ -43,8 +36,7 @@ describe("throughput.ts", () => {
 
   test("should calculate the throughput for a specific sprint", async () => {
     // ARRANGE
-    const mockDate = new Date(2025, 7, 20);
-    vi.setSystemTime(mockDate);
+    mockClient.options.iteration = new Date("2025-08-27T00:00:00.000Z");
 
     vi.spyOn(mockClient, "getAllIterations").mockResolvedValue([
       { title: "#1", duration: 14, startDate: "2025-08-13" },
@@ -58,7 +50,7 @@ describe("throughput.ts", () => {
     ]);
 
     // ACT
-    const data = await getThroughput({ client: mockClient, iteration: new Date(2025, 7, 27) });
+    const data = await getThroughput({ client: mockClient });
 
     // ASSERT
     expect(data).toStrictEqual({
@@ -69,8 +61,7 @@ describe("throughput.ts", () => {
 
   test("should throw error if iteration is not found", async () => {
     // ARRANGE
-    const mockDate = new Date(2025, 7, 10);
-    vi.setSystemTime(mockDate);
+    mockClient.options.iteration = new Date("2025-08-10T00:00:00.000Z");
 
     vi.spyOn(mockClient, "getAllIterations").mockResolvedValue([
       { title: "#1", duration: 14, startDate: "2025-08-13" },

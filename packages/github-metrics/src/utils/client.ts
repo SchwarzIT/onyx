@@ -11,13 +11,13 @@ import type {
 } from "../types.js";
 import { findIterationByDate, getSprintDates } from "./github.js";
 
-const cache = new Map<string, Promise<unknown>>();
-
 /**
  * Creates a new client that can be used to collect metrics from a GitHub project / interact with
  * the GitHub GraphQL API.
  */
 export function createClient(options: CreateClientOptions) {
+  const cache = new Map<string, Promise<unknown>>();
+
   /**
    * Runs the given GraphQL query on the GitHub API.
    * Caches the fetch promises to ensure performance and avoid parallel reqeusts.
@@ -65,13 +65,13 @@ export function createClient(options: CreateClientOptions) {
       organization: {
         projectV2: {
           field: {
-            configuration: {
+            configuration?: {
               completedIterations: Iteration[];
               iterations: Iteration[];
             };
-          };
-        };
-      };
+          } | null;
+        } | null;
+      } | null;
     };
 
     const query = `
@@ -111,11 +111,25 @@ export function createClient(options: CreateClientOptions) {
       },
     });
 
+    const project = data.organization?.projectV2;
+    if (!project) {
+      throw new Error(
+        `GitHub project #${options.projectId} in organization "${options.organization}" could not be found or is not accessible with the provided authToken. Ensure the token has the "read:project" scope (classic PAT) or organization "Projects: Read" access.`,
+      );
+    }
+
+    if (!project.field?.configuration) {
+      throw new Error(
+        `Iteration field "${options.fields.iteration}" was not found on GitHub project #${options.projectId} in organization "${options.organization}".`,
+      );
+    }
+
     const iterations = [
       // in completedIterations, the latest iteration is the first item so we reverse
       // here to have all iterations be started from first to last.
-      ...data.organization.projectV2.field.configuration.completedIterations.reverse(),
-      ...data.organization.projectV2.field.configuration.iterations,
+      // copy before reversing so the cached query result is not mutated
+      ...[...project.field.configuration.completedIterations].reverse(),
+      ...project.field.configuration.iterations,
     ];
 
     return iterations;
@@ -150,32 +164,29 @@ export function createClient(options: CreateClientOptions) {
       };
     };
 
+    type ProjectItemsResult = {
+      items: {
+        nodes: {
+          createdAt?: string;
+          updatedAt?: string;
+          isArchived?: boolean;
+          content?: {
+            issueType?: { name: IssueType };
+            closedAt?: string;
+            stateReason?: string;
+          };
+          fieldValues: {
+            nodes: (IterationField | NumberField | SingleSelectField | { __typename?: never })[];
+          };
+        }[];
+        pageInfo: GraphQLPageInfo;
+      };
+    };
+
     type QueryResult = {
       organization: {
-        projectV2: {
-          items: {
-            nodes: {
-              createdAt?: string;
-              updatedAt?: string;
-              isArchived?: boolean;
-              content?: {
-                issueType?: { name: IssueType };
-                closedAt?: string;
-                stateReason?: string;
-              };
-              fieldValues: {
-                nodes: (
-                  | IterationField
-                  | NumberField
-                  | SingleSelectField
-                  | { __typename?: never }
-                )[];
-              };
-            }[];
-            pageInfo: GraphQLPageInfo;
-          };
-        };
-      };
+        projectV2: ProjectItemsResult | null;
+      } | null;
     };
 
     const query = `
@@ -186,7 +197,7 @@ query GetAllIssues(
 ) {
   organization(login: $org) {
     projectV2(number: $projectId) {
-      items(first: 100, after: $after) {
+      items(first: 100, after: $after, archivedStates: [ARCHIVED, NOT_ARCHIVED]) {
         nodes {
           createdAt
           updatedAt
@@ -200,7 +211,7 @@ query GetAllIssues(
               stateReason
             }
           }
-           fieldValues(first: 100) {
+          fieldValues(first: 100) {
             nodes {
               ... on ProjectV2ItemFieldIterationValue {
                 title
@@ -242,7 +253,7 @@ query GetAllIssues(
   }
 }`;
 
-    const results: QueryResult[] = [];
+    const results: ProjectItemsResult[] = [];
     let endCursor: string | undefined;
 
     // fetch all items
@@ -255,10 +266,18 @@ query GetAllIssues(
         },
         query,
       });
-      results.push(data);
 
-      if (data.organization.projectV2.items.pageInfo.hasNextPage) {
-        endCursor = data.organization.projectV2.items.pageInfo.endCursor;
+      const project = data.organization?.projectV2;
+      if (!project) {
+        throw new Error(
+          `GitHub project #${options.projectId} in organization "${options.organization}" could not be found or is not accessible with the provided authToken. Ensure the token has the "read:project" scope (classic PAT) or organization "Projects: Read" access.`,
+        );
+      }
+
+      results.push(project);
+
+      if (project.items.pageInfo.hasNextPage) {
+        endCursor = project.items.pageInfo.endCursor;
       } else {
         break;
       }
@@ -266,7 +285,7 @@ query GetAllIssues(
 
     // map data to fit our unified type
     return results.flatMap((result) => {
-      return result.organization.projectV2.items.nodes.map<ProjectItem>((node) => {
+      return result.items.nodes.map<ProjectItem>((node) => {
         const iterationField = node.fieldValues.nodes.find(
           (field): field is IterationField =>
             field.__typename === "ProjectV2ItemFieldIterationValue" &&

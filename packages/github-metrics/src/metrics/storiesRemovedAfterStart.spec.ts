@@ -1,4 +1,4 @@
-import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
+import { beforeEach, describe, expect, test, vi } from "vitest";
 import { createTestClient } from "../utils/client.spec.js";
 import { getStoriesRemovedAfterStart } from "./storiesRemovedAfterStart.js";
 
@@ -7,18 +7,11 @@ describe("storiesRemovedAfterStart.ts", () => {
 
   beforeEach(() => {
     vi.resetAllMocks();
-    vi.useFakeTimers();
-  });
-
-  afterEach(() => {
-    // restoring date after each test run
-    vi.useRealTimers();
   });
 
   test("should calculate stories removed after sprint start with status removed", async () => {
     // ARRANGE
-    const mockDate = new Date(2025, 7, 20);
-    vi.setSystemTime(mockDate);
+    mockClient.options.iteration = new Date("2025-08-20T00:00:00.000Z");
 
     vi.spyOn(mockClient, "getAllIterations").mockResolvedValue([
       { title: "#1", duration: 14, startDate: "2025-08-13" },
@@ -51,8 +44,7 @@ describe("storiesRemovedAfterStart.ts", () => {
 
   test("should support custom isRemoved predicate", async () => {
     // ARRANGE
-    const mockDate = new Date(2025, 7, 20);
-    vi.setSystemTime(mockDate);
+    mockClient.options.iteration = new Date("2025-08-20T00:00:00.000Z");
 
     vi.spyOn(mockClient, "getAllIterations").mockResolvedValue([
       { title: "#1", duration: 14, startDate: "2025-08-13" },
@@ -79,8 +71,7 @@ describe("storiesRemovedAfterStart.ts", () => {
 
   test("should return 0 when no stories are removed", async () => {
     // ARRANGE
-    const mockDate = new Date(2025, 7, 20);
-    vi.setSystemTime(mockDate);
+    mockClient.options.iteration = new Date("2025-08-20T00:00:00.000Z");
 
     vi.spyOn(mockClient, "getAllIterations").mockResolvedValue([
       { title: "#1", duration: 14, startDate: "2025-08-13" },

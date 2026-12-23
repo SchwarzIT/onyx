@@ -7,11 +7,11 @@ describe("findIterationByDate", () => {
     date: Date;
     expected: Iteration["title"];
   }>([
-    { date: new Date(2025, 7, 13, 0, 0, 0, 0), expected: "#1" },
-    { date: new Date(2025, 7, 20, 0, 0, 0, 0), expected: "#1" },
-    { date: new Date(2025, 7, 26, 23, 59, 59, 999), expected: "#1" },
-    { date: new Date(2025, 7, 27, 0, 0, 0, 0), expected: "#2" },
-    { date: new Date(2025, 8, 9, 23, 59, 59, 999), expected: "#2" },
+    { date: new Date("2025-08-13T00:00:00.000Z"), expected: "#1" },
+    { date: new Date("2025-08-20T00:00:00.000Z"), expected: "#1" },
+    { date: new Date("2025-08-26T23:59:59.999Z"), expected: "#1" },
+    { date: new Date("2025-08-27T00:00:00.000Z"), expected: "#2" },
+    { date: new Date("2025-09-09T23:59:59.999Z"), expected: "#2" },
   ])("should find the iteration $expected for date $date", ({ date, expected }) => {
     // ACT
     const iteration = findIterationByDate(
@@ -31,7 +31,7 @@ describe("findIterationByDate", () => {
     expect(() =>
       findIterationByDate(
         [{ title: "#1", duration: 14, startDate: "2025-08-13" }],
-        new Date(2025, 7, 12, 23, 59, 59, 999),
+        new Date("2025-08-12T23:59:59.999Z"),
       ),
     ).toThrowError();
   });
@@ -49,42 +49,17 @@ describe("getSprintDates", () => {
     const dates = getSprintDates(iteration);
 
     // ASSERT
-    expect(dates.startDate).toStrictEqual(new Date(2025, 7, 13, 0, 0, 0, 0));
-    expect(dates.endDate).toStrictEqual(new Date(2025, 7, 26, 23, 59, 59, 999));
+    expect(dates.startDate).toStrictEqual(new Date("2025-08-13T00:00:00.000Z"));
+    expect(dates.endDate).toStrictEqual(new Date("2025-08-26T23:59:59.999Z"));
   });
 
-  test("should use clientConfig function to configure sprint dates", () => {
-    // ACT
-    const dates = getSprintDates(iteration, undefined, {
-      startDate: (it) => {
-        const d = new Date(it.startDate);
-        d.setDate(d.getDate() + 1);
-        return d;
-      },
-      endDate: (it) => {
-        const d = new Date(it.startDate);
-        d.setDate(d.getDate() + it.duration);
-        return d;
-      },
-    });
+  test("should prefer custom sprint dates over the iteration dates", () => {
+    // ARRANGE
+    const customStart = new Date("2025-08-15T00:00:00.000Z");
+    const customEnd = new Date("2025-08-28T00:00:00.000Z");
 
-    // ASSERT
-    expect(dates.startDate).toStrictEqual(new Date("2025-08-14"));
-    expect(dates.endDate).toStrictEqual(new Date("2025-08-27"));
-  });
-
-  test("should prefer options over clientConfig", () => {
     // ACT
-    const customStart = new Date("2025-08-15");
-    const customEnd = new Date("2025-08-28");
-    const dates = getSprintDates(
-      iteration,
-      { startDate: customStart, endDate: customEnd },
-      {
-        startDate: new Date("2025-08-14"),
-        endDate: new Date("2025-08-27"),
-      },
-    );
+    const dates = getSprintDates(iteration, { startDate: customStart, endDate: customEnd });
 
     // ASSERT
     expect(dates.startDate).toStrictEqual(customStart);

@@ -1,4 +1,4 @@
-import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
+import { beforeEach, describe, expect, test, vi } from "vitest";
 import { createTestClient } from "../utils/client.spec.js";
 import { getEstimationDeviation } from "./estimationDeviation.js";
 
@@ -7,20 +7,12 @@ describe("estimationDeviation.ts", () => {
 
   beforeEach(() => {
     vi.resetAllMocks();
-    vi.useFakeTimers();
     mockClient.options.fields.actualEffort = "test-actual-effort";
-  });
-
-  afterEach(() => {
-    // restoring date after each test run
-    vi.useRealTimers();
-    delete mockClient.options.fields.actualEffort;
   });
 
   test("should calculate the estimation deviation for the current sprint", async () => {
     // ARRANGE
-    const mockDate = new Date(2025, 7, 20);
-    vi.setSystemTime(mockDate);
+    mockClient.options.iteration = new Date("2025-08-20T00:00:00.000Z");
 
     vi.spyOn(mockClient, "getAllIterations").mockResolvedValue([
       { title: "#1", duration: 14, startDate: "2025-08-13" },
@@ -54,8 +46,7 @@ describe("estimationDeviation.ts", () => {
 
   test("should calculate the estimation deviation for a specific sprint", async () => {
     // ARRANGE
-    const mockDate = new Date(2025, 7, 20);
-    vi.setSystemTime(mockDate);
+    mockClient.options.iteration = new Date("2025-08-27T00:00:00.000Z");
 
     vi.spyOn(mockClient, "getAllIterations").mockResolvedValue([
       { title: "#1", duration: 14, startDate: "2025-08-13" },
@@ -67,10 +58,7 @@ describe("estimationDeviation.ts", () => {
     ]);
 
     // ACT
-    const data = await getEstimationDeviation({
-      client: mockClient,
-      iteration: new Date(2025, 7, 27),
-    });
+    const data = await getEstimationDeviation({ client: mockClient });
 
     // ASSERT
     expect(data).toStrictEqual({
@@ -84,8 +72,7 @@ describe("estimationDeviation.ts", () => {
 
   test("should calculate the estimation deviation when data is empty", async () => {
     // ARRANGE
-    const mockDate = new Date(2025, 7, 20);
-    vi.setSystemTime(mockDate);
+    mockClient.options.iteration = new Date("2025-08-20T00:00:00.000Z");
 
     vi.spyOn(mockClient, "getAllIterations").mockResolvedValue([
       { title: "#1", duration: 14, startDate: "2025-08-13" },
@@ -118,8 +105,7 @@ describe("estimationDeviation.ts", () => {
 
   test("should throw error if iteration is not found", async () => {
     // ARRANGE
-    const mockDate = new Date(2025, 7, 10);
-    vi.setSystemTime(mockDate);
+    mockClient.options.iteration = new Date("2025-08-10T00:00:00.000Z");
 
     vi.spyOn(mockClient, "getAllIterations").mockResolvedValue([
       { title: "#1", duration: 14, startDate: "2025-08-13" },

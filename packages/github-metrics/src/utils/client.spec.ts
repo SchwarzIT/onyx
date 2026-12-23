@@ -6,7 +6,7 @@ const mockOptions: CreateClientOptions = {
   organization: "test-org",
   projectId: 1,
   authToken: "test-token",
-  iteration: new Date(2025, 7, 27),
+  iteration: new Date("2025-08-27T00:00:00.000Z"),
   fields: {
     effort: "test-effort",
     iteration: "test-iteration",
@@ -19,8 +19,20 @@ const mockOptions: CreateClientOptions = {
   },
 };
 
+/**
+ * Creates a client with a copy of the mock options so tests can safely mutate `client.options`.
+ */
 export function createTestClient() {
-  return createClient(mockOptions);
+  return createClient({
+    ...mockOptions,
+    fields: {
+      ...mockOptions.fields,
+      status: {
+        ...mockOptions.fields.status,
+        options: { ...mockOptions.fields.status.options },
+      },
+    },
+  });
 }
 
 describe("createClient", () => {
@@ -33,7 +45,7 @@ describe("createClient", () => {
     const client = createTestClient();
 
     // ASSERT
-    expect(client.options).toBe(mockOptions);
+    expect(client.options).toStrictEqual(mockOptions);
   });
 
   describe("runQuery", () => {
@@ -100,6 +112,52 @@ describe("createClient", () => {
 
       // ASSERT
       await expect(queryPromise).rejects.toThrowError("test-error");
+    });
+
+    test("should only fetch once for identical queries", async () => {
+      // ARRANGE
+      const client = createTestClient();
+
+      const fetchSpy = vi.fn().mockResolvedValue({
+        ok: true,
+        json: vi.fn().mockResolvedValue({ data: { foo: "bar" } }),
+      });
+
+      client.options.fetch = fetchSpy;
+
+      // ACT
+      const [first, second] = await Promise.all([
+        client.runQuery({ query: "test-query", variables: { a: "foo" } }),
+        client.runQuery({ query: "test-query", variables: { a: "foo" } }),
+      ]);
+
+      // ASSERT
+      expect(first).toStrictEqual({ foo: "bar" });
+      expect(second).toStrictEqual({ foo: "bar" });
+      expect(fetchSpy).toHaveBeenCalledOnce();
+    });
+
+    test("should not share cached results between clients", async () => {
+      // ARRANGE
+      const clientA = createTestClient();
+      const clientB = createTestClient();
+
+      clientA.options.fetch = vi.fn().mockResolvedValue({
+        ok: true,
+        json: vi.fn().mockResolvedValue({ data: { client: "a" } }),
+      });
+      clientB.options.fetch = vi.fn().mockResolvedValue({
+        ok: true,
+        json: vi.fn().mockResolvedValue({ data: { client: "b" } }),
+      });
+
+      // ACT
+      const dataA = await clientA.runQuery({ query: "test-query" });
+      const dataB = await clientB.runQuery({ query: "test-query" });
+
+      // ASSERT
+      expect(dataA).toStrictEqual({ client: "a" });
+      expect(dataB).toStrictEqual({ client: "b" });
     });
   });
 
@@ -400,10 +458,8 @@ describe("createClient", () => {
 
     test("should map actual effort when field is configured", async () => {
       // ARRANGE
-      const client = createClient({
-        ...mockOptions,
-        fields: { ...mockOptions.fields, actualEffort: "test-actual-effort" },
-      });
+      const client = createTestClient();
+      client.options.fields.actualEffort = "test-actual-effort";
 
       client.options.fetch = vi.fn().mockResolvedValue({
         ok: true,
