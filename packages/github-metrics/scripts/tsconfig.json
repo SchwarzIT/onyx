@@ -1,0 +1,9 @@
+{
+  "extends": ["@tsconfig/node26/tsconfig.json", "@sit-onyx/shared/tsconfig.json"],
+  "include": ["*"],
+  "compilerOptions": {
+    "rootDir": "./src",
+    "types": ["node"],
+    "noEmit": true
+  }
+}
