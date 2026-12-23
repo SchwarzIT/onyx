@@ -279,6 +279,14 @@ query GetAllIssues(
             field.field.name === options.fields.effort,
         );
 
+        const actualEffortField = options.fields.actualEffort
+          ? node.fieldValues.nodes.find(
+              (field): field is NumberField =>
+                field.__typename === "ProjectV2ItemFieldNumberValue" &&
+                field.field.name === options.fields.actualEffort,
+            )
+          : undefined;
+
         const statusField = node.fieldValues.nodes.find(
           (field): field is SingleSelectField =>
             field.__typename === "ProjectV2ItemFieldSingleSelectValue" &&
@@ -294,6 +302,7 @@ query GetAllIssues(
         const item: ProjectItem = {
           iteration: iterationField?.title,
           effort: effortField?.number,
+          actualEffort: actualEffortField?.number,
           type: node.content?.issueType?.name,
           status,
           iterationCreatedAt: iterationField?.createdAt,

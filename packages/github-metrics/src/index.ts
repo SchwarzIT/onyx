@@ -1,5 +1,6 @@
 export * from "./metrics/bugFixingRatio.js";
 export * from "./metrics/developmentRatio.js";
+export * from "./metrics/estimationDeviation.js";
 export * from "./metrics/meanStorySize.js";
 export * from "./metrics/meanStorySizeAtStart.js";
 export * from "./metrics/planningReliability.js";

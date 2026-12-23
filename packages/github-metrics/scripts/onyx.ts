@@ -16,7 +16,8 @@ const client = createClient({
   iteration: new Date("2026-12-12"),
   authToken: process.env.GITHUB_TOKEN ?? "",
   fields: {
-    effort: "Effort (d)",
+    effort: "Planned Effort (d)",
+    actualEffort: "Actual effort (d)",
     iteration: "Iteration",
     status: {
       fieldName: "Status",

@@ -398,6 +398,53 @@ describe("createClient", () => {
       ]);
     });
 
+    test("should map actual effort when field is configured", async () => {
+      // ARRANGE
+      const client = createClient({
+        ...mockOptions,
+        fields: { ...mockOptions.fields, actualEffort: "test-actual-effort" },
+      });
+
+      client.options.fetch = vi.fn().mockResolvedValue({
+        ok: true,
+        json: vi.fn().mockResolvedValue({
+          data: {
+            organization: {
+              projectV2: {
+                items: {
+                  nodes: [
+                    {
+                      fieldValues: {
+                        nodes: [
+                          {
+                            number: 2,
+                            __typename: "ProjectV2ItemFieldNumberValue",
+                            field: { name: mockOptions.fields.effort },
+                          },
+                          {
+                            number: 3.5,
+                            __typename: "ProjectV2ItemFieldNumberValue",
+                            field: { name: "test-actual-effort" },
+                          },
+                        ],
+                      },
+                    },
+                  ],
+                  pageInfo: { hasNextPage: false },
+                },
+              },
+            },
+          },
+        }),
+      });
+
+      // ACT
+      const items = await client.getAllItems();
+
+      // ASSERT
+      expect(items).toStrictEqual([{ effort: 2, actualEffort: 3.5 }]);
+    });
+
     test("should throw descriptive error when projectV2 is null", async () => {
       // ARRANGE
       const client = createTestClient();

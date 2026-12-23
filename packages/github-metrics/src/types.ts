@@ -50,6 +50,14 @@ export type ClientProjectFields = {
    */
   effort: string;
   /**
+   * Name of the numeric field that represents the actual effort spent on a Story.
+   * Required for the `getEstimationDeviation` metric.
+   *
+   * @example
+   *   "Actual effort (d)";
+   */
+  actualEffort?: string;
+  /**
    * Name of the iteration field that represents your iteration/sprint.
    *
    * @example
@@ -108,6 +116,10 @@ export type ProjectItem = {
    * Story effort/size/estimation.
    */
   effort?: number;
+  /**
+   * Actual effort spent on the item.
+   */
+  actualEffort?: number;
   /**
    * Type of the issue.
    */
