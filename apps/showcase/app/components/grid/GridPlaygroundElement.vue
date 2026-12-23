@@ -1,7 +1,6 @@
 <script lang="ts" setup>
-import { computed, useTemplateRef } from "vue";
-import { useResizeObserver } from "../../../../composables/useResizeObserver.js";
-import type { GridElementConfig } from "../EditGridElementDialog/EditGridElementDialog.vue";
+import { useResizeObserver } from "sit-onyx";
+import type { GridElementConfig } from "./GridPlaygroundEditElementModal.vue";
 
 const props = defineProps<
   GridElementConfig & {

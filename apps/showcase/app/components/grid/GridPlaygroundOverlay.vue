@@ -8,10 +8,10 @@ const props = withDefaults(
     /**
      * The visibility of grid lines.
      */
-    showGridLines: boolean;
+    visible: boolean;
   }>(),
   {
-    columns: 16,
+    columns: 12,
   },
 );
 </script>
@@ -21,7 +21,7 @@ const props = withDefaults(
     <div class="overlay__container onyx-grid-layout">
       <div
         class="onyx-grid overlay__grid"
-        :class="{ 'overlay__grid--lines-visible': props.showGridLines }"
+        :class="{ 'overlay__grid--lines-visible': props.visible }"
       >
         <div v-for="i in props.columns" :key="i" class="overlay__column onyx-grid-span-1"></div>
       </div>
