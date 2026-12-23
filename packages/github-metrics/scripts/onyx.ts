@@ -7,6 +7,7 @@ import {
   getPlanningReliability,
   getStoriesAddedAfterStart,
   getStoriesRemovedAfterStart,
+  getEstimationDeviation,
   getThroughput,
 } from "@sit-onyx/github-metrics";
 
@@ -40,6 +41,7 @@ await Promise.all([
   getMeanStorySizeAtStart({ client }).then((value) => (data.meanStorySizeAtStart = value)),
   getStoriesAddedAfterStart({ client }).then((value) => (data.storiesAddedAfterStart = value)),
   getStoriesRemovedAfterStart({ client }).then((value) => (data.storiesRemovedAfterStart = value)),
+  getEstimationDeviation({ client }).then((value) => (data.estimationDeviation = value)),
 ]);
 
 console.log(JSON.stringify(data, null, 2));
