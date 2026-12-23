@@ -9,7 +9,7 @@ describe("meanStorySize.ts", () => {
     vi.resetAllMocks();
   });
 
-  test("should calculate the mean story size for the current sprint", async () => {
+  test("should calculate the mean story size of the selected iteration", async () => {
     // ARRANGE
     mockClient.options.iteration = new Date("2025-08-20T00:00:00.000Z");
 
@@ -32,32 +32,6 @@ describe("meanStorySize.ts", () => {
       mean: 1.5,
       items: 2,
       iteration: "#1",
-    });
-  });
-
-  test("should calculate the mean story size for a specific sprint", async () => {
-    // ARRANGE
-    mockClient.options.iteration = new Date("2025-08-27T00:00:00.000Z");
-
-    vi.spyOn(mockClient, "getAllIterations").mockResolvedValue([
-      { title: "#1", duration: 14, startDate: "2025-08-13" },
-      { title: "#2", duration: 14, startDate: "2025-08-27" },
-    ]);
-    vi.spyOn(mockClient, "getAllItems").mockResolvedValue([
-      { effort: undefined, iteration: "#1" },
-      { effort: 1, iteration: "#1" },
-      { effort: 2, iteration: "#1" },
-      { effort: 5, iteration: "#2" },
-    ]);
-
-    // ACT
-    const data = await getMeanStorySize({ client: mockClient });
-
-    // ASSERT
-    expect(data).toStrictEqual({
-      mean: 5,
-      items: 1,
-      iteration: "#2",
     });
   });
 

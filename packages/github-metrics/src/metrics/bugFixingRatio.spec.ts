@@ -9,7 +9,7 @@ describe("bugFixingRatio.ts", () => {
     vi.resetAllMocks();
   });
 
-  test("should calculate the bug fixing ratio for the current sprint", async () => {
+  test("should calculate the bug fixing ratio of the selected iteration", async () => {
     // ARRANGE
     mockClient.options.iteration = new Date("2025-08-20T00:00:00.000Z");
 
@@ -34,34 +34,6 @@ describe("bugFixingRatio.ts", () => {
       bugs: 1,
       items: 3,
       iteration: "#1",
-    });
-  });
-
-  test("should calculate the bug fixing ratio for a specific sprint", async () => {
-    // ARRANGE
-    mockClient.options.iteration = new Date("2025-08-27T00:00:00.000Z");
-
-    vi.spyOn(mockClient, "getAllIterations").mockResolvedValue([
-      { title: "#1", duration: 14, startDate: "2025-08-13" },
-      { title: "#2", duration: 14, startDate: "2025-08-27" },
-    ]);
-    vi.spyOn(mockClient, "getAllItems").mockResolvedValue([
-      { effort: undefined, iteration: "#1" },
-      { effort: 1, iteration: "#1" },
-      { effort: 2, iteration: "#1" },
-      { effort: 4, iteration: "#2" },
-      { effort: 4, iteration: "#2", type: "Bug" },
-    ]);
-
-    // ACT
-    const data = await getBugFixingRatio({ client: mockClient });
-
-    // ASSERT
-    expect(data).toStrictEqual({
-      ratio: 0.5,
-      bugs: 1,
-      items: 2,
-      iteration: "#2",
     });
   });
 

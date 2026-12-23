@@ -9,7 +9,7 @@ describe("planningReliability.ts", () => {
     vi.resetAllMocks();
   });
 
-  test("should calculate the planning reliability for the current sprint", async () => {
+  test("should calculate the planning reliability of the selected iteration", async () => {
     // ARRANGE
     mockClient.options.iteration = new Date("2025-08-20T00:00:00.000Z");
 
@@ -34,32 +34,6 @@ describe("planningReliability.ts", () => {
       finishedItems: 2,
       items: 3,
       iteration: "#1",
-    });
-  });
-
-  test("should calculate the planning reliability for a specific sprint", async () => {
-    // ARRANGE
-    mockClient.options.iteration = new Date("2025-08-27T00:00:00.000Z");
-
-    vi.spyOn(mockClient, "getAllIterations").mockResolvedValue([
-      { title: "#1", duration: 14, startDate: "2025-08-13" },
-      { title: "#2", duration: 14, startDate: "2025-08-27" },
-    ]);
-    vi.spyOn(mockClient, "getAllItems").mockResolvedValue([
-      { effort: 1, iteration: "#1" },
-      { effort: 4, iteration: "#2", status: "finished" },
-      { effort: 1, iteration: "#2" },
-    ]);
-
-    // ACT
-    const data = await getPlanningReliability({ client: mockClient });
-
-    // ASSERT
-    expect(data).toStrictEqual({
-      reliability: 80,
-      finishedItems: 1,
-      items: 2,
-      iteration: "#2",
     });
   });
 

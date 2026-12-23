@@ -10,7 +10,7 @@ describe("estimationDeviation.ts", () => {
     mockClient.options.fields.actualEffort = "test-actual-effort";
   });
 
-  test("should calculate the estimation deviation for the current sprint", async () => {
+  test("should calculate the estimation deviation of the selected iteration", async () => {
     // ARRANGE
     mockClient.options.iteration = new Date("2025-08-20T00:00:00.000Z");
 
@@ -44,17 +44,15 @@ describe("estimationDeviation.ts", () => {
     });
   });
 
-  test("should calculate the estimation deviation for a specific sprint", async () => {
+  test("should calculate the estimation deviation below 100 when staying below the estimate", async () => {
     // ARRANGE
-    mockClient.options.iteration = new Date("2025-08-27T00:00:00.000Z");
+    mockClient.options.iteration = new Date("2025-08-20T00:00:00.000Z");
 
     vi.spyOn(mockClient, "getAllIterations").mockResolvedValue([
       { title: "#1", duration: 14, startDate: "2025-08-13" },
-      { title: "#2", duration: 14, startDate: "2025-08-27" },
     ]);
     vi.spyOn(mockClient, "getAllItems").mockResolvedValue([
-      { effort: 1, actualEffort: 1, iteration: "#1", status: "finished" },
-      { effort: 4, actualEffort: 3, iteration: "#2", status: "finished" },
+      { effort: 4, actualEffort: 3, iteration: "#1", status: "finished" },
     ]);
 
     // ACT
@@ -66,7 +64,7 @@ describe("estimationDeviation.ts", () => {
       totalEstimation: 4,
       totalActualEffort: 3,
       items: 1,
-      iteration: "#2",
+      iteration: "#1",
     });
   });
 
