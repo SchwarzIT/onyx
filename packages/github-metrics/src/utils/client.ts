@@ -38,10 +38,9 @@ export function createClient(options: CreateClientOptions) {
   async function queryGraphQl<T>(runOptions: RunQueryOptions) {
     const _fetch = options.fetch ?? global.fetch;
 
-    const body = JSON.stringify(runOptions);
     const response = await _fetch("https://api.github.com/graphql", {
       method: "POST",
-      body,
+      body: JSON.stringify(runOptions),
       headers: {
         "Content-Type": "application/json",
         Authorization: `Bearer ${options.authToken}`,
@@ -124,15 +123,15 @@ export function createClient(options: CreateClientOptions) {
       );
     }
 
-    const iterations = [
-      // in completedIterations, the latest iteration is the first item so we reverse
-      // here to have all iterations be started from first to last.
-      // copy before reversing so the cached query result is not mutated
-      ...[...project.field.configuration.completedIterations].reverse(),
-      ...project.field.configuration.iterations,
-    ];
+    const { completedIterations, iterations } = project.field.configuration;
 
-    return iterations;
+    return [
+      // in completedIterations, the latest iteration is the first item so we reverse here to have
+      // all iterations be sorted from first to last. the array is copied before reversing so the
+      // cached query result is not mutated.
+      ...[...completedIterations].reverse(),
+      ...iterations,
+    ];
   }
 
   /**
@@ -298,11 +297,8 @@ query GetAllIssues(
             field.field.name === options.fields.status.fieldName,
         );
 
-        const status = Object.entries(options.fields.status.options).find(
-          ([_status, optionName]) => {
-            return statusField?.name === optionName;
-          },
-        )?.[0] as ItemStatus | undefined;
+        const status = (Object.entries(options.fields.status.options) as [ItemStatus, string][]) //
+          .find(([, optionName]) => statusField?.name === optionName)?.[0];
 
         const item: ProjectItem = {
           iteration: iterationField?.title,

@@ -11,8 +11,7 @@ export async function getPlanningReliability(options: IterationBasedMetricOption
   const { items: allItems, iteration } = await getAllItemsByIterationDate(options);
 
   const items = allItems.filter(
-    (item): item is typeof item & Required<Pick<typeof item, "effort">> =>
-      item.iteration === iteration.title && item.effort != undefined,
+    (item): item is typeof item & Required<Pick<typeof item, "effort">> => item.effort != undefined,
   );
 
   const finishedItems = items.filter((item) => item.status === "finished");

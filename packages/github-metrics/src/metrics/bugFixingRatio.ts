@@ -9,8 +9,7 @@ export async function getBugFixingRatio(options: IterationBasedMetricOptions) {
   const { items: allItems, iteration } = await getAllItemsByIterationDate(options);
 
   const items = allItems.filter(
-    (item): item is typeof item & Required<Pick<typeof item, "effort">> =>
-      item.iteration === iteration.title && item.effort != undefined,
+    (item): item is typeof item & Required<Pick<typeof item, "effort">> => item.effort != undefined,
   );
 
   const bugItems = items.filter((item) => item.type === "Bug");

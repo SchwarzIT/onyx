@@ -176,13 +176,11 @@ describe("createClient", () => {
                   configuration: {
                     completedIterations: [
                       {
-                        id: "54cf5c95",
                         title: "#1 STARTING ONYXVER",
                         startDate: "2024-02-07",
                         duration: 14,
                       },
                       {
-                        id: "381c7c80",
                         title: "#0 INCEPTIONYX",
                         startDate: "2024-01-24",
                         duration: 14,
@@ -190,13 +188,11 @@ describe("createClient", () => {
                     ],
                     iterations: [
                       {
-                        id: "b0b2ac79",
                         title: "#2 THE CHAMBER OF SECRONYX",
                         startDate: "2024-02-21",
                         duration: 14,
                       },
                       {
-                        id: "00fcc982",
                         title: "#3 THE FELLOWSHIP OF THE RONYX",
                         startDate: "2024-03-06",
                         duration: 14,
@@ -218,30 +214,60 @@ describe("createClient", () => {
       // ASSERT
       expect(iterations).toStrictEqual([
         {
-          id: "381c7c80",
           title: "#0 INCEPTIONYX",
           startDate: "2024-01-24",
           duration: 14,
         },
         {
-          id: "54cf5c95",
           title: "#1 STARTING ONYXVER",
           startDate: "2024-02-07",
           duration: 14,
         },
         {
-          id: "b0b2ac79",
           title: "#2 THE CHAMBER OF SECRONYX",
           startDate: "2024-02-21",
           duration: 14,
         },
         {
-          id: "00fcc982",
           title: "#3 THE FELLOWSHIP OF THE RONYX",
           startDate: "2024-03-06",
           duration: 14,
         },
       ]);
+    });
+
+    test("should return the same order when called twice", async () => {
+      // ARRANGE
+      const client = createTestClient();
+
+      client.options.fetch = vi.fn().mockResolvedValue({
+        ok: true,
+        json: vi.fn().mockResolvedValue({
+          data: {
+            organization: {
+              projectV2: {
+                field: {
+                  configuration: {
+                    completedIterations: [
+                      { title: "#1", startDate: "2024-02-07", duration: 14 },
+                      { title: "#0", startDate: "2024-01-24", duration: 14 },
+                    ],
+                    iterations: [{ title: "#2", startDate: "2024-02-21", duration: 14 }],
+                  },
+                },
+              },
+            },
+          },
+        }),
+      });
+
+      // ACT
+      const first = await client.getAllIterations();
+      const second = await client.getAllIterations();
+
+      // ASSERT
+      expect(first.map(({ title }) => title)).toStrictEqual(["#0", "#1", "#2"]);
+      expect(second).toStrictEqual(first);
     });
 
     test("should throw descriptive error when projectV2 is null", async () => {
@@ -263,6 +289,25 @@ describe("createClient", () => {
       await expect(client.getAllIterations()).rejects.toThrowError(
         /could not be found or is not accessible/,
       );
+    });
+
+    test("should throw descriptive error when the iteration field does not exist", async () => {
+      // ARRANGE
+      const client = createTestClient();
+
+      client.options.fetch = vi.fn().mockResolvedValue({
+        ok: true,
+        json: vi.fn().mockResolvedValue({
+          data: {
+            organization: {
+              projectV2: { field: null },
+            },
+          },
+        }),
+      });
+
+      // ACT & ASSERT
+      await expect(client.getAllIterations()).rejects.toThrowError(/was not found/);
     });
   });
 
