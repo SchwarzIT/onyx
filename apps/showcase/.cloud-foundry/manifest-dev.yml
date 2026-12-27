@@ -6,3 +6,8 @@ applications:
     buildpacks:
       - nodejs_buildpack
     command: node dist/server/index.mjs
+    env:
+      NUXT_APP_SECRET: ((NUXT_APP_SECRET))
+      NUXT_OAUTH_OIDC_CLIENT_ID: ((NUXT_OAUTH_OIDC_CLIENT_ID))
+      NUXT_OAUTH_OIDC_CLIENT_SECRET: ((NUXT_OAUTH_OIDC_CLIENT_SECRET))
+      NUXT_OAUTH_OIDC_OPENID_CONFIG: ((NUXT_OAUTH_OIDC_OPENID_CONFIG))

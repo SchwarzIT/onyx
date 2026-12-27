@@ -194,6 +194,11 @@ jobs:
           password: ${{ secrets.CF_PASSWORD }}
           space: ${{ inputs.environment }}
           working-directory: apps/showcase/.cloud-foundry
+          varArgs: >
+            --var NUXT_OAUTH_OIDC_OPENID_CONFIG=${{vars.SHOWCASE__NUXT_OAUTH_OIDC_OPENID_CONFIG}}    
+            --var NUXT_OAUTH_OIDC_CLIENT_ID=${{vars.SHOWCASE__NUXT_OAUTH_OIDC_CLIENT_ID}}
+            --var NUXT_OAUTH_OIDC_CLIENT_SECRET=${{secrets.SHOWCASE__NUXT_OAUTH_OIDC_CLIENT_SECRET}}
+            --var NUXT_APP_SECRET=${{secrets.SHOWCASE__NUXT_APP_SECRET}}
 
   deploy_tiptap:
     name: Deploy Tiptap
