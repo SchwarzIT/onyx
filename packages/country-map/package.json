@@ -1,0 +1,60 @@
+{
+  "name": "@sit-onyx/country-map",
+  "version": "0.0.0",
+  "description": "Interactive country map components and country outline data using the onyx design system created by Schwarz Digits",
+  "homepage": "https://onyx.schwarz",
+  "bugs": {
+    "url": "https://github.com/SchwarzIT/onyx/issues"
+  },
+  "license": "Apache-2.0",
+  "author": "Schwarz Digits IT KG",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SchwarzIT/onyx.git",
+    "directory": "packages/country-map"
+  },
+  "files": [
+    "dist",
+    "data"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "node": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./style.css": "./dist/style.css",
+    "./component-meta.json": "./dist/component-meta.json",
+    "./data/default.json": "./data/default.json",
+    "./data/lidl.json": "./data/lidl.json",
+    "./data/single.json": "./data/single.json"
+  },
+  "scripts": {
+    "build": "vite build",
+    "test:playwright": "playwright install && playwright test"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/experimental-ct-vue": "catalog:",
+    "@playwright/test": "catalog:",
+    "@sit-onyx/playwright-utils": "workspace:^",
+    "@sit-onyx/shared": "workspace:^",
+    "@sit-onyx/vite-plugin-component-meta": "workspace:^",
+    "@vue/compiler-dom": "catalog:",
+    "sit-onyx": "workspace:^",
+    "unplugin-dts": "catalog:",
+    "vite": "catalog:",
+    "vue": "catalog:"
+  },
+  "peerDependencies": {
+    "sit-onyx": "workspace:^",
+    "vue": ">= 3.5.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

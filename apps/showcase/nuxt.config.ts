@@ -10,7 +10,11 @@ export default defineNuxtConfig({
   devtools: { enabled: true },
   extends: ["@sit-onyx/nuxt-docs"],
   modules: ["nuxt-auth-utils", "@vueuse/nuxt", "nuxt-llms", "@nuxt/test-utils/module"],
-  css: ["@sit-onyx/tiptap/style.css", "@sit-onyx/comark/style.css"],
+  css: [
+    "@sit-onyx/tiptap/style.css",
+    "@sit-onyx/comark/style.css",
+    "@sit-onyx/country-map/style.css",
+  ],
   app: {
     head: {
       link: [
