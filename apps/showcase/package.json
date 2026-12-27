@@ -25,6 +25,7 @@
     "@sit-onyx/assets": "workspace:^",
     "@sit-onyx/chartjs-plugin": "workspace:^",
     "@sit-onyx/comark": "workspace:^",
+    "@sit-onyx/country-map": "workspace:^",
     "@sit-onyx/flags": "workspace:^",
     "@sit-onyx/headless": "workspace:^",
     "@sit-onyx/icons": "workspace:^",
